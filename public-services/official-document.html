@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공문</title>
+<style>
+body{margin:0;background:#fff}
+.case-query-block,.case-query-block *{box-sizing:border-box}
+.case-query-block{width:100%;max-width:1100px;margin:0 auto 32px;padding:24px 16px;background:#fff;color:#1a1a1a;font-family:"Pretendard GOV","Noto Sans TC","Malgun Gothic",sans-serif}
+.case-query-status{min-height:1.2em;margin:0 0 12px}
+.official-file{position:relative;margin-top:12px}
+.official-file h3{margin:0;font-size:1rem;line-height:1.5;word-break:break-word}
+.official-sheet{line-height:1.7;overflow-x:auto}
+.official-sheet img,.official-sheet canvas{display:block;width:100%;height:auto}
+.official-sheet figure{margin:0}
+.official-pager{position:absolute;z-index:2;left:50%;bottom:12px;transform:translateX(-50%);display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;width:max-content;max-width:calc(100% - 24px);margin:0;padding:8px 12px;background:#fff;border-radius:12px}
+.official-pager p{margin:0;font-weight:700}
+.official-pager button{font:inherit;padding:10px 16px;border-radius:8px;border:1px solid #1f4e79;background:#fff;color:#1f4e79;cursor:pointer}
+.official-pager button:disabled{opacity:.45;cursor:default}
+</style>
+</head>
+<body>
+<main class="case-query-block">
+ <p id="caseQueryStatus" class="case-query-status" role="status"></p>
+ <div id="caseQueryResults"></div>
+</main>
+<script src="/public/pdf.min.js"></script>
+<script>
+(function () {
+  var status = document.getElementById('caseQueryStatus');
+  var results = document.getElementById('caseQueryResults');
+  var params = new URLSearchParams(window.location.search);
+  var files = [];
+  var page = 0;
+  function showPage() {
+    var file = files[page];
+    if (!file) return;
+    var prevDisabled = page === 0 ? ' disabled' : '';
+    var nextDisabled = page === files.length - 1 ? ' disabled' : '';
+    results.innerHTML = '<article class="official-file"><div class="official-sheet">공문을 불러오는 중</div><div class="official-pager"><p>제 ' + (page + 1) + '쪽, 총 ' + files.length + '쪽</p><button type="button" data-page="prev"' + prevDisabled + '>이전</button><button type="button" data-page="next"' + nextDisabled + '>다음</button></div></article>';
+    var sheet = results.querySelector('.official-sheet');
+    if (/\.(png|jpe?g|gif|webp)$/i.test(file.fileName || '')) {
+      fetch(file.fragmentPath, { credentials: 'same-origin' })
+        .then(function (response) { return response.text(); })
+        .then(function (html) { sheet.innerHTML = html; })
+        .catch(function () { sheet.textContent = '공문을 불러오지 못했습니다'; });
+      return;
+    }
+    if (!/\.pdf$/i.test(file.fileName || '') || !window.pdfjsLib) {
+      sheet.textContent = '공문을 불러오지 못했습니다';
+      return;
+    }
+    pdfjsLib.GlobalWorkerOptions.workerSrc = '/public/pdf.worker.min.js';
+    fetch(file.previewPath, { credentials: 'same-origin' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('load');
+        return response.arrayBuffer();
+      })
+      .then(function (buffer) {
+        return pdfjsLib.getDocument({ data: buffer }).promise;
+      })
+      .then(function (pdf) {
+        sheet.innerHTML = '';
+        var chain = Promise.resolve();
+        for (var index = 1; index <= pdf.numPages; index += 1) {
+          (function (pageNumber) {
+            chain = chain.then(function () {
+              return pdf.getPage(pageNumber).then(function (pdfPage) {
+                var base = pdfPage.getViewport({ scale: 1 });
+                var cssWidth = sheet.clientWidth || base.width;
+                var viewport = pdfPage.getViewport({ scale: (cssWidth / base.width) * Math.max(1, window.devicePixelRatio || 1) });
+                var canvas = document.createElement('canvas');
+                canvas.width = viewport.width;
+                canvas.height = viewport.height;
+                sheet.appendChild(canvas);
+                return pdfPage.render({ canvasContext: canvas.getContext('2d'), viewport: viewport }).promise;
+              });
+            });
+          })(index);
+        }
+        return chain;
+      })
+      .catch(function () { sheet.textContent = '공문을 불러오지 못했습니다'; });
+  }
+  results.addEventListener('click', function (event) {
+    var button = event.target.closest('button[data-page]');
+    if (!button || button.disabled) return;
+    page += button.getAttribute('data-page') === 'next' ? 1 : -1;
+    showPage();
+  });
+  var payload = {
+    citizenName: (params.get('citizenName') || '').replace(/[\s\u3000]+/g, ''),
+    certificateNumber: (params.get('certificateNumber') || '').trim(),
+    birthYear: (params.get('birthYear') || '').trim(),
+    birthMonth: (params.get('birthMonth') || '').trim(),
+    birthDay: (params.get('birthDay') || '').trim(),
+    uniqueIdentity: true
+  };
+  if (!payload.citizenName || !payload.certificateNumber || !payload.birthYear) {
+    status.textContent = '생년월일이 주민등록번호와 일치하지 않습니다';
+    return;
+  }
+  status.textContent = '조회 중…';
+  fetch('/api/official-documents/lookup', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    credentials: 'same-origin',
+    body: JSON.stringify(payload)
+  }).then(function (response) {
+    return response.json().then(function (data) {
+      if (!response.ok) throw new Error(data.error || '생년월일이 주민등록번호와 일치하지 않습니다');
+      return data;
+    });
+  }).then(function (data) {
+    files = Array.isArray(data.files) ? data.files : [];
+    if (data.error || !files.length) {
+      status.textContent = data.error || '생년월일이 주민등록번호와 일치하지 않습니다';
+      return;
+    }
+    status.textContent = '';
+    showPage();
+  }).catch(function () {
+    status.textContent = '생년월일이 주민등록번호와 일치하지 않습니다';
+  });
+})();
+</script>
+</body>
+</html>

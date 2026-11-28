@@ -1,0 +1,2790 @@
+<!DOCTYPE html>
+<html lang="ko" class="ui-w">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base target="_top">
+  <link rel="stylesheet" href="/public/spo-chrome.css?v=2">
+  <style>
+    html, body { margin: 0; background: #fff; }
+    .sf-hidden { display: none !important; }
+    .krds-main-menu .gnb-menu .gnb-main-trigger::after {
+      width: 8px;
+      height: 8px;
+      margin-left: 6px;
+      background: none;
+      border-right: 2px solid #464c53;
+      border-bottom: 2px solid #464c53;
+      -webkit-mask-image: none;
+      mask-image: none;
+      transform: rotate(45deg) translateY(-2px);
+    }
+  </style>
+</head>
+<body data-chrome="header">
+<div id=krds-masthead>
+ <div class="toggle-wrap masthead-margin">
+ <div class=toggle-head>
+ <div class=toggle-inner>
+ <span class=nuri-txt>이 누리집은 대한민국 공식 전자정부 누리집입니다.</span>
+ </div>
+ </div>
+ </div>
+</div>
+<header class="header krds-header" style=z-index:70;position:sticky>
+<div class=top-container>
+ <div class=top>
+ 
+ 
+ <div class=util>
+ 
+ <span class="ls nation"><a href="/symbols/index.html" title="국가상징안내 새창열림">
+ <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABkAAAASCAIAAAAhTOL3AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6QTE3NzcwOEJFMjQ3MTFFOEI4MTlENjRENUU4RURFNEEiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6QTE3NzcwOENFMjQ3MTFFOEI4MTlENjRENUU4RURFNEEiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpBMTc3NzA4OUUyNDcxMUU4QjgxOUQ2NEQ1RThFREU0QSIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDpBMTc3NzA4QUUyNDcxMUU4QjgxOUQ2NEQ1RThFREU0QSIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Psx5nLAAAALWSURBVHjarFRdSFNhGH7POWu63NpGDQea+zNnXWlspLWRemfQVdHAaW5QRBAIZtAPhFdKP3cREqkXEuZPU3BCorBhzLyxzYUl2HDNzf3o3I/ObZ7NnT4dzpJFgT6cczjv+c778L7P97wfbXFxEY4INHSLRKLDE9ntdhyODn9wbWxsdHd3WywWkiRTqVTWBIqiEomEzWbr6OgIhUIHe0xja2tLp9MNDw8bDIbzcrm6ri6fx9tZQKSJBNBoQBDp33oHBowTE7FYjMFgqFQq9DzIZTQa+/r6BAKBy+NZ9ft5HA6QJCwsgMUKXjegsKwMSktzWSzvqh+n0/lsttlsRokajeYgl8fjkUqlSMICieRJSwuOaunshFevIbqJagNI7giiboDm5sf3m9/39+uGhjgsVjgcztKjVqudm5ubnJqqUSiPM5nQ8w6ePd9dQUTUEiYZw6RU78qtxFui7UGN4pLLt1J9sVImk2UYMOSvLJ5wOUGrge8/doliLqxYTag+QSEKr2AO/YeruOzcf3siSoJrDW0swDYKPmNCE/CKIFwMoWnq1GSA8W9PZBA+kT9Scn1Xgeg6lIziUjYkGbCNAQgYKTb/5F99n8Hy8rLRaFAqlYWFRZjm5j1zpADWp+H0F+BxgUxr19CoPHsmJxBY0+tHlMrLYrE4k040NTVxuVz0Njg4qNfrTSbT0tLPqqpqkSQvJi7tseV+DRN5sH0MKCabfuduZeNtEYvFGB8fGx39ODs76/P5ysvLUTry7X5dOI5brdaKior5+fkXL9sePXx645rggoxjtwUDwTiTSReK2EIRNycH7+p6Y7V+k8vlDocDjUqWHmtra51OJ6qLIIhkAvN6vXw+Xyhko4uiAMP2diW6GYnE3W633+9XKBT19fX7GiFPUHsIBoPt7e1oACKRSDKZpLIBzWk8Hp+ZmWltbUWMme87Z9fvXIcB4qGlbXYkZ84vAQYAH2KqeBmrb1IAAAAASUVORK5CYII=" alt=태극기> 
+ 국가상징안내</a></span>
+ 
+ <span class="ls font">
+ 글자크기 조정
+ <a href=# class=zoomIn>글자크기 더 크게</a>
+ <a href=# class=zoomOut>글자크기 더 작게</a>
+ </span>
+ <span class="ls language">
+ <span>
+ <a href=# class=now><span class=blind>[현재사이트]</span>KOREAN</a>
+ <a href=https://www.spo.go.kr/site/eng/main.do target=_blank title="공소청 영문사이트 새창열림" class=sf-hidden>ENGLISH</a>
+ <a href=https://www.spo.go.kr/site/chn/main.do target=_blank title="공소청 중문사이트 새창열림" class=sf-hidden>CHINESE</a>
+ <a href=https://www.spo.go.kr/site/jpn/main.do target=_blank title="공소청 일문사이트 새창열림" class=sf-hidden>JAPANESE</a>
+ </span>
+ </span>
+ </div> 
+ 
+ 
+ <div>
+ <h1 class=logo><a href=/><span class=blind>공소청 PROSECUTION SERVICE<em>공소청(본청)</em></span></a></h1>
+ </div>
+ 
+ 
+ <div>
+ 
+ <div class="btnIn sch"><span class="btn search"><a href=#>검색 열기</a></span></div> 
+ 
+ 
+ <div class="btnIn allmn"><span class="btn allmenu"><a href=#>전체메뉴보기 <span class=blind>열기</span></a></span></div>
+ 
+ 
+ </div>
+ 
+ </div> 
+ 
+ </div>
+<form name=integratedSearchTopForm id=integratedSearchTopForm method=post>
+<div class="schWrap sf-hidden">
+ 
+ </div>
+</form>
+ 
+ 
+ <nav id=gnb class=krds-main-menu>
+ <div class="inner masthead-margin">
+ <ul class=gnb-menu aria-label="메인 메뉴"> 
+ 
+ 
+ 
+ <li>
+ <button type=button class=gnb-main-trigger data-trigger=gnb aria-controls=gnb-main-menu-uakbis4 aria-expanded=false aria-haspopup=true>참여민원</button>
+ 
+ <div class="gnb-toggle-wrap sf-hidden" id=gnb-main-menu-uakbis4>						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="/official/site/spo/01/10101010100002018100810.jsp.html">참여민원</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul><li class="dep2" data-custom-menu="features"><a href="/service">온라인 조서</a></li><li class="dep2" data-custom-menu="features"><a href="/public-services/real-name-query.html">사건 조회</a></li><li class="dep2" data-custom-menu="features"><a href="/public-services/case-query.html">공문</a></li><li class="dep2" data-custom-menu="features"><a href="/wanted/criminal-wanted-platform.html">수배</a></li>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/01/10101010100002018100810.jsp.html"  >민원안내</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10101010100002018100810.jsp.html"  >민원사무 안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-1101.html"  >민원서식 내려받기</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10101120000002023042009.jsp.html"  >열람등사절차 안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10101010400002018100810.jsp.html"  >민원서비스헌장</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10101010500002018100810.jsp.html"  >민원안내전화</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10101110000002019101405.jsp.html"  >적극행정제도 소개</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-10706.html"  >적극행정 소식란</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/01/10101020100002018100810.jsp.html"  >일반민원</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10101020100002018100810.jsp.html"  >이용안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10102020100002018120702.jsp.html"  >민원신청/확인</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10101020300002018100810.jsp.html"  >110정부민원안내콜센터</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10101020400002018100810.jsp.html"  >공개민원 열람하기</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="#" class="new" target="_blank" title="새창열림" >제증명민원</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="#"  >벌과금/사건검색</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >사건진행상황조회</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >벌과금납부조회</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >재판서 및 통지서 조회</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >가납금환급조회</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-10597.html"  >자주묻는질문</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-1102.html"  >자유발언대</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/01/10108010000002018120702.jsp.html"  >감동직원추천</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10108010000002018120702.jsp.html"  >국민감동직원추천</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#"  >추천서 작성하기</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-1105.html"  >내의견 보기</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-10794.html"  >공소청업무개선 국민제안</a>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+ 
+</li>
+ 
+ 
+ <li>
+ <button type=button class=gnb-main-trigger data-trigger=gnb aria-controls=gnb-main-menu-ss17bax aria-expanded=false aria-haspopup=true>공소청 활동</button>
+ 
+ <div class="gnb-toggle-wrap sf-hidden" id=gnb-main-menu-ss17bax>						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="/official/site/spo/02/10209010000002018100812.jsp.html">공소청 활동</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/02/10209010000002018100812.jsp.html"  >주요활동</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/02/10209010000002018100812.jsp.html"  >범죄수익환수</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-1201.html"  >마약·조직폭력범죄</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/02/10202010100002018112901.jsp.html"  >공판·형집행</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/02/10202010100002018112901.jsp.html"  >공판활동</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/02/10202020100002018112901.jsp.html"  >형의 집행</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/02/10210010000002018100812.jsp.html"  >지원활동</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/02/10210010000002018100812.jsp.html"  >소년선도보호</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/02/10211020100002018100812.jsp.html"  >피해자인권</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/02/10214010000002018100812.jsp.html"  >국제협력</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/02/10214010000002018100812.jsp.html"  >공소청의 국제공조</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/02/10215010000002018100812.jsp.html"  >국제협력 네트워크</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+ 
+</li>
+ 
+ 
+ <li>
+ <button type=button class=gnb-main-trigger data-trigger=gnb aria-controls=gnb-main-menu-w72r43x aria-expanded=false aria-haspopup=true>정보자료</button>
+ 
+ <div class="gnb-toggle-wrap sf-hidden" id=gnb-main-menu-w72r43x>						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="/official/site/spo/crimeAnalysis.do.html">정보자료</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/crimeAnalysis.do.html"  >통계자료</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/crimeAnalysis.do.html"  >범죄분석</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-1301.html"  >범죄동향리포트</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/duelistIncdentTrend/incdentScionStat.do.html"  >형사사건동향</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-1303.html"  >연구자료</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-1303.html"  >공소청관련 연구자료</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >해외연수검사 연구논문</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-1603.html"  >공소청연감</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/03/10303000000002018100812.jsp.html"  >나라지표상황판</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-1304.html"  >훈령/예규</a>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+ 
+</li>
+ 
+ 
+ <li>
+ <button type=button class=gnb-main-trigger data-trigger=gnb aria-controls=gnb-main-menu-rtrwfuf aria-expanded=false aria-haspopup=true>알림소식</button>
+ 
+ <div class="gnb-toggle-wrap sf-hidden" id=gnb-main-menu-rtrwfuf>						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="/official/site/spo/ex/board/List.do__cbIdx-1401.html">알림소식</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-1401.html"  >공지사항</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-1402.html"  >고시·공고</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-1403.html"  >발표자료</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-1404.html"  >공소청소식</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-1404.html"  >카드뉴스</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >공소청 공식 유튜브</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-1406.html"  >뉴스레터</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+ 
+</li>
+ 
+ 
+ <li>
+ <button type=button class=gnb-main-trigger data-trigger=gnb aria-controls=gnb-main-menu-yiz59he aria-expanded=false aria-haspopup=true>정보공개</button>
+ 
+ <div class="gnb-toggle-wrap sf-hidden" id=gnb-main-menu-yiz59he>						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="/official/site/spo/05/10501010000002018100812.jsp.html">정보공개</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/05/10501010000002018100812.jsp.html"  >정보공개안내</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/05/10501010000002018100812.jsp.html"  >정보공개제도란</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/05/10501020000002018100812.jsp.html"  >업무처리절차</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/05/10501030000002018100812.jsp.html"  >공개청구권자</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/05/10501040000002018100812.jsp.html"  >비공개 대상 정보 세부 기준</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/05/10501050000002018100812.jsp.html"  >정보공개방법</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/05/10501060000002018100812.jsp.html"  >불복구제절차</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/05/10501070000002018100812.jsp.html"  >수수료안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/openForm/infoOpenFormList.do.html"  >관련서식</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/ex/announce/AnnounceInfo.do.html"  >사전정보공표</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/announce/AnnounceInfo.do.html"  >사전정보공표 대상</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-10710.html"  >정보목록</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >정보목록</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-10710.html"  >2014.3. 이전 검찰청 정보목록</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/05/10504000000002018100812.jsp.html"  >정보공개청구</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/05/10505000000002018100812.jsp.html"  >공공데이터개방</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/ex/board/List.do__cbIdx-1560.html"  >정책실명제</a>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+ 
+</li>
+ 
+ 
+ <li>
+ <button type=button class=gnb-main-trigger data-trigger=gnb aria-controls=gnb-main-menu-ixsyvdf aria-expanded=false aria-haspopup=true>공소청 소개</button>
+ 
+ <div class="gnb-toggle-wrap sf-hidden" id=gnb-main-menu-ixsyvdf>						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="/official/site/spo/08/10801000000002018100812.jsp.html">공소청 소개</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/08/10801000000002018100812.jsp.html"  >공소청 구성</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/08/10801000000002018100812.jsp.html"  >공소청이란?</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/08/10802000000002018100812.jsp.html"  >공소청 구성원</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/08/10803000000002018100812.jsp.html"  >검사의 역할</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/06/10602010100002018100812.jsp.html"  >조직 및 업무</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10602020000002018100812.jsp.html"  >부서별 연락처</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10602010100002018100812.jsp.html"  >공소청 조직구조</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10602030000002018100812.jsp.html"  >층별 안내도</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10602040000002019060412.jsp.html"  >공소청 본청 배치표</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/06/10605000000002018100812.jsp.html"  >공소청CI</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/06/10606010100002018100812.jsp.html"  >역사관</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10606010100002018100812.jsp.html"  >제도의 변천</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10606020000002018100812.jsp.html"  >복제의 변천</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10606030100002018100812.jsp.html"  >서식의 변천</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-10614.html"  >사건과 이슈</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/01/10103010000002018100810.jsp.html"  >공소청 견학</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/01/10103010000002018100810.jsp.html"  >견학안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/tour/TourFReserveMain.do.html"  >견학신청</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/ex/board/List.do__cbIdx-1604.html"  >견학소감</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/06/10606000000002018100812.jsp.html"  >찾아오시는 길</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="/official/site/spo/ex/announce/spoSearchList.do.html"  >전국공소청찾기</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/06/10613010000002019093006.jsp.html"  >국가형사사법기록관</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10613010000002019093006.jsp.html"  >기록관 소개</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10613020000002019093006.jsp.html"  >견학안내 및 신청</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="/official/site/spo/06/10614010000002019093006.jsp.html"  >1301공소청콜센터</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10614010000002019093006.jsp.html"  >콜센터 소개</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="/official/site/spo/06/10614020000002019093006.jsp.html"  >이용안내</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+ 
+</li>
+ 
+</ul>
+</div>
+</nav> 
+ <div class="allMenuWrap sf-hidden"><div class="allMenuList">
+
+						<ul id="allMenu" class="menu">
+
+			
+
+							<li class="dep1"><a href="/official/site/spo/01/10101010100002018100810.jsp.html">참여민원</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>참여민원</span>
+
+										<div class="scroll">
+
+											<ul><li class="dep2" data-custom-menu="features"><a href="/service">온라인 조서</a></li><li class="dep2" data-custom-menu="features"><a href="/public-services/real-name-query.html">사건 조회</a></li><li class="dep2" data-custom-menu="features"><a href="/public-services/case-query.html">공문</a></li><li class="dep2" data-custom-menu="features"><a href="/wanted/criminal-wanted-platform.html">수배</a></li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/01/10101010100002018100810.jsp.html"  >민원안내</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10101010100002018100810.jsp.html"  >민원사무 안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1101.html"  >민원서식 내려받기</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10101120000002023042009.jsp.html"  >열람등사절차 안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10101010400002018100810.jsp.html"  >민원서비스헌장</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10101010500002018100810.jsp.html"  >민원안내전화</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10101110000002019101405.jsp.html"  >적극행정제도 소개</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-10706.html"  >적극행정 소식란</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/01/10101020100002018100810.jsp.html"  >일반민원</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10101020100002018100810.jsp.html"  >이용안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10102020100002018120702.jsp.html"  >민원신청/확인</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10101020300002018100810.jsp.html"  >110정부민원안내콜센터</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10101020400002018100810.jsp.html"  >공개민원 열람하기</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="#" class="new" target="_blank" title="새창열림" >제증명민원</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="#"  >벌과금/사건검색</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >사건진행상황조회</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >벌과금납부조회</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >재판서 및 통지서 조회</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >가납금환급조회</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-10597.html"  >자주묻는질문</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-1102.html"  >자유발언대</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/01/10108010000002018120702.jsp.html"  >감동직원추천</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10108010000002018120702.jsp.html"  >국민감동직원추천</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#"  >추천서 작성하기</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1105.html"  >내의견 보기</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-10794.html"  >공소청업무개선 국민제안</a>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="/official/site/spo/02/10209010000002018100812.jsp.html">공소청 활동</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>공소청 활동</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/02/10209010000002018100812.jsp.html"  >주요활동</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/02/10209010000002018100812.jsp.html"  >범죄수익환수</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1201.html"  >마약·조직폭력범죄</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/02/10202010100002018112901.jsp.html"  >공판·형집행</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/02/10202010100002018112901.jsp.html"  >공판활동</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/02/10202020100002018112901.jsp.html"  >형의 집행</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/02/10210010000002018100812.jsp.html"  >지원활동</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/02/10210010000002018100812.jsp.html"  >소년선도보호</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/02/10211020100002018100812.jsp.html"  >피해자인권</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/02/10214010000002018100812.jsp.html"  >국제협력</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/02/10214010000002018100812.jsp.html"  >공소청의 국제공조</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/02/10215010000002018100812.jsp.html"  >국제협력 네트워크</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="/official/site/spo/crimeAnalysis.do.html">정보자료</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>정보자료</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/crimeAnalysis.do.html"  >통계자료</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/crimeAnalysis.do.html"  >범죄분석</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1301.html"  >범죄동향리포트</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/duelistIncdentTrend/incdentScionStat.do.html"  >형사사건동향</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-1303.html"  >연구자료</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1303.html"  >공소청관련 연구자료</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >해외연수검사 연구논문</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1603.html"  >공소청연감</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/03/10303000000002018100812.jsp.html"  >나라지표상황판</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-1304.html"  >훈령/예규</a>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="/official/site/spo/ex/board/List.do__cbIdx-1401.html">알림소식</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>알림소식</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-1401.html"  >공지사항</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-1402.html"  >고시·공고</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-1403.html"  >발표자료</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-1404.html"  >공소청소식</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1404.html"  >카드뉴스</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >공소청 공식 유튜브</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1406.html"  >뉴스레터</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="/official/site/spo/05/10501010000002018100812.jsp.html">정보공개</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>정보공개</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/05/10501010000002018100812.jsp.html"  >정보공개안내</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/05/10501010000002018100812.jsp.html"  >정보공개제도란</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/05/10501020000002018100812.jsp.html"  >업무처리절차</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/05/10501030000002018100812.jsp.html"  >공개청구권자</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/05/10501040000002018100812.jsp.html"  >비공개 대상 정보 세부 기준</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/05/10501050000002018100812.jsp.html"  >정보공개방법</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/05/10501060000002018100812.jsp.html"  >불복구제절차</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/05/10501070000002018100812.jsp.html"  >수수료안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/openForm/infoOpenFormList.do.html"  >관련서식</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/ex/announce/AnnounceInfo.do.html"  >사전정보공표</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/announce/AnnounceInfo.do.html"  >사전정보공표 대상</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-10710.html"  >정보목록</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >정보목록</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-10710.html"  >2014.3. 이전 검찰청 정보목록</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/05/10504000000002018100812.jsp.html"  >정보공개청구</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/05/10505000000002018100812.jsp.html"  >공공데이터개방</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-1560.html"  >정책실명제</a>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="/official/site/spo/08/10801000000002018100812.jsp.html">공소청 소개</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>공소청 소개</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/08/10801000000002018100812.jsp.html"  >공소청 구성</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/08/10801000000002018100812.jsp.html"  >공소청이란?</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/08/10802000000002018100812.jsp.html"  >공소청 구성원</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/08/10803000000002018100812.jsp.html"  >검사의 역할</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/06/10602010100002018100812.jsp.html"  >조직 및 업무</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10602020000002018100812.jsp.html"  >부서별 연락처</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10602010100002018100812.jsp.html"  >공소청 조직구조</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10602030000002018100812.jsp.html"  >층별 안내도</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10602040000002019060412.jsp.html"  >공소청 본청 배치표</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/06/10605000000002018100812.jsp.html"  >공소청CI</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/06/10606010100002018100812.jsp.html"  >역사관</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10606010100002018100812.jsp.html"  >제도의 변천</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10606020000002018100812.jsp.html"  >복제의 변천</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10606030100002018100812.jsp.html"  >서식의 변천</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-10614.html"  >사건과 이슈</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/01/10103010000002018100810.jsp.html"  >공소청 견학</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/01/10103010000002018100810.jsp.html"  >견학안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/tour/TourFReserveMain.do.html"  >견학신청</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1604.html"  >견학소감</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/06/10606000000002018100812.jsp.html"  >찾아오시는 길</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/announce/spoSearchList.do.html"  >전국공소청찾기</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/06/10613010000002019093006.jsp.html"  >국가형사사법기록관</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10613010000002019093006.jsp.html"  >기록관 소개</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10613020000002019093006.jsp.html"  >견학안내 및 신청</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/06/10614010000002019093006.jsp.html"  >1301공소청콜센터</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10614010000002019093006.jsp.html"  >콜센터 소개</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/06/10614020000002019093006.jsp.html"  >이용안내</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="/official/site/spo/07/10702000000002018100812.jsp.html">이용안내</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>이용안내</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/07/10702000000002018100812.jsp.html"  >이용안내</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/ex/board/List.do__cbIdx-1701.html"  >홈페이지개선의견</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="/official/site/spo/07/10704010000002018100812.jsp.html"  >개인정보처리방침</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/07/10704010000002018100812.jsp.html"  >개인정보처리방침</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="/official/site/spo/ex/board/List.do__cbIdx-1702.html"  >개정이력</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/07/10705000000002018100812.jsp.html"  >저작권정책</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="/official/site/spo/07/10707000000002018100812.jsp.html"  >글자크기조정안내</a>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="#">통합검색</a>
+
+
+
+							</li>
+
+
+
+						</ul>
+
+					</div>
+ 
+</header>
+<script>
+(function () {
+  try {
+    var path = window.parent.location.pathname || '';
+    if (path === '/admin' || path.indexOf('/admin/') === 0) {
+      var logo = document.querySelector('h1.logo a');
+      if (logo) logo.setAttribute('href', '/admin');
+    }
+  } catch (_error) {}
+  var which = document.body.dataset.chrome;
+  function measure() {
+    var bottom = 0;
+    var nodes = document.querySelectorAll('body *');
+    for (var i = 0; i < nodes.length; i += 1) {
+      var rect = nodes[i].getBoundingClientRect();
+      if (rect.bottom > bottom) bottom = rect.bottom;
+    }
+    return Math.ceil(Math.max(bottom, document.documentElement.scrollHeight, document.body.scrollHeight));
+  }
+  function send() {
+    parent.postMessage({ type: 'spo-chrome-height', which: which, height: measure() }, '*');
+  }
+  send();
+  addEventListener('load', send);
+  setTimeout(send, 300);
+  setTimeout(send, 1000);
+  if (window.ResizeObserver) new ResizeObserver(send).observe(document.documentElement);
+})();
+</script>
+</body>
+</html>
+<link rel="stylesheet" href="/public/spo-menu.css?v=2"><script src="/public/spo-menu.js?v=3"></script>

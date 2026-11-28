@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>案件查詢</title>
+  <link rel="stylesheet" href="plain.css">
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">回功能列表</a>
+    <h1>案件查詢</h1>
+    <form id="queryForm">
+      <label>姓名<input name="citizenName" required autocomplete="name"></label>
+      <label>證號<input name="certificateNumber" required autocomplete="off"></label>
+      <button type="submit">查詢</button>
+    </form>
+    <p id="status" class="notice" role="status"></p>
+    <div id="results"></div>
+  </main>
+  <script>
+    const form = document.getElementById('queryForm');
+    const status = document.getElementById('status');
+    const results = document.getElementById('results');
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+    }
+    function caseNumber(item) {
+      return item.caseNumber || item.id || '';
+    }
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      status.textContent = '查詢中…';
+      results.innerHTML = '';
+      const body = {
+        citizenName: form.citizenName.value.trim(),
+        certificateNumber: form.certificateNumber.value.trim()
+      };
+      try {
+        const response = await fetch('/api/citizen/query', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'same-origin',
+          body: JSON.stringify(body)
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || '查詢失敗');
+        const cases = Array.isArray(data.cases) ? data.cases : [];
+        status.textContent = cases.length ? '查詢完成' : '查無資料';
+        results.innerHTML = cases.map((item) => {
+          const files = (data.filesByCaseId && data.filesByCaseId[item.id]) || [];
+          return `<button type="button" class="result" data-id="${escapeHtml(item.id)}">${escapeHtml(caseNumber(item))}　${escapeHtml(item.citizenName || '')}</button>`;
+        }).join('');
+        results.querySelectorAll('.result').forEach((button) => {
+          button.addEventListener('click', () => {
+            const item = cases.find((entry) => entry.id === button.dataset.id);
+            const files = (data.filesByCaseId && data.filesByCaseId[item.id]) || [];
+            sessionStorage.setItem('plain-document', JSON.stringify({ caseItem: item, files }));
+            location.href = 'documents.html';
+          });
+        });
+      } catch (error) {
+        status.textContent = error.message || '查詢失敗';
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,701 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+	function calendarLayerView(rDate){
+
+		var nowDate = '20261128';
+
+		var maxDate = '';
+
+		var resDate = '';
+
+		
+
+		$.ajax({
+
+   			type: "POST",
+
+   			url: "/site/daejeon/tour/TourFReserveDetailAx.do",
+
+   			data : {"searchDate":rDate},
+
+   			dataType : "json",
+
+   			success:function(data) {
+
+   				var result = data.result;
+
+   				if(result.length > 0){
+
+   					var rDate = result[0].rDate;
+
+   					var year = rDate.substr(0,4);
+
+					var month = rDate.substr(4,2);
+
+					var day = rDate.substr(6,2);
+
+					
+
+					var calCur = $('#calendarLayerPop').find('strong.calCur').find('em');
+
+					calCur.eq(0).text(year);
+
+					calCur.eq(1).text(month);
+
+					calCur.eq(2).text(day);
+
+					
+
+					var cnt = 0;
+
+					var rCnt = 0;
+
+					var rTotCnt = 0;
+
+					var totCnt = 0;
+
+					
+
+					var rDate = '';
+
+					var state = '';
+
+					var time = '';
+
+					var bkClass = '';
+
+					var flag = false;
+
+					var flagStr = '';
+
+					var strHtml = '';
+
+   					
+
+   					var len = result.length;
+
+   					for(var i=0; i<len; i++){
+
+   						cnt += result[i].rCnt;
+
+   						
+
+   						if(time == result[i].time){
+
+							var name = result[i].name;
+
+   							
+
+   							if(null == name){
+
+   								name = '';
+
+   							}else{
+
+								var lengName = name.length;
+
+								if(lengName > 25){
+
+									name = '**'+ name.substr(2, 25)+'.....'; 
+
+								}else{
+
+									name = '**'+ name.substr(2);	
+
+								}
+
+   							}
+
+   							
+
+   							strHtml += '		<div class="stateList">';
+
+   							strHtml += '			<p class="txt">'+ name +'</p>';
+
+   							//strHtml += '			<span class="count">(<em>'+ result[i].rCnt +'</em> / '+ result[i].totCnt +')</span>';
+
+   							strHtml += '		</div>';
+
+   							
+
+   							rCnt += result[i].rCnt;
+
+   						}else{
+
+   							if(0 < i){
+
+   								if('P' == state || rTotCnt <= rCnt || nowDate > rDate || maxDate < rDate || resDate > rDate){
+
+   									bkClass = 'bk';
+
+   									
+
+   									if( state == 'S' && rTotCnt <= rCnt){
+
+   										flagStr = '신청완료';
+
+   										flag = false;
+
+   									}else if('P' == state){
+
+   										flagStr = '예약불가';
+
+   										flag = false;
+
+   									}else{
+
+   										flagStr = '예약불가';
+
+   										flag = false;
+
+   									}
+
+   								}else{
+
+   									flagStr = '예약가능';
+
+   									flag = true;
+
+   								}
+
+   								
+
+   								strHtml += '	</div>';
+
+   								strHtml += '	<span class="mid">';
+
+   								if(flag){
+
+   									strHtml += '		<a href="#" class="btns '+ bkClass +'" data-value="'+ rDate +'" data-value2="'+ time +'">'+ flagStr +'</a>';
+
+   								}else{
+
+   									strHtml += '		<a href="#" class="btns '+ bkClass +'" data-value="" data-value2="">'+ flagStr +'</a>';
+
+   								}
+
+   								strHtml += '	</span>';
+
+   								strHtml += '</li>';
+
+   							}
+
+   							
+
+   							rCnt = 0;
+
+   							rTotCnt = 0;
+
+   							
+
+   							var hour = result[i].time.substr(0,2);
+
+   							var min = result[i].time.substr(2,3);
+
+   							
+
+   							time = result[i].time;
+
+   							state = result[i].state;
+
+   							rDate = result[i].rDate;
+
+   							
+
+   							var name = result[i].name;
+
+   							
+
+   							if(null == name){
+
+   								name = '';
+
+   							}else{
+
+								var lengName = name.length;
+
+								if(lengName > 25){
+
+									name = '**'+ name.substr(2, 25)+'.....'; 
+
+								}else{
+
+									name = '**'+ name.substr(2);	
+
+								}
+
+   							}
+
+   							
+
+   							strHtml += '<li>';
+
+   							strHtml += '	<span class="date">'+ hour +':'+ min +'</span>';
+
+   							strHtml += '	<div class="state">';
+
+   							if(state == 'S'){
+
+   								strHtml += '		<div class="stateList">';
+
+   								strHtml += '			<p class="txt">'+ name +'</p>';
+
+   								//strHtml += '			<span class="count">(<em>'+ result[i].rCnt +'</em> / '+ result[i].totCnt +')</span>';
+
+   								strHtml += '		</div>';
+
+   								
+
+   							}else if(state == 'P'){
+
+   								strHtml += '		<div class="stateList">';
+
+   								strHtml += '			<p class="txt">'+ name +'</p>';
+
+   								//strHtml += '			<span class="count">(<em>'+ result[i].rCnt +'</em> / '+ result[i].totCnt +')</span>';
+
+   								strHtml += '		</div>';   								
+
+   							}else{
+
+   								if(result[i].cmnt != null){
+
+   									var cmnt = result[i].cmnt;
+
+   									var lengCmnt = cmnt.length;
+
+   									if(lengCmnt > 20){ cmnt = cmnt.substr(0,20)+'.....'; }
+
+   									strHtml += '			['+ cmnt +']';	
+
+   								}else{
+
+   									strHtml += '			';
+
+   								}
+
+   							}
+
+   							
+
+   							rCnt += result[i].rCnt;
+
+   							rTotCnt += result[i].totCnt;
+
+   							totCnt += result[i].totCnt;
+
+   							
+
+   							bkClass = '';
+
+   						}
+
+   					}
+
+   					
+
+   					if('P' == state || rTotCnt <= rCnt || nowDate > rDate || maxDate < rDate || resDate > rDate){
+
+						bkClass = 'bk';
+
+						
+
+						if(state == 'S' && rTotCnt <= rCnt){
+
+							flagStr = '신청완료';
+
+							flag = false;
+
+						}else if('P' == state){
+
+							flagStr = '예약불가';
+
+							flag = false;
+
+						}else{
+
+							flagStr = '예약불가';
+
+							flag = false;
+
+						}
+
+					}else{
+
+						flagStr = '예약가능';
+
+						flag = true;
+
+					}
+
+					
+
+					strHtml += '	</div>';
+
+					strHtml += '	<span class="mid">';
+
+					if(flag){
+
+						strHtml += '		<a href="#" class="btns '+ bkClass +'" data-value="'+ rDate +'" data-value2="'+ time +'">'+ flagStr +'</a>';
+
+					}else{
+
+						strHtml += '		<a href="#" class="btns '+ bkClass +'" data-value="" data-value2="">'+ flagStr +'</a>';
+
+					}
+
+					strHtml += '	</span>';
+
+					strHtml += '</li>';
+
+   					
+
+   					var captionRight = $('#calendarLayerPop').find('div.caption.right');
+
+   					//captionRight.text('총 예약 인원 : '+ cnt +'명 / '+ totCnt +'명');
+
+   					
+
+   					$('#ulApplyList').empty();
+
+   					$('#ulApplyList').append(strHtml);
+
+   					
+
+   					$('#ulApplyList').find('a.btns').on('click' , function(e){
+
+   						e.preventDefault();
+
+   						
+
+   						var rDate = $(this).data('value');
+
+   						var rTime = $(this).data('value2');
+
+   						if(null != rDate && '' != rDate){
+
+   							doTourReserveForm(rDate, rTime);
+
+   						}
+
+   					});
+
+   				}
+
+   			},
+
+   			error: function(xhr, status, error) {
+
+   				alert(status);
+
+   			}
+
+   		});
+
+	}
+
+	
+
+	function doTourReserveForm(rDate, rTime){
+
+
+
+		
+
+		$('#rDate').val(rDate);
+
+		$('#rTime').val(rTime);
+
+		
+
+		var tourHisFCnt = '0';
+
+		if(tourHisFCnt > 0){
+
+			$("#TourFVo").attr("action", "/site/daejeon/tour/TourFReserveForm.do").submit();	
+
+		}else{
+
+			alert("견학신청 가능일이 없습니다.\n관리자에게 문의하여 주시기 바랍니다.");
+
+			return;
+
+		}
+
+	}
+
+	
+
+	function doLink(gab){
+
+		if(gab == 1){
+
+			$("#TourFVo").attr("action", "/site/daejeon/tour/TourFReserveMain.do").submit();
+
+		}else{
+
+			$("#TourFVo").attr("action", "/site/daejeon/tour/TourFReserveList.do").submit();
+
+		}
+
+	}
+
+
+
+	function loadCalendar(searchDate){
+
+		$.ajax({
+
+			type: "POST",
+
+			url: "/site/daejeon/tour/TourFReserveCalendar.do",
+
+			dataType : "html",
+
+			data : {"searchDate":searchDate},
+
+			success:function(html) {
+
+				$('#calendarWrap').html(html);
+
+			},
+
+			error: function(xhr, status, error) {
+
+				alert(status);
+
+			}
+
+		});
+
+	}
+
+	
+
+	$(function(){
+
+		loadCalendar('');
+
+		
+
+		var text = $('.txtList').text();
+
+		$('.txtList').html('<li>'+ text.replace(/(?:\r\n|\r|\n)/g, '<br />') +'</li>');
+
+	});
+
+
+
+/* 		var titleText = $("title").text().split('-')[0];
+
+		titleText += ">" + " 예약날짜선택";
+
+		$("title").text(titleText + "- 대검찰청"); */
+
+</script>
+
+
+
+		<form id="TourFVo" name="TourFVo" action="/official/site/daejeon/tour/TourFReserveMain.do.html" method="post">
+
+		<input id="rDate" name="rDate" type="hidden" value=""/>
+
+		<input id="rTime" name="rTime" type="hidden" value=""/>
+
+		<!-- CMS Area -->
+
+		<div class="tabArea">
+
+			<ul class="tab tab2">
+
+				<li class="on"><a href="#">견학신청<span class="blind">선택됨</span></a></li>
+
+				<li><a href="javascript:doLink(2);">예약확인변경</a></li>
+
+			</ul>
+
+		</div>
+
+		 
+
+		
+
+		<p class="txtList"></p>
+
+		</form>
+
+		<!-- 달력 -->
+
+		<div id="calendarWrap" class="calendarWrap">
+
+		</div>
+
+		<!-- //달력 -->
+
+		<!-- //CMS Area -->
+
+		
+
+		<!-- 레이어 팝업 : 신청현황 -->
+
+		<div id="calendarLayerPop" class="layerPop">
+
+			<div class="layerPopArea" >
+
+				<div class="layerHead">
+
+					<strong class="tit">신청현황</strong>
+
+				</div>
+
+				<div class="layerCont">
+
+				<!-- 내용 -->
+
+					<div class="calRange small">
+
+						<div class="calMonthCur">
+
+							<strong class="calCur"><em>0000</em>년 <em>00</em>월 <em>00</em>일</strong>
+
+						</div>
+
+					</div>
+
+					<!-- <div class="caption right">총 예약 인원 : 00명 / 00명</div> -->
+
+					<div class="applyList">
+
+						<ul id="ulApplyList">
+
+							<li>
+
+								<span class="date">00:00</span>
+
+								<div class="state">[행사진행]</div>
+
+								<span class="mid">
+
+									<a href="#" class="btns bk">예약불가</a>
+
+								</span>
+
+							</li>
+
+							<li>
+
+								<span class="date">00:00</span>
+
+								<div class="state">
+
+									<div class="stateList">
+
+										<p class="txt">**초등학교</p>
+
+										<!-- <span class="count">(<em>00</em> / 00)</span> -->
+
+									</div>
+
+									<div class="stateList">
+
+										<p class="txt">**초등학교</p>
+
+										<!-- <span class="count">(<em>00</em> / 00)</span> -->
+
+									</div>
+
+									<div class="stateList">
+
+										<p class="txt">예약가능</p>
+
+										<!-- <span class="count">(<em>00</em> / 00)</span> -->
+
+									</div>
+
+								</div>
+
+								<span class="mid">
+
+									<a href="#" class="btns bk">신청완료</a>
+
+								</span>
+
+							</li>
+
+							<li>
+
+								<span class="date">00:00</span>
+
+								<div class="state">
+
+									<!-- <span class="count">(<em>00</em> / 00)</span> -->
+
+								</div>
+
+								<span class="mid">
+
+									<a href="#" class="btns">예약하기</a>
+
+								</span>
+
+							</li>
+
+						</ul>
+
+					</div>
+
+				<!-- //내용 -->
+
+				</div>
+
+				<a href="#" class="btnLayerClose">레이어 닫기</a>
+
+			</div>
+
+		</div>
+
+		<!--// 레이어 팝업 : 신청현황 -->
+
+
+

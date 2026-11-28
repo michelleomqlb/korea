@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+<title>국가상징팝업 | 행정안전부</title>
+<link href="/symbols/popup.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="/official/js/common/jquery-1.11.3.min.js"></script>
+<script type="text/javascript" src="/symbols/slides.js"></script>
+<script type="text/javascript">
+<!--
+	function openerMovePage(url) {
+		opener.location.href = url;
+		self.close();
+	}
+//-->
+</script>
+<script type="text/javascript">
+<!--
+	function layer_open_p(el, p) {
+		var $p = $(p);
+
+		var temp = $('#' + el); //레이어의 id를 temp변수에 저장
+		var bg = temp.prev().hasClass('bg'); //dimmed 레이어를 감지하기 위한 boolean 변수 
+
+		if (bg) {
+			$('.layer').fadeIn();
+		} else {
+			temp.fadeIn(); //bg 클래스가 없으면 일반레이어로 실행한다.	
+		}
+
+		// 화면의 중앙에 레이어를 띄운다.
+
+		if (temp.outerHeight() < $(document).height())
+			temp.css('margin-top', '-' + temp.outerHeight() / 2 + 'px');
+		else
+			temp.css('top', '0px');
+		if (temp.outerWidth() < $(document).width())
+			temp.css('margin-left', '-' + temp.outerWidth() / 2 + 'px');
+		else
+			temp.css('left', '0px');
+
+		temp.find('a.cbtn_p').click(function(e) {
+			if (bg) {
+				$('.layer').fadeOut();
+			} else {
+				temp.fadeOut(); //'닫기'버튼을 클릭하면 레이어가 사라진다.
+				$p.focus();
+			}
+
+			e.preventDefault();
+
+		});
+		$('.layer .bg').click(function(e) {
+			$('.layer').fadeOut();
+			e.preventDefault();
+		});
+	}
+//-->
+</script>
+</head>
+<body class="nation">
+	<div id="n_wrap_box">
+		<div class="n_wrap">
+			<div class="p_left">
+				<div class="n_icon">
+					<div class="ni1">
+						<p class="title">
+							<strong>국가상징</strong>이란?
+							<span>
+								<a href="#">자세히..</a>
+							</span>
+						</p>
+						<p class="conts">
+							한 나라의 공식적인 표상으로서 <br>우리나라는
+							<span>
+								태극기 · 애국가 · <br> 무궁화 · 국새 · 나라문장
+							</span>
+							을 <br>국가상징으로 하고 있습니다.
+						</p>
+					</div>
+					<div class="ni2">
+						<p class="one">
+							<img src="/symbols/images/frt/popup/national/n_icon_book.gif" alt="홍보책자" />
+							<span>
+								<img src="/symbols/images/frt/popup/national/bg_file.gif" alt="첨부파일" />
+								<a href="#">한글</a>
+							</span>
+						</p>
+						<p>
+							<a href="#" target="blank" title="새창">
+								<img src="/symbols/images/frt/popup/national/n_avi.gif" alt="어린이용 홍보동영상" />
+							</a>
+						</p>
+						<p>
+							<a href="#">
+								<img src="/symbols/images/frt/popup/national/n_icon_book2.gif" alt="어린이용 교육책자 - 대한민국 5대 상징물을 찾아라!" />
+							</a>
+						</p>
+						<p>
+							<a href="#">
+								<img src="/symbols/images/frt/popup/national/n_icon_book3.png" alt="어린이용 교육책자 - 대한민국 5대 국가상징 알아보기" />
+							</a>
+						</p>
+					</div>
+				</div>
+				<div class="gugki_how">
+					<div class="gugki_1">
+						<h3>국기 다는 방법</h3>
+						<a href="#">
+							<img src="/symbols/images/frt/popup/national/how_popzone_1.gif" alt="경축일 및 평일, 조의를 표하는 날(조기)" />
+						</a>
+					</div>
+				</div>
+				<div class="gugki_how">
+					<div class="gugki_2">
+						<h3>
+							국기를 다는 날
+							<span>(국경일 및 기념일)</span>
+						</h3>
+						<a href="#">
+							<img src="/symbols/images/frt/popup/national/how_popzone_2.gif"
+								alt="3월 1일(3·1절), 6월 6일(현충일, 조기), 7월 17일(제헌절), 8월 5일(광복절), 10월 1일(국군의 날), 10월 3일(개천절), 10월 9일(한글날) ※국기는 매일 24시간 달 수 있음" />
+						</a>
+					</div>
+				</div>
+				<div class="gugki_know">
+					<h3>국기 자세히 알아보기</h3>
+					<p>
+						<span>
+							<a href="#">태극기의 내력과 담긴 뜻</a>
+						</span>
+						<span>
+							<a href="#">국기의 제작</a>
+						</span>
+						<span>
+							<a href="#">국기의 게양</a>
+						</span>
+						<br>
+						<a href="#">국기의 관리</a>
+					</p>
+				</div>
+				<div class="link_site">
+					<h3>국기 관련자료</h3>
+					<ul class="b_file">
+						<li>
+							<a href="#">태극기 홍보 책자</a>
+						</li>
+						<li>
+							<a href="#lay7" onclick="layer_open_p('layer7', this); return false;">태극기 이미지(파일, 사진)</a>
+							<div id="layer7" class="pop-layer_p">
+								<div class="pop-container">
+									<div class="pop-conts">
+										<!--content //-->
+										<p class="ctxt mb20">
+											<a href="#">1. 태극기 파일.zip</a>
+											<br>
+											<a href="#">2. 태극기 사진.zip</a>
+										</p>
+										<div class="btn-r_p">
+											<a href="#" class="cbtn_p">Close</a>
+										</div>
+										<!--// content-->
+									</div>
+								</div>
+							</div>
+						</li>
+						<li>
+							<a href="#">태극기 홍보 리플릿 (1)</a>
+						</li>
+						<li>
+							<a href="#">태극기 홍보 리플릿 (2)</a>
+						</li>
+					</ul>
+					<ul class="b_check">
+						<li>
+							<a href="#" target="blank" title="새창">대한민국국기법</a>
+						</li>
+						<li>
+							<a href="#" target="blank" title="새창">대한민국국기법시행령</a>
+						</li>
+						<li>
+							<a href="#" target="blank" title="새창">국기의 게양·관리 및 선양에 관한 규정</a>
+						</li>
+					</ul>
+				</div>
+				<div class="gugmu_know">
+					<h3>국무회의 알아보기</h3>
+					<div style="padding-top: 55px; word-break: auto-phrase;">
+						<table>
+							<caption>국가기록원 (국무회의 기록), 문화체육관광부 (정책브리핑), 행정안전부 (정보공개포털), 행정안전부 (홈페이지)로 구분된 국무회의 알아보기 표</caption>
+							<tbody>
+								<tr>
+									<th rowspan="4" scope="rowgroup" class="pt10"><a href="#" style="color:#105a97; font-weight:bold;">&nbsp;&nbsp;국가기록원 (국무회의 기록)</a></th>
+									<td class="pt10">1. 국무회의 개요 및 변천사, 연혁 법령</td>
+								</tr>
+								<tr>
+									<td>2. 회의록(날짜·회차별 검색) 및 의안 정보 검색</td>
+								</tr>
+								<tr>
+									<td>&nbsp;&nbsp;- ’49년부터 ‘03. 3월까지 기록물 열람</td>
+								</tr>
+								<tr>
+									<td>&nbsp;&nbsp;* 열람방법 : 기록정보콘텐츠 → 기록데이터베이스 → 국무회의 기록</td>
+								</tr>
+								<tr>
+									<th rowspan="2" scope="rowgroup" class="pt10"><a href="#" style="color:#105a97; font-weight:bold;">&nbsp;&nbsp;문화체육관광부 (정책브리핑)</a></th>
+									<td class="pt10">1. “국무회의 브리핑” 모두 말씀(대통령, 국무총리)</td>
+								</tr>
+								<tr>
+									<td>2. 의사일정(의안명, 결과), 심의 안건의 주요 내용 열람</td>
+								</tr>
+								<tr>
+									<th rowspan="2" scope="rowgroup" class="pt10"><a href="#" style="color:#105a97; font-weight:bold;">&nbsp;&nbsp;행정안전부 (정보공개포털)</a></th>
+									<td class="pt10">1. 검색 창에 “국무회의 회의록” 입력 후 열람</td>
+								</tr>
+								<tr>
+									<td>&nbsp;&nbsp;- ‘14. 3월부터 국무회의록 공개</td>
+								</tr>
+								<tr>
+									<th rowspan="2" scope="rowgroup" class="pt10"><a href="#" style="color:#105a97; font-weight:bold;">&nbsp;&nbsp;행정안전부 (홈페이지)</a></th>
+									<td class="pt10">1. 정보공개 → 국무·차관회의록 게시판</td>
+								</tr>
+								<tr>
+									<td>&nbsp;&nbsp;- ‘03년 1월부터 결재 완료된 국무·차관회의록 공개</td>
+								</tr>
+							</tabody>
+						</table>
+					</div>
+				</div>
+			</div>
+			<div class="p_right">
+				<div class="p_wid">
+					<div class="n_anthem">
+							<img src="/symbols/images/frt/popup/national/bg_n_anthem.gif" alt="국가 애국가" />
+							<p>
+								<span>
+									<a href="#">애국가의 내력</a>
+								</span>
+								<a href="#">애국가 제창 및 연주</a>
+							</p>
+							<!-- <ul class="b_file">  -->
+							<ul>
+								<li>
+									<!-- <a href="#">• 애국가 악보</a>  -->
+									<a href="#">
+										<span style="color: #CE2949;">•</span> 애국가 악보
+									</a>
+								</li>
+								<li>
+									<!-- <a href="#lay1" onclick="layer_open_p('layer1', this); return false;">• 애국가 듣기</a>  -->
+									<a href="#" style="margin-left: 10px;">
+										<span style="color: #CE2949;">•</span> 애국가 듣기
+									</a>
+									<!-- 
+									<div id="layer1" class="pop-layer_p">
+										<div class="pop-container">
+											<div class="pop-conts">
+												<p class="ctxt mb20">
+													<a href="#" download="애국가 1절.mp3">1. 애국가 1절.mp3</a>
+													<br>
+													<a href="#" download="애국가 1-4절.mp3">2. 애국가 1절~4절.mp3</a>
+												</p>
+												<div class="btn-r_p">
+													<a href="#" class="cbtn_p">Close</a>
+												</div>
+											</div>
+										</div>
+									</div>
+									-->
+								</li>
+								<li>
+									<!-- <a href="#lay2" onclick="layer_open_p('layer2', this); return false;">• 애국가 동영상</a> -->
+									<a href="#">
+										<span style="color: #CE2949;">•</span> 애국가 동영상
+									</a>
+									<!-- 
+									<div id="layer2" class="pop-layer_p">
+										<div class="pop-container">
+											<div class="pop-conts">
+												<p class="ctxt mb20">
+													<a href="#">1. 애국가 동영상 1절.zip</a>
+													<br>
+													<a href="#">2. 애국가 동영상 1절~4절.zip</a>
+												</p>
+												<div class="btn-r_p">
+													<a href="#" class="cbtn_p">Close</a>
+												</div>
+											</div>
+										</div>
+									</div>
+									-->
+								</li>
+								<li>
+									<!-- <a href="#">• 애국가 가사</a> -->
+									<a href="#" style="margin-left: 10px;">
+										<span style="color: #CE2949;">•</span> 애국가 가사
+									</a>
+								</li>
+							</ul>
+					</div>
+					<div class="stamp">
+						<img src="/symbols/images/frt/popup/national/bg_stamp.gif" alt="나라도장 국새" />
+						<p>
+							<span>
+								<a href="#">국새의 내력</a>
+							</span>
+							<a href="#">제5대 국새</a>
+							<br>
+							<a href="#">대한민국 국새 변천 현황</a>
+						</p>
+						<ul>
+							<li class="b_check">
+								<a href="#" target="blank" title="새창">국새규정</a>
+							</li>
+							<li class="b_file">
+								<a href="#">제5대 국새 백서</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="p_wid2">
+					<div class="beautiful">
+						<img src="/symbols/images/frt/popup/national/bg_beautiful.gif" alt="국화 무궁화" />
+						<p>
+							<span>
+								<a href="#">무궁화의 내력</a>
+							</span>
+							<a href="#">무궁화 자세히 알아보기</a>
+							<br>
+							<a href="#">무궁화의 활용</a>
+						</p>
+						<ul class="b_file">
+							<li>
+								<a href="#">아름다운 무궁화 가꾸기</a>
+							</li>
+							<li>
+								<a href="#lay8" onclick="layer_open_p('layer8', this); return false;">무궁화 이미지(사진)</a>
+								<div id="layer8" class="pop-layer_p">
+									<div class="pop-container">
+										<div class="pop-conts">
+											<!--content //-->
+											<p class="ctxt mb20">
+												<a href="#">1. 무궁화사진_백단심계.zip</a>
+												<br>
+												<a href="#">2. 무궁화사진_홍단심계.zip</a>
+											</p>
+											<div class="btn-r_p">
+												<a href="#" class="cbtn_p">Close</a>
+											</div>
+											<!--// content-->
+										</div>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</div>
+					<div class="n_sentence">
+						<img src="/symbols/images/frt/popup/national/bg_n_sentence.gif" alt="문장 나라문장" />
+						<p>
+							<a href="#">나라문장의 의미 및 사용방법</a>
+						</p>
+						<ul>
+							<li class="b_check">
+								<a href="#" target="blank" title="새창">나라문장 규정</a>
+							</li>
+							<li class="b_file">
+								<a href="#">나라문장 이미지</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="n_date">
+					<h3>
+						<img src="/symbols/images/frt/popup/national/h3_title_05.gif" alt="국민의례시 필요한자료모음" />
+					</h3>
+					<div class="n_t">
+						<div class="n_symphony">
+							<p>
+								<span>
+									<a href="#">국기에 대한 예의</a>
+								</span>
+								<a href="#">국민의례 절차</a>
+							</p>
+							<p class="b_check">
+								<a href="#" target="_blank" title="새창">국민의례 규정</a>
+							</p>
+							<div class="gh">
+								<h4>교향악</h4>
+								<ul class="b_file">
+									<li>
+										<a href="#lay3" onclick="layer_open_p('layer3', this); return false;">국기에 대한 경례곡(7가지버전)</a>
+										<div id="layer3" class="pop-layer_p">
+											<div class="pop-container">
+												<div class="pop-conts">
+													<!--content //-->
+													<p class="ctxt mb20">
+														<a href="#">1. 국기에 대한 경례(맹세문 없음).mp3</a>
+														<br>
+														<a href="#">2. 국기에 대한 경례(맹세문 성인남자).mp3</a>
+														<br>
+														<a href="#">3. 국기에 대한 경례(맹세문 성인여자).mp3</a>
+														<br>
+														<a href="#">4. 국기에 대한 경례(맹세문 남자어린이).mp3</a>
+														<br>
+														<a href="#">5. 국기에 대한 경례(맹세문 여자어린이).mp3</a>
+														<br>
+														<a href="#">6. 국기에 대한 경례(맹세문 남녀어린이).mp3</a>
+														<br>
+														<a href="#">7. 국기에 대한 경례(무전주 애국가).mp3</a>
+														<br>
+														<a href="#">8. 국기에 대한 경례(맹세문).txt</a>
+													</p>
+													<div class="btn-r_p">
+														<a href="#" class="cbtn_p">Close</a>
+													</div>
+													<!--// content-->
+												</div>
+											</div>
+										</div>
+									</li>
+									<li>
+										<a href="#lay4" onclick="layer_open_p('layer4', this); return false;">애국가제창(1절, 1~4절, 동영상)</a>
+										<div id="layer4" class="pop-layer_p">
+											<div class="pop-container">
+												<div class="pop-conts">
+													<!--content //-->
+													<p class="ctxt mb20">
+														<a href="#" download="애국가 1절.mp3">1. 애국가 1절.mp3</a>
+														<br>
+														<a href="#" download="애국가 1-4절.mp3">2. 애국가 1절~4절.mp3</a>
+														<br>
+														<a href="#">3. 애국가 동영상 1절.zip</a>
+														<br>
+														<a href="#">4. 애국가 동영상 1절~4절.zip</a>
+														<br>
+														<a href="#">5. 애국가 가사.txt</a>
+													</p>
+													<div class="btn-r_p">
+														<a href="#" class="cbtn_p">Close</a>
+													</div>
+													<!--// content-->
+												</div>
+											</div>
+										</div>
+									</li>
+									<li>
+										<a href="#">묵념곡</a>
+									</li>
+								</ul>
+							</div>
+							<div class="traditional">
+								<h4>국악</h4>
+								<ul class="b_file">
+									<li>
+										<a href="#lay5" onclick="layer_open_p('layer5', this); return false;">국기에 대한 경례곡(7가지버전)</a>
+										<div id="layer5" class="pop-layer_p">
+											<div class="pop-container">
+												<div class="pop-conts">
+													<!--content //-->
+													<p class="ctxt mb20">
+														<a href="#">1. 국기에 대한 경례(맹세문없음).mp3</a>
+														<br>
+														<a href="#">2. 국기에 대한 경례(맹세문 성인남자).mp3</a>
+														<br>
+														<a href="#">3. 국기에 대한 경례(맹세문 성인여자).mp3</a>
+														<br>
+														<a href="#">4. 국기에 대한 경례(맹세문 남자어린이).mp3</a>
+														<br>
+														<a href="#">5. 국기에 대한 경례(맹세문 여자어린이).mp3</a>
+														<br>
+														<a href="#">6. 국기에 대한 경례(맹세문 남녀어린이).mp3</a>
+														<br>
+														<a href="#">7. 국기에 대한 경례(무전주 애국가).mp3</a>
+														<br>
+														<a href="#">8. 국기에 대한 경례(맹세문).txt</a>
+													</p>
+													<div class="btn-r_p">
+														<a href="#" class="cbtn_p">Close</a>
+													</div>
+													<!--// content-->
+												</div>
+											</div>
+										</div>
+									</li>
+									<li>
+										<a href="#lay6" onclick="layer_open_p('layer6', this); return false;">애국가제창(1절, 1~4절)</a>
+										<div id="layer6" class="pop-layer_p">
+											<div class="pop-container">
+												<div class="pop-conts">
+													<!--content //-->
+													<p class="ctxt mb20">
+														<a href="#" download="애국가 1절.mp3">1. 애국가 1절.mp3</a>
+														<br>
+														<a href="#" download="애국가 1-4절.mp3">2. 애국가 1절~4절.mp3</a>
+														<br>
+														<a href="#">3. 애국가 가사.txt</a>
+													</p>
+													<div class="btn-r_p">
+														<a href="#" class="cbtn_p">Close</a>
+													</div>
+													<!--// content-->
+												</div>
+											</div>
+										</div>
+									</li>
+									<li>
+										<a href="#">묵념곡</a>
+									</li>
+								</ul>
+							</div>
+							<p class="cont">
+								본 자료는 반드시 국민의례 등 비영리 공익 목적으로만 사용하여 주시기 바랍니다.<br>
+								<span>* 저작권 : 한국방송공사(KBS)</span>
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<p class="b_btn">
+			<a href="#" target="blank" title="새창">
+				<img src="/symbols/images/frt/popup/national/btn_eng.gif" alt="국가상징 영문 홈페이지" />
+			</a>
+			<a href="#" target="blank" title="새창">
+				<img src="/symbols/images/frt/popup/national/btn_chd.gif" alt="국가상징 어린이 홈페이지" />
+			</a>
+			<a href="javascript:window.close();">
+				<img src="/symbols/images/frt/popup/national/btn_close.gif" alt="닫기" />
+			</a>
+		</p>
+	</div>
+	<script type="text/javascript">
+	$(document).ready(function() {
+		$('#slides').slidesjs(
+		{
+			width : 393,
+			height : 140,
+			navigation : {
+				active : false
+			},
+			pagination : {
+				effect : "fade"
+			},
+			play : {
+				active : true,
+				auto : true,
+				interval : 5000,
+				swap : true
+			},
+			effect : {
+				slide : {
+					speed : 800
+				},
+				fade : {
+					speed : 300
+				}
+			},
+			callback : {
+				loaded : function(number) {
+					$('a[title="Play"]').css({'right' : '10px'}).html('<img src="/symbols/images/frt/main/right_banner_next.gif" alt="play"/>');
+					$('a[title="Stop"]').css({'right' : '10px'}).html('<img src="/symbols/images/frt/main/right_banner_stop.gif" alt="stop">');
+				}
+			}
+		});
+	});
+	</script>
+	<!-- AceCounter Log Gathering Script V.72.2013010701 -->
+	<!-- AceCounter Log Gathering Script End -->
+</body>
+</html>

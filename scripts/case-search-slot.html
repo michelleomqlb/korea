@@ -1,0 +1,48 @@
+<h2 class=p_title>
+ <p>案件查詢</p>
+ </h2>
+ <script></script>
+ <script></script>
+<style></style>
+ <div class=ap>
+ <div class="detail form_box">
+ 
+ <div class=d_sub>
+ <div class=sub_list>
+ <form name=dataForm id=dataForm method=post action=/api/citizen/case-search novalidate>
+ <ul id=caseSearchFields>
+ <li>
+ <div class=title><label class=form-check-label for=citizenName><span class=star>*</span>姓名</label></div>
+ <div class="con w-100"><input type=text class=form-control id=citizenName name=citizenName value placeholder=請輸入姓名 maxlength=40 autocomplete=name>
+ <div id=citizenNameError class="flex mobil_block" style=flex-wrap:wrap></div>
+ </div>
+ </li>
+ <li>
+ <div class=title><label class=form-check-label for=certificateNumber><span class=star>*</span>身分證字號</label></div>
+ <div class="con w-100"><input type=text class=form-control id=certificateNumber name=certificateNumber value placeholder=請輸入身分證字號 maxlength=20 autocomplete=off>
+ <div id=certificateNumberError class="flex mobil_block" style=flex-wrap:wrap></div>
+ </div>
+ </li>
+ <li>
+ <div class=title><label class=form-check-label for=caseNumber><span class=star>*</span>案件編號</label></div>
+ <div class="con w-100"><input type=text class=form-control id=caseNumber name=caseNumber value placeholder=請輸入案件編號 maxlength=40 autocomplete=off>
+ <div id=caseNumberError class="flex mobil_block" style=flex-wrap:wrap></div>
+ </div>
+ </li>
+ </ul>
+ <div id=caseSearchMessage hidden></div>
+ <ul id=caseSearchResult hidden></ul>
+ </form>
+ </div>
+ </div>
+ </div>
+ </div>
+ <div class=page>
+ <div class=button>
+ <ul>
+ <li class=first title=確定送出><a href=# title=確定送出 id=create><i class="zi zi_check"></i> 確定送出</a></li>
+ <li class=pre title=清除重填><a href=# title=清除重填 id=reset><i class="zi zi_times"></i> 清除重填</a></li>
+ </ul>
+ </div>
+ </div>
+ 

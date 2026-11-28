@@ -1,0 +1,26 @@
+{
+  "name": "cib-online-report-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online report customer service prototype for CIB public service flow.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/app.js && node --check public/video-session.js",
+    "test": "node --test tests/video-session.test.cjs tests/app-workflow.test.cjs tests/site-content.test.cjs"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@supabase/supabase-js": "^2.56.0",
+    "agora-token": "^2.0.5",
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "multer": "^2.0.2",
+    "pdf-lib": "^1.17.1",
+    "socket.io": "^4.7.5"
+  },
+  "optionalDependencies": {
+    "better-sqlite3": "^11.2.1"
+  }
+}

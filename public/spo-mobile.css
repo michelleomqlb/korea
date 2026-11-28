@@ -1,0 +1,602 @@
+.ui-m .schWrap{position:absolute;top:40px;left:0;z-index:999;width:100%;height:55px;padding:7px 15px;background:#ffffff;}
+.ui-m .schWrap .schArea{height:41px;padding-right:38px;border:2px solid #346d94;border-radius:20px;background:#346d94;}
+.ui-m .schWrap .schArea > label{overflow:hidden;position:absolute;left:-9999em;width:0;height:0;margin:0;padding:0;text-indent:-9999em;}
+.ui-m .schWrap .schArea > div{height:37px;padding:0 45px 0 25px;border-radius:18px;background:#f0f0f0;}
+.ui-m .schWrap .schArea input[type="text"]{display:block;height:37px;padding:0 0 0 5px;border:0;background:transparent;font-size:15px;line-height:37px;outline:none;}
+.ui-m .schWrap .schArea .btnSearch{overflow:hidden;display:inline-block;position:absolute;top:9px;right:55px;width:45px;height:37px;background:url('https://www.spo.go.kr/images/common/btn_schs_m.png') no-repeat center center;background-size:45px 37px;text-indent:-999px;}
+.ui-m .schWrap .schArea .schClose{position:absolute;top:7px;right:15px;z-index:999;}
+.ui-m .schWrap .schArea .schClose a{overflow:hidden;display:block;width:40px;height:41px;background:url('https://www.spo.go.kr/images/common/btn_schon_m.png') no-repeat 10px 13px;background-size:14px 14px;text-indent:-999px;}
+.ui-m body{position:relative;}
+.ui-m .nuri{padding: 5px 0 35px;border-bottom:1px solid #f2f2f2}
+.ui-m .nuri .sub{position:fixed;width:1100px;height:0px;margin:0 auto;text-align:left;border-bottom:0px;padding-left:1.4em;}
+.ui-m .header{position:fixed;  top:0; left:0;z-index:1000;width:100%;min-height:55px;background:#ffffff;}
+.ui-m .header.fixed{border-bottom:1px solid #eee;}
+.ui-m .header .top{position:relative;height:55px;}
+.ui-m .header .top .logo a{overflow:hidden;display:block;position:absolute;top:0;left:0;width:361px;height:55px;background:url('https://www.spo.go.kr/images/common/bg_logo_ho.png') no-repeat 15px 7px;background-size:139px 36px;text-indent:-9999px;}
+.ui-m .local .header .top .logo a{overflow:hidden;display:block;position:absolute;top:0;left:0;width:61px;height:55px;background:url('https://www.spo.go.kr/images/common/bg_logolocal_m.png') no-repeat 15px 7px;background-size:46px 42px;text-indent:-9999px;}
+.ui-m .header .top .util{display:none;}
+.ui-m .header .btn{position:absolute;}
+.ui-m .header .btn a{overflow:hidden;display:block;width:50px;height:56px;text-indent:-999px;}
+.ui-m .header .btn.search{top:40px;right:50px;}
+.ui-m .header .btn.search a{background:url('https://www.spo.go.kr/images/common/btn_sch_m.png') no-repeat center center;background-size:19px 18px;}
+.ui-m .header .btn.allmenu{top:40px;right:0;}
+.ui-m .header .btn.allmenu a{background:url('https://www.spo.go.kr/images/common/btn_allmenu_m.png') no-repeat center center;background-size:19px 18px;}
+.ui-m .header .gnbWrap{display:none;}
+.ui-m .header #gnb{text-align:center;}
+.ui-m .header #gnb > img{width:auto;height:55px;}
+.ui-m .allMenuWrap{position:fixed;top:0;bottom:0;left:0;right:0;z-index:999;}
+.ui-m .allMenuDim{position:fixed;top:0;bottom:0;left:0;right:0;background-color:#000000;opacity:.2;}
+.ui-m .allMenuBox{position:absolute;top:0;bottom:0;right:0;width:360px;background:#ffffff;}
+.ui-m .allMenuBox dl{height:100%;}
+.ui-m .allMenuBox dt{height:60px;background:#346d94;font-size:22px;color:#ffffff;line-height:62px;text-align:center;}
+.ui-m .allMenuBox dt span{display:none;}
+.ui-m .allMenuBox dd{height:calc(100% - 60px);}
+.ui-m .allMenuBox dd .util{position:relative;z-index:999;padding:7px 15px;background:#346d94;font-size:0;line-height:0;text-align:left;}
+.ui-m .allMenuBox dd .util .ls{display:inline-block;width:33.33%;vertical-align:top;}
+.ui-m .allMenuBox dd .util .ls a.nation,
+.ui-m .allMenuBox dd .util .ls a.history{display:block;height:30px;color:#a4daff;font-size:14px;line-height:30px;font-weight:bold;text-align:center;}
+.ui-m .allMenuBox dd .util .ls a.nation{position:relative;}
+.ui-m .allMenuBox dd .util .ls a.nation:after{content:'';display:inline-block;position:absolute;top:7px;right:0;width:1px;height:15px;background-color:#2f5c7b;}
+.ui-m .allMenuBox dd .util .ls a.btnLogout{display:inline-block;margin-top:2px;padding:0 5px;height:25px;border:1px solid #a4daff;line-height:25px;font-weight:normal;}
+.ui-m .allMenuBox dd .util .language{position:relative;width:33.34%;}
+.ui-m .allMenuBox dd .util .language span{display:inline-block;position:absolute;top:0;left:0;padding:0 8px;width:100%;border:1px solid #346d94;border-top:0;}
+.ui-m .allMenuBox dd .util .language a{display:none;padding-right:14px;box-sizing:border-box;width:100%;height:30px;color:#ffffff;font-size:14px;line-height:30px;font-weight:bold;text-align:left;letter-spacing:-1px;}
+.ui-m .allMenuBox dd .util .language a.now{display:block;background:url('https://www.spo.go.kr/images/common/bg_lang_m.png') no-repeat 100% 11px;background-size:12px 7px;}
+.ui-m .allMenuBox dd .util .language.on span{border-color:#346d94;background:#ffffff;}
+.ui-m .allMenuBox dd .util .language.on a{display:block;color:#666666;}
+.ui-m .allMenuBox dd .util .language.on a.now{color:#346d94;background:url('https://www.spo.go.kr/images/common/bg_langon_m.png') no-repeat 100% 11px;background-size:12px 7px;}
+.ui-m .allMenuBox .allMenuClose{position:absolute;top:20px;right:20px;}
+.ui-m .allMenuBox .allMenuClose a{overflow:hidden;display:block;width:20px;height:20px;background:url('https://www.spo.go.kr/images/common/btn_allmclose_m.png') no-repeat top left;background-size:20px 20px;text-indent:-999px;}
+.ui-m .allMenuList{background:#ebebeb;height:calc(100% - 55px) !important;}
+.ui-m .menu{position:relative;width:100%;height:100%;text-align:left;}
+.ui-m .menu .dep1{width:100%;}
+.ui-m .menu .dep1 > a{display:table-cell;width:90px;height:65px;padding:10px 16px;border-bottom:1px solid #dddddd;font-size:14px;color:#666666;text-align:center;vertical-align:middle;}
+.ui-m .menu .dep2Box{display:none;position:absolute;top:0;left:90px;bottom:0;width:calc(100% - 90px);background:#ffffff;}
+.ui-m .menu .dep2List{padding:0 20px;}
+.ui-m .menu .dep2List span{display:block;height:65px;border-bottom:1px solid #333333;font-size:18px;font-weight:bold;line-height:67px;color:#333333;}
+.ui-m .menu .dep2List .scroll{position:absolute;top:65px;bottom:25px;left:20px;width:230px;}
+.ui-m .menu .dep2List .scroll ul{overflow:hidden;overflow-y:auto;height:100%;-webkit-overflow-scrolling:touch;}
+.ui-m .menu .dep1.on > a{background:#ffffff;color:#004975;font-weight:bold;}
+.ui-m .menu .dep1.on .dep2Box{display:block;}
+.ui-m .dep2List a{display:block;vertical-align:top;font-size:15px;line-height:18px;}
+.ui-m .dep2List li.dep2{border-bottom:1px solid #dddddd;}
+.ui-m .dep2List li.dep2 > a{position:relative;padding:12px 30px 10px 10px;font-weight:bold;}
+.ui-m .dep2List li.dep2 > a:before{content:'';display:inline-block;position:absolute;top:14px;right:10px;width:12px;height:12px;background:url('https://www.spo.go.kr/images/common/bg_lnb_m.png') no-repeat 0 -36px;background-size:12px 60px;}
+.ui-m .dep2List li.dep2 > a:hover,
+.ui-m .dep2List li.dep2 > a:focus{color:#346d94;text-decoration:none;}
+.ui-m .dep2List li.dep2 > a:hover:before,
+.ui-m .dep2List li.dep2 > a:focus:before,
+.ui-m .dep2List li.dep2.on > a:before{background:url('https://www.spo.go.kr/images/common/bg_lnb_m.png') no-repeat 0 -48px;background-size:12px 60px;}
+.ui-m .dep2List li.dep2.on > a{color:#333333;text-decoration:none;}
+.ui-m .dep2List li.dep2.sub > a:before{background:url('https://www.spo.go.kr/images/common/bg_lnb_m.png') no-repeat 0 0;background-size:12px 60px;}
+.ui-m .dep2List li.dep2.sub > a:hover:before,
+.ui-m .dep2List li.dep2.sub > a:focus:before{background:url('https://www.spo.go.kr/images/common/bg_lnb_m.png') no-repeat 0 -12px;background-size:12px 60px;}
+.ui-m .dep2List li.dep2.sub.active > a:before,
+.ui-m .dep2List li.dep2.sub.active > a:hover:before,
+.ui-m .dep2List li.dep2.sub.active > a:focus:before,
+.ui-m .dep2List li.dep2.sub.on > a:before,
+.ui-m .dep2List li.dep2.sub.on > a:hover:before,
+.ui-m .dep2List li.dep2.sub.on > a:focus:before{background:url('https://www.spo.go.kr/images/common/bg_lnb_m.png') no-repeat 0 -24px;background-size:12px 60px;}
+.ui-m .dep2List li.dep2 > ul{display:none;padding-bottom:4px;}
+.ui-m .dep2List li.dep2.on > ul{display:block;}
+.ui-m .dep2List li.dep2 li.dep3 > a{padding:7px 30px 7px 10px;color:#666666;}
+.ui-m .dep2List li.dep2 li.dep3 > a:hover,
+.ui-m .dep2List li.dep2 li.dep3 > a:focus,
+.ui-m .dep2List li.dep2 li.dep3.on > a{text-decoration:underline;color:#004975;}
+.ui-m .dep2List a.new:after{margin-top:-2px;}
+.ui-m #container{width:100%;padding:105px 0 70px 0;background:#ffffff;}
+.ui-m #content{float:none;width:100%;margin:0;}
+.ui-m .contWrap{padding:10px 15px 0 15px;}
+.ui-m .contWrap > h4:first-child{margin-top:0;}
+.ui-m .lnbWrap{display:none;}
+.ui-m .topWrap{display:none;}
+.ui-m .siteWrap{position:relative;padding-top:40px;background:#ffffff;}
+.ui-m .siteWrap.on{position:fixed;top:0;left:0;right:0;bottom:0;z-index:1000;overflow-y:auto !important;}
+.ui-m .siteWrap .siteList{width:100%;height:100%;padding:0 15px 25px 15px;-webkit-overflow-scrolling:touch;}
+.ui-m .siteWrap a.open{display:block;width:100%;height:43px;border:1px solid #dddddd;font-weight:bold;font-size:15px;line-height:41px;text-align:center;}
+.ui-m .siteWrap a.open:after{content:'';display:inline-block;width:8px;height:13px;margin-left:10px;background:url('https://www.spo.go.kr/images/common/btn_sitelist.png') no-repeat top left;background-size:8px 13px;vertical-align:middle;}
+.ui-m .siteWrap.on a.open{display:none;}
+.ui-m .siteWrap a.close{overflow:hidden;display:block;position:fixed;top:15px;right:15px;width:20px;height:20px;background:url('https://www.spo.go.kr/images/common/btn_popclose.png') no-repeat top left;background-size:20px;text-indent:-999px;z-index:1001;}
+.ui-m .siteWrap .popBox dt{padding:0 0 10px 0;font-size:22px;text-align:center;}
+.ui-m .siteWrap .site{}
+.ui-m .siteWrap .site a{display:block;color:#666666;}
+.ui-m .siteWrap .site a.high{position:relative;margin-bottom:14px;padding-top:17px;font-weight:bold;font-size:20px;line-height:1;color:#333333;}
+.ui-m .siteWrap .site a.high:before{display:block;content:'';clear:both;width:33px;height:2px;background:#333;position:absolute;top:0;left:0;}
+.ui-m .siteWrap .site a.high:after{}
+.ui-m .siteWrap .site a.high.solo{margin-bottom:12px;}
+.ui-m .siteWrap .site a.main{display:table-cell;width:33.33%;padding:12px 0;font-size:14px;font-weight:bold;color:#333333;}
+.ui-m .siteWrap .site > li{padding:40px 0 25px 0;border-top:1px solid #dddddd;}
+.ui-m .siteWrap .site > li:first-child{border:0;padding-top:22px;}
+.ui-m .siteWrap .site > li > span{display:inline-block;height:35px;margin-bottom:15px;border-bottom:1px solid #333333;font-size:20px;line-height:1;font-weight:bold;}
+.ui-m .siteWrap .site > li > div{display:table;width:100%;}
+.ui-m .siteWrap .site ul.list{overflow:hidden;display:table-cell;vertical-align:top;}
+.ui-m .siteWrap .site ul.list > li{float:left;width:50%;}
+.ui-m .siteWrap .site ul.list > li > a{padding:12px 0;}
+.ui-m .siteWrap .site ul.seoul{overflow:hidden;}
+.ui-m .siteWrap .site ul.seoul > li{float:left;width:50%;}
+.ui-m .siteWrap .site ul.seoul > li a{font-size:14px;font-weight:bold;color:#333333;}
+.ui-m .footerWrap{width:100%;border-top:1px solid #c2c2c2;background:#e9e9e9;}
+.ui-m .footer{padding-bottom:30px;}
+.ui-m .footer .menu{overflow:hidden;margin-bottom:-1px;}
+.ui-m .footer .menu li{float:left;width:50%;margin-top:-1px;border-top:1px solid #dddddd;border-bottom:1px solid #dddddd;text-align:center;}
+.ui-m .footer .menu li:nth-child(odd){border-right:1px solid #dddddd;}
+.ui-m .footer .menu li:nth-child(1),
+.ui-m .footer .menu li:nth-child(2){margin-top:0;border-top:0;}
+.ui-m .footer .menu li a{display:block;height:33px;line-height:33px;color:#666666;}
+.ui-m .footer .menu li a.em{color:#2d4f87;font-weight:bold; text-decoration:underline;}
+.ui-m .footer .inner{position:relative;min-height:65px;padding:25px 20px 20px 130px;border-top:1px solid #c2c2c2;font-size:12px;line-height:16px;}
+.ui-m .footer .logo{overflow:hidden;display:inline-block;position:absolute;top:25px;left:40px;width:70px;height:65px;background:url('https://www.spo.go.kr/images/common/bg_footerlogo_g.png') no-repeat top left;background-size:56px 63px;text-indent:-999px;}
+.ui-m .footer address{color:#666666;}
+.ui-m .footer address span{display:block;}
+.ui-m .footer .copyright{margin-top:5px;color:#666666;}
+.ui-m .snsBox{display:inline-block;vertical-align:top;}
+.ui-m .snsBox span{display:inline-block;margin-right:15px;}
+.ui-m .snsBox a{overflow:hidden;display:inline-block;width:50px;height:50px;border-radius:25px;text-indent:-9999px;}
+.ui-m .snsBox a.blog2{background:#ffffff url('https://www.spo.go.kr/images/common/bg_sns_m.png') no-repeat 0 0;background-size:50px 200px;}
+.ui-m .snsBox a.insta{background:#ffffff url('https://www.spo.go.kr/images/common/bg_sns_m.png') no-repeat 0 -50px;background-size:50px 200px;}
+.ui-m .snsBox a.fb{background:#ffffff url('https://www.spo.go.kr/images/common/bg_sns_m.png') no-repeat 0 -100px;background-size:50px 200px;}
+.ui-m .snsBox a.yt{background:#ffffff url('https://www.spo.go.kr/images/common/bg_sns_m.png') no-repeat 0 -150px;background-size:50px 200px;}
+.ui-m .btm{padding:0 15px;text-align:center;}
+.ui-m .wa{overflow:hidden;display:inline-block;width:63px;height:45px;margin-top:2px;margin-right: 10px;background:url('https://www.spo.go.kr/images/common/ico_wa_m.png') no-repeat top left;background-size:63px 45px;text-indent:-999px;}
+.ui-m .pageTitle{position:fixed;top:55px;left:0;z-index:999;width:100%;min-width:320px;height:50px;background-color:#ffffff;}
+.ui-m .pageTitle.fixed{border-bottom:1px solid #eee;}
+.ui-m .pageTitle h3{margin:0;font-size:22px;line-height:50px;color:#333333;text-align:center;}
+.ui-m .pageTitle .btnBack{overflow:hidden;display:block;position:absolute;top:3px;left:0;width:40px;height:44px;text-indent:-9999px;}
+.ui-m .pageTitle .btnBack:before{content:'';display:block;position:absolute;top:13px;left:15px;width:10px;height:18px;background:url('https://www.spo.go.kr/images/common/btn_pageback.png') no-repeat left top;background-size:100% 100%;}
+.ui-m h4.cont{margin:25px 0 15px 0;}
+.ui-m h5.cont{margin:20px 0 10px 0;font-family:'NanumSquareR';font-size:15px;font-weight:bold;line-height:20px;}
+.ui-m h4.cont + h5.cont{margin-top:5px;}
+.ui-m h6.cont{margin:20px 0 10px 0;background:url('https://www.spo.go.kr/images/common/blt_h4_m.png') no-repeat 0 3px;background-size:5px 7px;}
+.ui-m h5.cont + h6.cont{margin-top:10px;}
+.ui-m .mainTop .topRolling .bx-controls{position:absolute;top:12px;right:8px;z-index:1;margin-left:0;padding:0;width:auto;box-sizing:border-box;}
+.ui-m .mainTop .topRolling .bx-controls a{overflow:hidden;display:inline-block;width:12px;height:12px;margin:0 4px;background:url('https://www.spo.go.kr/images/common/bg_transparent.png') no-repeat;background-size:100%;border:2px solid #111111;border-radius:50%;vertical-align:top;opacity:1;text-indent:-9999px;}
+.ui-m .mainTop .topRolling .bx-controls-auto a{border:0;border-radius:0;}
+.ui-m .mainTop .topRolling .bx-controls-auto .bx-stop{background:url('https://www.spo.go.kr/images/common/btn_rollstop_m.png') no-repeat center center;background-size:100%;}
+.ui-m .mainTop .topRolling .bx-controls-auto .bx-start{background:url('https://www.spo.go.kr/images/common/btn_rollplay_m.png') no-repeat center center;background-size:100%;}
+.ui-m .mainCont .newsList{margin:0;height:580px;}
+.ui-m .mainCont.policynews .inner{padding:0px  15px 40px 15px}
+.ui-m .relationBnr .inner{position:relative;padding:0 40px !important;}
+.ui-m .relationBnr .slick-slide a{display:block;width:auto;}
+.ui-m .relationBnr .slick-arrow{overflow:hidden;display:inline-block;position:absolute;top:50%;width:15px;height:28px;margin-top:-13px;text-indent:-999px;}
+.ui-m .relationBnr .slick-prev{left:-25px;background:url('https://www.spo.go.kr/images/common/btn_bnrctrl_m.png') no-repeat top left;background-size:30px 56px;}
+.ui-m .relationBnr .slick-next{right:-25px;background:url('https://www.spo.go.kr/images/common/btn_bnrctrl_m.png') no-repeat top right;background-size:30px 56px;}
+.ui-m .relationBnr .slick-prev:hover,
+.ui-m .relationBnr .slick-prev:focus{background:url('https://www.spo.go.kr/images/common/btn_bnrctrl_m.png') no-repeat bottom left;background-size:30px 56px;}
+.ui-m .relationBnr .slick-next:hover,
+.ui-m .relationBnr .slick-next:focus{background:url('https://www.spo.go.kr/images/common/btn_bnrctrl_m.png') no-repeat bottom right;background-size:30px 56px;}
+.ui-m #container.main{width:100%;margin:0;padding:95px 0 0 0;}
+.ui-m #container.main #content{}
+.ui-m .mainTop .topRolling{position:relative;overflow:hidden;}
+.ui-m .mainTop .topRolling ul{}
+.ui-m .mainTop .topRolling ul li{width:100%;}
+.ui-m .mainTop .topRolling .img p{position:absolute;top:18.33vw;left:0;right:0;padding-left:13.88vw;padding-right:13.88vw;font-size:3.61vw;line-height:5.27vw;word-spacing:-0.05em;word-break:keep-all;}
+.ui-m .mainTop .topRolling .img p strong{display:block;position:relative;padding:4.16vw 0 2.77vw 0;font-size:8.05vw;font-weight:normal;line-height:1;word-spacing:-0.05em;}
+.ui-m .mainTop .topRolling .img p strong:before{content:'';display:inline-block;position:absolute;top:0;left:0;width:7.77vw;height:2px;}
+.ui-m .mainTop .topRolling .ctrlBox{display:none;position:absolute;top:8.61vw;left:4.16vw;z-index:1;}
+.ui-m .mainTop .topRolling .ctrlBox span{display:inline-block;}
+.ui-m .mainTop .topRolling .ctrlBox span a{overflow:hidden;display:inline-block;width:1.94vw;height:1.94vw;margin:0.69vw;background:url('https://www.spo.go.kr/images/common/bg_transparent.png') no-repeat;background-size:100%;border:2px solid #111111;border-radius:50%;vertical-align:top;opacity:1;text-indent:-9999px;}
+.ui-m .mainTop .topRolling .ctrlBox .dot a.on{background-color:#111111;}
+.ui-m .mainTop .topRolling .ctrlBox .ctrl a{border:0;border-radius:0;}
+.ui-m .mainTop .topRolling .ctrlBox .ctrl a.stop{background:url('https://www.spo.go.kr/images/common/btn_rollstop_m.png') no-repeat center center;background-size:100%;}
+.ui-m .mainTop .topRolling .ctrlBox .ctrl a.play{background:url('https://www.spo.go.kr/images/common/btn_rollplay_m.png') no-repeat center center;background-size:100%;}
+.ui-m .mainTab{}
+.ui-m .mainTab li{display:inline-block;}
+.ui-m .mainTab li a{display:inline-block;height:20px;margin:0 7px;font-size:15px;line-height:1;font-weight:bold;color:#666666;}
+.ui-m .mainTab li.on a,
+.ui-m .mainTab li a:hover,
+.ui-m .mainTab li a:focus{color:#115788;border-bottom:1px solid #115788;}
+.ui-m .mainTabCont{margin-top:20px;}
+.ui-m .mainTabCont .tabCont{}
+.ui-m .mainTabCont .tabCont .tit{display:none;}
+.ui-m .mainTabCont .tabCont .more{margin-top:-1px;}
+.ui-m .mainTabCont .tabCont .more a{display:block;width:100%;height:43px;border:1px solid #dddddd;background:#ffffff;font-size:15px;line-height:41px;text-align:center;}
+.ui-m .mainTabCont .tabCont .more a:after{content:'';display:inline-block;width:8px;height:13px;margin:-2px 0 0 10px;background:url('https://www.spo.go.kr/images/common/btn_sitelist.png') no-repeat top left;background-size:8px 13px;vertical-align:middle;}
+.ui-m .mainCont{width:100%;}
+.ui-m .mainCont .inner{padding:40px 15px;text-align:center;}
+.ui-m .mainCont h2{margin-bottom:15px;font-size:22px;font-weight:normal;line-height:1;}
+.ui-m .mainCont h2 span{display:none;}
+.ui-m .mainCont .lsBox{text-align:left;}
+.ui-m .mainCont .lsBox ul{overflow:hidden;width:100%;padding-top:1px;}
+.ui-m .mainCont .lsBox li{float:left;width:50%;height:43px;margin:-1px 0 0 -1px;border:1px solid #dddddd;}
+.ui-m .mainCont .lsBox li:nth-child(odd){width:calc(50% + 1px);margin-left:0;}
+.ui-m .mainCont .lsBox li a{display:block;position:relative;height:41px;padding:0 18px 0 10px;font-size:13px;line-height:41px;}
+.ui-m .mainCont .lsBox li a span{display:inline-block;position:relative;z-index:1;}
+.ui-m .mainCont .lsBox li a:hover,
+.ui-m .mainCont .lsBox li a:focus,
+.ui-m .mainCont .lsBox li a:hover span,
+.ui-m .mainCont .lsBox li a:focus span{background:#436ca9;color:#ffffff;transition: initial;}
+.ui-m .mainCont .lsBox li a:hover:after,
+.ui-m .mainCont .lsBox li a:focus:after{content:'';display:inline-block;position:absolute;top:16px;right:8px;width:24px;height:7px;background:url('https://www.spo.go.kr/images/spo/bg_maintab.png') no-repeat top right;background-size:34px 7px;}
+.ui-m .mainCont.svc .mainTabCont .tabCont .more{display:none;}
+.ui-m .mainCont.noti{background:#d9dde0;}
+.ui-m .mainCont .cardList{margin:0;border:0;}
+.ui-m .mainCont .cardList ul{overflow:hidden;background:transparent;white-space:nowrap;font-size:0;}
+.ui-m .mainCont .cardList li{display:inline-block;width:50%;margin-left:-1px;padding:0;background:transparent;border:0;vertical-align:top;}
+.ui-m .mainCont .cardList li:first-child{width:calc(50% + 1px);margin-left:0;}
+.ui-m .mainCont .cardList a{padding:14px;border:1px solid #dddddd;}
+.ui-m .mainCont .cardList a .thum{height:25vw;}
+.ui-m .mainCont .cardList a .info{padding:17px 0 0 0;}
+.ui-m .mainCont .cardList a .info .title{overflow:hidden;display:inline-block;max-width:80%;font-size:15px;line-height:18px;white-space:nowrap;word-wrap:normal;text-overflow:ellipsis;}
+.ui-m .mainCont .cardList a .info span.new{margin-top:0;}
+.ui-m .mainCont .cardList a .info .desc{height:60px;margin-top:0;-webkit-line-clamp:3;line-height:1.5em;font-size:13px;}
+.ui-m .mainCont .cardList a .info .date{}
+.ui-m .mainCont .cardList a .info .hit{display:none;}
+.ui-m .mainCont .reportList{padding:0;background-color:transparent;}
+.ui-m .mainCont .reportList ul{overflow:hidden;height:260px;margin:0;}
+.ui-m .mainCont .reportList li{float:left;width:50%;height:260px;margin-left:-1px;padding-bottom:0;}
+.ui-m .mainCont .reportList li:first-child{width:calc(50% + 1px);margin-left:0;}
+.ui-m .mainCont .reportList a{position:relative;height:260px;background:#ffffff !important;text-align:left;}
+.ui-m .mainCont .reportList a:focus:after,
+.ui-m .mainCont .reportList a:hover:after{display:block;content:'';position:absolute;top:-1px;left:-1px;right:-1px;bottom:-1px;border:2px solid #345d94;z-index:1;}
+.ui-m .mainCont .reportList .title{overflow:hidden;height:45px;color:#333333 !important;white-space:normal;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;}
+.ui-m .mainCont .reportList .part{display:block;position:relative;height:48px;margin:10px 0 8px 0;}
+.ui-m .mainCont .reportList .part span{position:absolute;top:0;left:0;display:inline-block;padding:6px 8px 4px;background:#d8dfea;color:#333333 !important;line-height:19px;font-size:12px;}
+.ui-m .mainCont .reportList .part em{display:block;color:#074a73;font-weight:bold;}
+.ui-m .mainCont .reportList .desc{height:60px;margin-top:20px;-webkit-line-clamp:3;color:#666666 !important;}
+.ui-m .mainCont .reportList .info{position:absolute;left:0;bottom:20px;width:100%;padding:0 15px;}
+.ui-m .mainCont .reportList .info .date{left:15px;}
+.ui-m .mainCont .reportList .info span{color:#333333 !important;}
+.ui-m .mainCont .reportList a:hover .info .file,
+.ui-m .mainCont .reportList a:focus .info .file{background:url('https://www.spo.go.kr/images/common/ico_file_m.png') no-repeat left top;background-size:20px 36px;}
+.ui-m .mainCont .tvBox{position:relative;padding:15px 15px 15px;border:1px solid #dddddd;border-top:0;text-align:left;}
+.ui-m .mainCont .tvBox h3{padding:15px 0 10px 0;font-size:14px;line-height:1;color:#333333;font-weight:bold;}
+.ui-m .mainCont .tvBox a{display:block;}
+.ui-m .mainCont .tvBox a .thumBox{display:table;width:85%;max-width:205px;margin:0 auto;table-layout:fixed;}
+.ui-m .mainCont .tvBox a .thum{display:table-cell;position:relative;text-align:center;overflow:hidden;background:#000;vertical-align:middle;}
+.ui-m .mainCont .tvBox a .thum:after{display:block;content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.0) url('https://www.spo.go.kr/images/common/ico_play_off.png') center center no-repeat;background-size:40px 40px;}
+.ui-m .mainCont .tvBox a .thum:after{background:none;}
+.ui-m .mainCont .tvBox a:hover .thum:after,
+.ui-m .mainCont .tvBox a:focus .thum:after{background:rgba(0,0,0,0.0) url('https://www.spo.go.kr/images/common/ico_play_on.png') center center no-repeat;background-size:40px 40px;}
+.ui-m .mainCont .tvBox a .thum img{width:100%;}
+.ui-m .mainCont .tvBox a .tit{display:table-cell;width:112px;height:27.77vw;padding:20px 15px;background:#206cad url('https://www.spo.go.kr/images/spo/bg_tvbox.png') no-repeat left bottom;background-size:112px 100px;color:#ffffff;vertical-align:top;word-break:keep-all;}
+.ui-m .mainCont .tvBox a.more{overflow:hidden;position:absolute;top:15px;right:15px;width:14px;height:14px;text-indent:-999px;background:url('https://www.spo.go.kr/images/common/btn_more2_m.png') center center no-repeat;background-size:14px;}
+.ui-m .relationBnr{background:#ffffff;}
+.ui-m .relationBnr .rolling{width:100%;}
+.ui-m .relationBnr ul{height:11.11vw;word-break:keep-all;white-space:nowrap;}
+.ui-m .relationBnr li{display:inline-block;width:145px;height:11.11vw;margin-right:15px;overflow:hidden;}
+.ui-m .relationBnr li a{display:block;width:100%;height:11.11vw;text-align:center;}
+.ui-m .relationBnr li a img{max-width:100%;width:auto;height:100%;}
+.ui-m .relationBnr .ctrl a{overflow:hidden;display:inline-block;position:absolute;top:50%;width:15px;height:28px;margin-top:-13px;text-indent:-999px;}
+.ui-m .relationBnr .ctrl a.prev{left:15px;background:url('https://www.spo.go.kr/images/common/btn_bnrctrl_m.png') no-repeat top left;background-size:30px 56px;}
+.ui-m .relationBnr .ctrl a.next{right:15px;background:url('https://www.spo.go.kr/images/common/btn_bnrctrl_m.png') no-repeat top right;background-size:30px 56px;}
+.ui-m .relationBnr .ctrl a.prev:hover,
+.ui-m .relationBnr .ctrl a.prev:focus{background:url('https://www.spo.go.kr/images/common/btn_bnrctrl_m.png') no-repeat bottom left;background-size:30px 56px;}
+.ui-m .relationBnr .ctrl a.next:hover,
+.ui-m .relationBnr .ctrl a.next:focus{background:url('https://www.spo.go.kr/images/common/btn_bnrctrl_m.png') no-repeat bottom right;background-size:30px 56px;}
+.ui-m .relationBnr .ctrl{display:none !important;}
+.ui-m .mainCont .secList{padding:15px 0;}
+.ui-m .mainCont .secList ul.sec{}
+.ui-m .mainCont .secList ul.sec > li{padding:25px 15px;border-top:1px solid #dddddd;}
+.ui-m .mainCont .secList ul.sec > li:first-child{border-top:0;}
+.ui-m .mainCont .secList li.greeting{background:url('https://www.spo.go.kr/images/common/ico_main01_m.png') no-repeat right 15px top 25px;background-size:104px 96px;}
+.ui-m .mainCont .secList li.info{background:url('https://www.spo.go.kr/images/common/ico_main02_g_m.png') no-repeat right 15px top 25px;background-size:104px 96px;}
+.ui-m .mainCont .secList li.way{background:url('https://www.spo.go.kr/images/common/ico_main03_m.png') no-repeat right 15px top 25px;background-size:104px 96px;}
+.ui-m .mainCont .secList li.qna{background:url('https://www.spo.go.kr/images/common/ico_main04_m.png') no-repeat right 15px top 25px;background-size:104px 96px;}
+.ui-m .mainCont .secList li.brd{padding-bottom:15px !important;font-size:15px;line-height:1;}
+.ui-m .mainCont .secList li.brd ul{width:100%;}
+.ui-m .mainCont .secList li.brd li{margin-bottom:20px;}
+.ui-m .mainCont .secList li.brd li a{display:block;}
+.ui-m .mainCont .secList li.brd li a strong{overflow:hidden;display:block;width:100%;height:17px;line-height:1;white-space:nowrap;word-wrap:normal;text-overflow:ellipsis;}
+.ui-m .mainCont .secList li.brd li a span.date{display:block;margin-top:8px;color:#666666;}
+.ui-m .mainCont .secList li.brd span.btn{display:block;}
+.ui-m .mainCont .secList li.brd span.btn a.more{display:block;width:100%;height:43px;border:1px solid #dddddd;font-size:15px;line-height:41px;text-align:center;}
+.ui-m .mainCont .secList li.brd span.btn a.more:after{content:'';display:inline-block;width:14px;height:14px;margin:-2px 0 0 8px;background:url('https://www.spo.go.kr/images/common/btn_more3.png') no-repeat left top;background-size:14px 14px;vertical-align:middle;}
+.ui-m .mainCont .secList h2{margin-bottom:20px;font-size:18px;line-height:1;}
+.ui-m .mainCont .secList p{padding-right:120px;word-break:keep-all;}
+.ui-m .mainCont .secList span.btn{display:inline-block;margin-top:15px;}
+.ui-m .local .header .top .logo{position:relative;}
+.ui-m .local .header .top .logo a{overflow:hidden;display:block;position:absolute;top:0;left:0;width:61px;height:55px;background:url('https://www.spo.go.kr/images/common/bg_logolocal_g_m.png') no-repeat 15px 7px;background-size:42px 47px;text-indent:-9999px;}
+.ui-m .local .header .top .logo a{width:100%;text-align:center;text-indent:0;}
+.ui-m .local .header .top .logo a span{overflow:hidden;position:absolute;left:-9999em;width:1px;height:1px;margin:0;padding:0;text-indent:-9999em;clip:rect(1px 1px 1px 1px);}
+.ui-m .local .header .top .logo a em{display:inline-block;font-size: 17px;line-height:55px;font-family:'NanumSquareEB';vertical-align:top;}
+.ui-m .mainTop .imgBox{position:relative;}
+.ui-m .mainTop .imgBox p{position:absolute;top:0;left:0;z-index:1;padding:11.66vw 6.66vw 0 6.66vw;font-size:7.63vw;line-height:9.16vw;color:#111111;word-break:keep-all;}
+.ui-m .mainTop .imgBox p span{display:block;}
+.ui-m .mainTop .imgBox p strong{display:inline-block;height:10.41vw;margin-bottom:3.88vw;padding:0 2.77vw;border-top:2px solid #7f7554;border-bottom:2px solid #7f7554;font-size:5.55vw;line-height:9.86vw;vertical-align:top;color:#494023;}
+.ui-m .mainTop .imgBox p strong em{color:#5f3a0a;}
+.ui-m .local .mainTop .topRolling .ctrlBox{}
+.ui-m .local .mainTop .topRolling{position:relative;}
+.ui-m .local .mainTop .topRolling p{position:absolute;top:14.58vw;left:0;z-index:1;padding:3.88vw 6.66vw 0 6.66vw;font-size:7.63vw;line-height:9.16vw;color:#111111;word-break:keep-all;}
+.ui-m .local .mainTop .topRolling p span{display:block;}
+.ui-m .local .mainTop .topRolling p strong{display:inline-block;height:10.41vw;margin-top:-3.88vw;padding:0 2.77vw;border-top:2px solid #7f7554;border-bottom:2px solid #7f7554;font-size:5.55vw;line-height:9.86vw;vertical-align:top;color:#494023;}
+.ui-m .local .mainTop .topRolling p strong em{color:#5f3a0a;}
+.ui-m .local .mainTop .topRolling p strong:before{display:none;}
+.ui-m .local .mainTop .imgBox{position:relative;}
+.ui-m .local .mainTop .imgBox p{position:absolute;top:0;left:0;z-index:1;padding:11.66vw 6.66vw 0 6.66vw;font-size:7.63vw;line-height:9.16vw;color:#111111;word-break:keep-all;}
+.ui-m .local .mainTop .imgBox p span{display:block;}
+.ui-m .local .mainTop .imgBox p strong{display:inline-block;height:10.41vw;margin-bottom:3.88vw;padding:0 2.77vw;border-top:2px solid #7f7554;border-bottom:2px solid #7f7554;font-size:5.55vw;line-height:9.86vw;vertical-align:top;color:#494023;}
+.ui-m .local .mainTop .imgBox p strong em{color:#5f3a0a;}
+.ui-m .local .mainTop dl{height:130px;padding:25px 15px 0 15px;color:#ffffff;}
+.ui-m .local .mainTop dt{margin-bottom:10px;padding-left:2px;font-weight:bold;font-size:18px;line-height:1;}
+.ui-m .local .mainTop ul:after{content:'';display:block;clear:both;}
+.ui-m .local .mainTop li{float:left;width:33.33%;}
+.ui-m .local .mainTop li a{display:block;padding:7px 0;font-size:14px;line-height:1;color:#ffffff;vertical-align:top;}
+.ui-m .local .mainTop li a:before{content:'';display:inline-block;width:8px;height:13px;margin-right:10px;background:url('https://www.spo.go.kr/images/common/blt_mainlist_m.png') no-repeat top left;background-size:8px 13px;vertical-align:top;}
+.ui-m .local .mainTop .listBox:after{content:'';display:block;clear:both;}
+.ui-m .local .mainTop .listBox .list{float:left;width:50%;}
+.ui-m .local .mainTop .listBox .list dl{display:none;}
+.ui-m .local .mainTop .more a{display:block;position:relative;height:65px;padding:0 15px;font-size:18px;line-height:65px;color:#ffffff;font-weight:bold;}
+.ui-m .local .mainTop .more a span{overflow:hidden;display:inline-block;position:absolute;top:50%;right:15px;width:14px;height:14px;margin-top:-7px;background:url('https://www.spo.go.kr/images/common/blt_add.png') no-repeat left top;background-size:14px;text-indent:-999px;}
+.ui-m .local .mainCont .inner{padding:0 15px;text-align:left;}
+.ui-m .local .mainCont .notiBar{display:table;table-layout:fixed;width:100%;margin-bottom:40px;padding:20px 15px;background:#eeeeee;}
+.ui-m .local .mainCont .notiBar ul{display:block;}
+.ui-m .local .mainCont .notiBar ul li{display:table;table-layout:fixed;width:100%;background:#eeeeee;}
+.ui-m .local .mainCont .notiBar ul li .boardTitle{display:table-cell;position:relative;width:115px;height:18px;padding:0 20px 0 25px;background:url('https://www.spo.go.kr/images/common/ico_mainnoti_m.png') no-repeat top left;background-size:18px 18px;font-size:13px;line-height:18px;vertical-align:top;}
+.ui-m .local .mainCont .notiBar ul li .boardTitle:after{content:'';position:absolute;top:2px;right:15px;display:inline-block;width:1px;height:13px;background:#cccccc;vertical-align:top;}
+.ui-m .local .mainCont .notiBar ul li a{display:table-cell;height:18px;overflow:hidden;height:18px;line-height:18px;white-space:nowrap;text-overflow:ellipsis;vertical-align:top;}
+.ui-m .local .mainCont .notiBar h2{display:table-cell;position:relative;width:115px;height:18px;padding:0 30px 0 25px;background:url('https://www.spo.go.kr/images/common/ico_mainnoti_m.png') no-repeat top left;background-size:18px 18px;font-size:15px;line-height:18px;vertical-align:top;}
+.ui-m .local .mainCont .notiBar h2:after{content:'';position:absolute;top:2px;right:15px;display:inline-block;width:1px;height:13px;background:#cccccc;vertical-align:middle;}
+.ui-m .local .mainCont .notiBar p{display:table-cell;height:18px;vertical-align:top;}
+.ui-m .local .mainCont .notiBar p a{overflow:hidden;display:block;width:100%;height:18px;line-height:18px;white-space:nowrap;text-overflow:ellipsis;}
+.ui-m .museum .header .btnIn.sch{display:none;}
+.ui-m .museum .header .top .logo a{width:auto;text-indent:0;}
+.ui-m .museum .header .top .logo a span{overflow:hidden;position:absolute;left:-9999em;width:1px;height:1px;margin:0;padding:0;text-indent:-9999em;clip:rect(1px 1px 1px 1px);}
+.ui-m .museum .header .top .logo a em{display:inline-block;width:100px;padding:14px 0 0 66px;font-size:12px;line-height:15px;font-family:'NanumSquareEB';vertical-align:top;}
+.ui-m .museum .allMenuBox dt,
+.ui-m .museum .allMenuBox dd .util{background:#22a9b5;}
+.ui-m .museum .allMenuBox dd .util .ls{width:auto;}
+.ui-m .museum .allMenuBox dd .util .ls a{padding:0 20px;color:#a8f8ff;}
+.ui-m .museum .allMenuBox dd .util .ls a.nation:after{background-color:#209aa2;}
+.ui-m .museum .allMenuList{background:#ffffff;}
+.ui-m .museum .menu{position:relative;width:100%;height:100%;text-align:left;}
+.ui-m .museum .menu .dep1{width:100%;border-bottom:1px solid #dddddd;}
+.ui-m .museum .menu .dep1 > a{display:block;position:relative;width:100%;height:50px;padding:0 50px 0 20px;border:0;font-weight:bold;font-size:17px;line-height:52px;color:#333333;text-align:left;vertical-align:top;}
+.ui-m .museum .menu .dep1 > a:after{content:'';display:inline-block;position:absolute;top:17px;right:20px;width:16px;height:16px;background:url('https://www.spo.go.kr/images/common/bg_allmenu.png') no-repeat 0 0;background-size:16px 80px;}
+.ui-m .museum .menu .dep1 > a:hover:after,
+.ui-m .museum .menu .dep1 > a:focus:after{background-position:0 -16px;}
+.ui-m .museum .menu .dep1.on > a:after{background-position:0 -32px;}
+.ui-m .museum .menu .dep1.only > a:after{background-position:0 -48px;}
+.ui-m .museum .menu .dep1.only > a:hover:after,
+.ui-m .museum .menu .dep1.only > a:focus:after,
+.ui-m .museum .menu .dep1.only.on > a:after{background-position:0 -64px;}
+.ui-m .museum .menu .dep2Box{display:none;position:relative;top:auto;left:auto;bottom:auto;width:100%;border-top:1px solid #dddddd;}
+.ui-m .museum .menu .dep2List{padding:6px 20px;background:#eeeeee;}
+.ui-m .museum .menu .dep2List > span{display:none;}
+.ui-m .museum .menu .dep2List .scroll{position:relative;top:auto;left:auto;bottom:auto;width:100%;}
+.ui-m .museum .menu .dep2List li.dep2{border-bottom:0;}
+.ui-m .museum .menu .dep2List li.dep2 > a{padding:8px 0 7px 0;font-family:'NanumSquareR';}
+.ui-m .museum .menu .dep2List li.dep2 > a:hover,
+.ui-m .museum .menu .dep2List li.dep2 > a:focus,
+.ui-m .museum .menu .dep2List li.dep2.on > a{color:#346d94;text-decoration:underline;}
+.ui-m .museum .menu .dep2List li.dep2 > a:before{display:none;}
+.ui-m .museum .mainTop .topRolling .img p{top:16.38vw;padding:0 11.8vw;}
+.ui-m .museum .mainTop .topRolling .img p strong{padding:0;font-size:6.11vw;line-height:8.05vw;word-break:keep-all;}
+.ui-m .museum .mainTop .topRolling .img p strong:before{display:none;}
+.ui-m .museum .mainTop .topRolling .img p span{display:none}
+.ui-m .mainTop .reservation{position:absolute;top:50vw;left:0;z-index:11;width:100%;padding:0 6.94vw;}
+.ui-m .mainTop .reservation a.btnGo{position:relative;display:block;height:22.22vw;padding:4.16vw 0 0 5.55vw;background:rgba(240, 248, 255, 0.5);border:1.66vw solid #81c02c;font-size:3.61vw;color:#111111;}
+.ui-m .mainTop .reservation a.btnGo:before{content:'';display:inline-block;position:absolute;top:-7.5vw;right:-1.66vw;width:18.33vw;height:13.47vw;background:url('https://www.spo.go.kr/images/museum/bg_rsvbox_m.png') no-repeat left top;background-size:100%;}
+.ui-m .mainTop .reservation a.btnGo strong{display:block;margin-bottom:2.77vw;font-size:4.44vw;line-height:1;color:#406f01;}
+.ui-m .mainTop .reservation a.btnGo strong:after{content:'';display:inline-block;width:2.08vw;height:3.61vw;margin:-0.55vw 0 0 2.77vw;background:url('https://www.spo.go.kr/images/common/blt_goto2_m.png') no-repeat left top;background-size:100%;vertical-align:middle;}
+.ui-m .mainTop .reservation a.btnGo span{display:block;}
+.ui-m .mainTop .reservation a.btnGo span.btn{display:none;}
+.ui-m .museum .mainTop .inner{overflow:hidden;}
+.ui-m .mainTop .btnBox{float:left;width:50%;}
+.ui-m .mainTop .btnBox a{display:block;height:150px;padding:23px 25px;font-size:13px;line-height:17px;color:#ffffff;}
+.ui-m .mainTop .btnBox a strong{display:block;margin-bottom:10px;font-size:16px;font-weight:bold;}
+.ui-m .mainTop .btnBox a strong:after{content:'';display:inline-block;width:8px;height:13px;margin-left:10px;background:url('https://www.spo.go.kr/images/common/bg_btnbox.png') no-repeat top left;background-size:8px 13px;vertical-align:top;}
+.ui-m .mainTop .btnBox a span{display:block;}
+.ui-m .mainTop .btnBox a span.btn{display:none;}
+.ui-m .mainTop .btnBox.btn1 a{background:#22a9b5 url('https://www.spo.go.kr/images/museum/bg_btnbox01_m.png') no-repeat right 10px bottom 15px;background-size:68px 59px;}
+.ui-m .mainTop .btnBox.btn2 a{background:#4475cb url('https://www.spo.go.kr/images/museum/bg_btnbox02_m.png') no-repeat right 10px bottom 15px;background-size:68px 59px;}
+.ui-m .museum .mainCont .inner{padding:0 15px;text-align:left;}
+.ui-m .museum .mainCont .secList ul.sec > li:nth-child(2){border:0;}
+.ui-m .siteWrap{padding-top:15px;}
+.ui-m .moIframe{display:block;}
+.ui-m .pcIframe{display:none;}
+@media screen and (min-width:768px) and (max-width:1024px){
+.ui-m .footer address{padding-top:8px;}
+.ui-m .footer address span{display:inline-block;}
+.ui-m .footer address span.call{display:block;}
+.ui-m .mainTop .topRolling .ctrlBox{top:6.34vw;left:2.92vw;}
+.ui-m .mainTop .topRolling .img p{top:12.89vw;padding-left:9.76vw;padding-right:9.76vw;font-size:2.53vw;line-height:3.71vw;}
+.ui-m .mainTop .topRolling .img p strong{padding:2.92vw 0 1.95vw 0;font-size:5.66vw;line-height:1;}
+.ui-m .mainTop .topRolling .img p strong:before{width:5.46vw;}
+.ui-m .ctrlBox span a{width:1.36vw;height:1.36vw;margin:0.48vw;}
+.ui-m .mainTop .bnrRolling .ctrlBox{top:3.71vw;left:3.90vw;}
+.ui-m .mainTop .favorite .rolling li{width:20%;}
+.ui-m .mainCont .lsBox li:nth-child(odd){width:33%;margin-left:-1px;}
+.ui-m .mainCont .lsBox li{width:33%}
+.ui-m .mainCont .lsBox li:nth-child(3n+1){width:34%;margin-left:0;}
+.ui-m .mainCont .reportList li{width:calc(33.33% + 1px);padding:0;}
+.ui-m .mainCont .reportList li:first-child{width:33.33%;}
+.ui-m .mainCont .reportList .title{height:55px;}
+.ui-m .mainCont .cardList li{width:calc(33.33% + 1px);}
+.ui-m .mainCont .cardList li:first-child{width:33.33%;}
+.ui-m .mainCont.etc .etcCont{position:relative;padding-right:34%;}
+.ui-m .mainCont.etc .lsBox{width:100%;}
+.ui-m .mainCont.etc .lsBox li{width:calc(50% + 1px);margin-left:-1px;}
+.ui-m .mainCont.etc .lsBox li:nth-child(3n+1){}
+.ui-m .mainCont.etc .lsBox li:nth-child(odd){width:50%;margin-left:0;}
+.ui-m .mainCont .tvBox{position:absolute;top:0;right:0;width:calc(34% + 1px);height:127px;padding-bottom:0;border:1px solid #dddddd;}
+.ui-m .mainCont .tvBox h3{padding-top:13px;}
+.ui-m .mainCont .tvBox a .thum{display:block;}
+.ui-m .mainCont .tvBox a .tit{overflow:hidden;display:block;width:100%;height:auto;padding:10px 0 0 0;background:transparent;color:#666666;white-space:nowrap;word-wrap:normal;text-overflow:ellipsis;}
+.ui-m .mainCont .secList{padding-bottom:40px;}
+.ui-m .mainCont .secList ul.sec:after{content:'';display:block;clear:both;}
+.ui-m .mainCont .secList ul.sec > li{float:left;width:33.33%;padding-bottom:110px;border-top:0;background-position:center bottom !important;vertical-align:top;}
+.ui-m .mainCont .secList ul.sec > li:first-child{width:33.34%;}
+.ui-m .mainCont .secList p{height:40px;padding:0;}
+.ui-m .relationBnr ul{height:7.81vw;}
+.ui-m .relationBnr li{height:7.81vw;}
+.ui-m .relationBnr li a img{width:100%;height:auto;}
+.ui-m .mainTop .imgBox p{padding:8.2vw 4.68vw 0 4.68vw;font-size:5.37vw;line-height:6.44vw;}
+.ui-m .mainTop .imgBox p strong{height:7.32vw;margin-bottom:2.92vw;padding:0 1.95vw;font-size:3.9vw;line-height:6.93vw;}
+.ui-m .local .mainTop .topRolling .ctrlBox{top:4.39vw;}
+.ui-m .local .mainTop .topRolling .img p{top:9.76vw;padding-left:4.68vw;padding-right:4.68vw;font-size:5.37vw;line-height:6.44vw;}
+.ui-m .local .mainTop .topRolling .img p strong{height:7.32vw;margin-bottom:2.92vw;padding:0 1.95vw;font-size:3.9vw;line-height:6.93vw;}
+.ui-m .local .mainTop .inner{display:table;table-layout:fixed;width:100%;}
+.ui-m .local .mainTop .svcmenu{display:table-cell;width:70%;vertical-align:top;}
+.ui-m .local .mainTop .listBox{display:table-cell;width:30%;}
+.ui-m .local .mainTop .listBox .list{float:none;width:100%;}
+.ui-m .museum .mainTop .topRolling .img p{top:11.71vw;padding:0 8.3vw;}
+.ui-m .museum .mainTop .topRolling .img p strong{font-size:4.29vw;line-height:5.66vw;}
+.ui-m .mainTop .reservation{top:26.07vw;padding:0 6.94vw;}
+.ui-m .mainTop .reservation a.btnGo{height:15.62vw;padding:2.92vw 0 0 3.9vw;border:1.17vw solid #81c02c;font-size:2.53vw;}
+.ui-m .mainTop .reservation a.btnGo:before{top:-5.27vw;right:-1.17vw;width:12.89vw;height:9.47vw;}
+.ui-m .mainTop .reservation a.btnGo strong{margin-bottom:1.95vw;font-size:3.12vw;}
+.ui-m .mainTop .reservation a.btnGo strong:after{width:1.46vw;height:2.53vw;margin:-0.39vw 0 0 1.75vw;}
+.ui-m .mainTop .btnBox a{height:95px;padding:18px 0 0 25px;}
+.ui-m .mainCont .lsBox li img{width: 40px;height:40px;}
+}
+@media screen and (max-width:767px){
+.ui-m .mainTop .favorite{position:relative;padding:30px 0;background:#0d5f9c;}
+.ui-m .mainTop .favorite .rolling{width:100%;padding:0 35px;}
+.ui-m .mainTop .favorite .rolling .innerRolling{overflow:hidden;}
+.ui-m .mainTop .favorite ul{text-align:center;font-size:0;line-height:0;word-break:keep-all;white-space:nowrap;}
+.ui-m .mainTop .favorite li{display:inline-block;width:33.33%;vertical-align:top;}
+.ui-m .mainTop .favorite li a{display:block;}
+.ui-m .mainTop .favorite li a img{width:56px;height:56px;}
+.ui-m .mainTop .favorite li a span{display:block;width:100%;margin-top:12px;color:#ffffff;font-size:13px;line-height:1;font-weight:bold;white-space:normal;}
+.ui-m .mainTop .favorite .ctrl a{overflow:hidden;position:absolute;top:56px;width:15px;height:28px;text-indent:-999px;}
+.ui-m .mainTop .favorite .ctrl a.prev{left:15px;background:url('https://www.spo.go.kr/images/spo/btn_favorite_m.png') no-repeat left top;background-size:30px 56px;}
+.ui-m .mainTop .favorite .ctrl a.next{right:15px;background:url('https://www.spo.go.kr/images/spo/btn_favorite_m.png') no-repeat right top;background-size:30px 56px;}
+.ui-m .mainTop .favorite .ctrl a.prev:hover,
+	.ui-m .mainTop .favorite .ctrl a.prev:focus{background:url('https://www.spo.go.kr/images/spo/btn_favorite_m.png') no-repeat left bottom;background-size:30px 56px;}
+.ui-m .mainTop .favorite .ctrl a.next:hover,
+	.ui-m .mainTop .favorite .ctrl a.next:focus{background:url('https://www.spo.go.kr/images/spo/btn_favorite_m.png') no-repeat right bottom;background-size:30px 56px;}
+.ui-m .mainTop .bnrRolling{position:relative;margin:40px 15px 0 15px;overflow:hidden;}
+.ui-m .mainTop .bnrRolling li a{display:block;}
+.ui-m .mainTop .bnrRolling li a img{width:100%;height:100%;}
+.ui-m .mainTop .bnrRolling .bx-viewport{height:100% !important;}
+.ui-m .mainCont .lsBox li img{width:40px;height:40px;}
+}
+.ui-m .mainLayer{max-width:94% !important;min-height:auto !important;}
+.ui-m .mainLayer,
+.ui-m .mainLayer + .mainLayer,
+.ui-m .mainLayer + .mainLayer + .mainLayer,
+.ui-m .mainLayer + .mainLayer + .mainLayer + .mainLayer,
+.ui-m .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer,
+.ui-m .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer,
+.ui-m .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer,
+.ui-m .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer,
+.ui-m .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer,
+.ui-m .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer + .mainLayer{left:3%;right:3%;margin-left:0 !important;box-sizing:border-box;}
+.ui-m .mainLayer .mainLayerHeader h1{font-size:16px;}
+.ui-m .mainTab li a,
+.ui-m .mainCont .lsBox li a,
+.ui-m .siteWrap .site a.main ,
+.ui-m .siteWrap .site ul.seoul > li a{font-size:initial;}
+.ui-m .mainCont h2{font-size:24px;}
+
+.ui-m .tblArea table{border-top-color: rgb(51, 51, 51); border-top-width: 1px; border-top-style: solid;}
+.ui-m .tblArea thead th{padding-right: 5px; padding-left: 5px;}
+.ui-m .tblArea tbody td{padding-right: 15px; padding-left: 15px; -ms-word-break: keep-all;}
+.ui-m .tblArea tbody th{padding-right: 15px; padding-left: 15px; -ms-word-break: keep-all;}
+.ui-m .tblArea.scroll{margin-right: -15px; -ms-overflow-x: auto;}
+.ui-m .tblArea.scroll table{width: 800px;}
+.ui-m .tblArea.row tbody th{padding: 0px 15px; width: 30% !important;}
+.ui-m .reportList{}
+.ui-m .reportList ul{margin-bottom: -15px;}
+.ui-m .reportList li{padding-bottom: 15px;}
+.ui-m .reportList a{padding: 26px 15px;}
+.ui-m .reportList .top::after{clear: both; display: block; content: "";}
+.ui-m .reportList .title{line-height: 21px; font-size: 15px; display: block;}
+.ui-m .reportList .desc{line-height: 20px; margin-top: 8px; max-height: 120px;}
+.ui-m .reportList .info{margin-top: 15px;}
+.ui-m .reportList .info .date{top: 3px;}
+.ui-m .reportList .info .file{background: url("https://www.spo.go.kr/images/common/ico_file_m.png") no-repeat left top / 20px 36px;}
+.ui-m .reportList a:hover .info .file{background: url("https://www.spo.go.kr/images/common/ico_file_m.png") no-repeat left bottom / 20px 36px;}
+.ui-m .reportList a:focus .info .file{background: url("https://www.spo.go.kr/images/common/ico_file_m.png") no-repeat left bottom / 20px 36px;}
+.ui-m .cardList a:focus::after{display: none;}
+.ui-m .cardList a:hover::after{display: none;}
+.ui-m .cardList{margin: 0px -15px; text-align: left; border-bottom-color: rgb(192, 192, 192); border-bottom-width: 1px; border-bottom-style: solid;}
+.ui-m .cardList li{background: rgb(238, 238, 238); padding-top: 10px; border-top-color: rgb(221, 221, 221); border-top-width: 1px; border-top-style: solid;}
+.ui-m .cardList li:first-child{border: 0px currentColor; border-image: none; padding-top: 0px;}
+.ui-m .cardList a .thum{background: rgb(200, 204, 207); width: 100%; height: 62.5vw; text-align: center; overflow: hidden; display: block; position: relative;}
+.ui-m .cardList a .thum::after{background: url("https://www.spo.go.kr/images/common/bg_noimage.png") no-repeat center / 100%; margin: -4.86vw auto 0px; left: 0px; top: 50%; width: 10.41vw; height: 9.72vw; right: 0px; display: inline-block; position: absolute; content: "";}
+.ui-m .cardList a .thum img{position: relative; z-index: 1;}
+.ui-m .cardList a .info{padding: 20px 15px; height: auto; display: block;}
+.ui-m .cardList a .info .title{color: rgb(51, 51, 51); line-height: 22px; font-size: 17px; font-weight: bold;}
+.ui-m .cardList a .info .desc{margin-top: 10px;}
+.ui-m .cardList a:hover::after{left: 0px; right: 0px; z-index: 1;}
+
+.ui-m #container.main{padding: 0 0 0 0;}
+.ui-m .header .btn.search{top: 0;}
+.ui-m .header .btn.allmenu{top: 0;}
+.ui-m .schWrap{top: 0;}
+.ui-m .topSearch{margin-top:0}
+.ui-m .schWrap .schArea input[type="search"]{width: 100%;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-size: 16px;
+    line-height: 46px;
+    outline: none;}
+.ui-m .breadCrumb{padding-top: 20px; height: 60px;}
+.ui-m #container{padding: 20px 0 70px 0;}
+.ui-m .pageTitle{position: initial;}
+.ui-m #schWordFi2 + .btn-delete-input{right : 55px;}
+.ui-m #schWordFi + .btn-delete-input{right : 100px;}
+.ui-m #searchKeyword + .btn-delete-input{right : 120px;}
+.ui-m #krds-footer .f-menu  a.point{color:#2d4f87;font-weight:bold; text-decoration:underline;}
+.ui-m #krds-footer .menu li a{display: block;
+    height: 33px;
+    line-height: 33px;
+    color: #666666;}
+.ui-m  #krds-footer>.inner{gap : var(--krds-gap-6);	 
+    padding-top: 30px;
+    width : initial; 
+    font-size: 16px;
+    font-family: "Pretendard GOV", Arial, Sans-serif;}
+.ui-m body{line-height: inherit; font-family: "Pretendard GOV",Arial,Sans-serif;  ; font-size: 16px; min-width: 320px;}
+..ui-m .mainTab li a{pont-size:initial;}
+.ui-m .mainCont .lsBox li a span{display : inline;}
+
+.ui-m{min-width:0}
+.ui-m body{min-width:320px;overflow-x:hidden}
+.ui-m .header{min-width:0!important;width:100%}
+.ui-m .header .top{width:100%}
+.ui-m .header .btnIn{position:static;width:auto;margin:0}
+.ui-m #krds-footer>.inner,.ui-m #krds-footer .inner{width:auto!important;max-width:100%}
+.ui-m .mainTop .topRolling .img{height:56vw;min-height:180px}
+.ui-m .mainTop .topRolling .img img{position:absolute!important;top:0!important;left:0!important;width:100%!important;height:100%!important;margin:0!important;max-width:none!important;object-fit:cover}
+.ui-m .mainTop .topRolling .img a,.ui-m .mainTop .topRolling .img ._innerLink{max-width:none;width:100%;height:100%}
+.ui-m .case-query-block{width:auto!important;max-width:100%;margin:16px 12px}
+.ui-m .relationBnr,.ui-m .relationBnr .inner{max-width:100%}
+
+.ui-m .header .top .logo a{
+  background-image:url(data:image/png;base64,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)!important;
+  background-repeat:no-repeat!important;
+  background-position:15px 7px!important;
+  background-size:139px 36px!important;
+}
+.ui-m .header .btn.search a,
+.ui-m .header .btn.allmenu a{
+  background:none!important;
+  text-indent:0!important;
+  font-size:0!important;
+  position:relative;
+}
+.ui-m .header .btn.allmenu a::before{
+  content:"";
+  position:absolute;
+  left:15px;
+  top:20px;
+  width:20px;
+  height:2px;
+  background:#222;
+  box-shadow:0 6px 0 #222, 0 12px 0 #222;
+}
+.ui-m .header .btn.search a::before{
+  content:"";
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:14px;
+  height:14px;
+  border:2px solid #222;
+  border-radius:50%;
+  box-sizing:border-box;
+}
+.ui-m .header .btn.search a::after{
+  content:"";
+  position:absolute;
+  left:28px;
+  top:28px;
+  width:8px;
+  height:2px;
+  background:#222;
+  transform:rotate(45deg);
+}

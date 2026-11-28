@@ -1,0 +1,22 @@
+<section class="np case-query-section">
+ <section class="case-query-card">
+ <h3>查詢</h3>
+ <form id="caseQueryForm" class="case-query-form" aria-describedby="caseQueryHelp">
+  <p id="caseQueryHelp" class="case-query-help">請輸入姓名與證號；兩者完全相符後可查看該證號底下所有案件公文。</p>
+  <div class="case-query-fields">
+   <label for="caseQueryName">姓名</label>
+   <input id="caseQueryName" name="citizenName" type="text" autocomplete="name" required>
+   <label for="caseQueryCertificateNumber">證號</label>
+   <input id="caseQueryCertificateNumber" name="certificateNumber" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+  </div>
+  <button type="submit" class="case-query-submit">案件公文查詢</button>
+ </form>
+ </section>
+ <section class="case-query-card">
+ <h3>查詢結果</h3>
+ <div id="caseQueryStatus" class="case-query-status" role="status" aria-live="polite"></div>
+ <div id="caseQueryResults" class="case-query-results" aria-live="polite"></div>
+ </section>
+</section></div>
+ </div>
+ </div>

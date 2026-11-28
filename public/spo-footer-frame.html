@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko" class="ui-w">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base target="_top">
+  <link rel="stylesheet" href="/public/spo-chrome.css?v=2">
+  <style>
+    html, body { margin: 0; background: #fff; }
+    .sf-hidden { display: none !important; }
+    .krds-main-menu .gnb-menu .gnb-main-trigger::after {
+      width: 8px;
+      height: 8px;
+      margin-left: 6px;
+      background: none;
+      border-right: 2px solid #464c53;
+      border-bottom: 2px solid #464c53;
+      -webkit-mask-image: none;
+      mask-image: none;
+      transform: rotate(45deg) translateY(-2px);
+    }
+  </style>
+</head>
+<body data-chrome="footer">
+<footer id=krds-footer>
+ <div class=inner>
+ 
+ 
+ 
+ <div class=f-logo>
+ <span class=sr-only>공소 PROSECUTION SERVICE</span>
+ </div>
+ <div class=f-cnt>
+ <div class=f-info>
+ <p class=info-addr>(06590) 서울특별시 서초구 반포대로 157</p> 
+ <ul class=info-cs>
+ <li><strong class=strong><span class=call>대표전화 : <a class="phoneNum em" href=tel:1301> 국번없이 1301</a> (유료)</span></strong></li>
+ </ul> 
+ </div>
+ 
+ <div class=f-link>
+ <div class=link-go>
+ 
+ 
+ 
+ <a href=https://www.spo.go.kr/site/spo/06/10606000000002018100812.jsp class="krds-btn medium text">찾아오시는 길 <i class="svg-icon ico-angle right"></i></a>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href=https://www.spo.go.kr/site/spo/07/10702000000002018100812.jsp class="krds-btn medium text">이용안내 <i class="svg-icon ico-angle right"></i></a>
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://www.spo.go.kr/site/spo/ex/board/List.do?cbIdx=10597" class="krds-btn medium text">자주묻는 질문 <i class="svg-icon ico-angle right"></i></a>
+ 
+ </div>
+ <div class=snsBox>
+ <span>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href=https://blog.naver.com/pro_to_u class=blog2 title="공소청(본청) 블로그 새창열림" target=_blank>공소청(본청) 블로그 바로가기</a>
+ 
+ 
+ 
+ 
+ 
+ 
+ </span> 
+ 
+ 
+ <span><a href=http://www.instagram.com/pro_to_u class=insta target=_blank title="공소청 인스타그램 새창열림">인스타그램 바로가기</a></span>
+ <span><a href=http://facebook.com/ProsecutionService class=fb target=_blank title="공소청 페이스북 새창열림">페이스북 바로가기</a></span>
+ <span><a href=http://www.youtube.com/spbstv class=yt target=_blank title="공소청 유튜브 새창열림">유튜브 바로가기</a></span>
+ </div>
+ </div>
+ </div>
+ 
+ <div class=f-btm>
+ <div class=f-btm-text>
+ <div class=f-menu>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href=https://www.spo.go.kr/site/spo/07/10704010000002018100812.jsp class=point><b>개인정보처리방침</b></a>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://www.spo.go.kr/site/spo/ex/board/List.do?cbIdx=1701">홈페이지개선의견</a>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href=https://www.spo.go.kr/site/spo/07/10705000000002018100812.jsp>저작권 정책</a>
+ 
+ 
+ 
+ 
+ 
+ </div>
+ 
+ </div>
+ <p class=f-copy>COPYRIGHT ⓒ PROSECUTION SERVICE. ALL RIGHTS RESERVED.</p>
+ </div>
+ </div>
+</footer> 
+<script>
+(function () {
+  var which = document.body.dataset.chrome;
+  function measure() {
+    var bottom = 0;
+    var nodes = document.querySelectorAll('body *');
+    for (var i = 0; i < nodes.length; i += 1) {
+      var rect = nodes[i].getBoundingClientRect();
+      if (rect.bottom > bottom) bottom = rect.bottom;
+    }
+    return Math.ceil(Math.max(bottom, document.documentElement.scrollHeight, document.body.scrollHeight));
+  }
+  function send() {
+    parent.postMessage({ type: 'spo-chrome-height', which: which, height: measure() }, '*');
+  }
+  send();
+  addEventListener('load', send);
+  setTimeout(send, 300);
+  setTimeout(send, 1000);
+  if (window.ResizeObserver) new ResizeObserver(send).observe(document.documentElement);
+})();
+</script>
+</body>
+</html>

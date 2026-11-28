@@ -1,0 +1,10 @@
+import fs from 'fs';
+const file = 'C:/Users/Administrator/Desktop/miba/new-main-deploy/public-services/index.html';
+const html = fs.readFileSync(file, 'utf8');
+console.log('len', html.length);
+const start = html.indexOf('<header');
+const navEnd = html.indexOf('相關連結', start);
+console.log('header', start, 'nav', navEnd);
+console.log(html.slice(start, navEnd + 80).replace(/\s+/g, ' ').slice(0, 1500));
+const links = [...html.slice(0, start + 50).matchAll(/<link[^>]+>/g)].slice(0, 12).map((m) => m[0].slice(0, 180));
+console.log('links', links);

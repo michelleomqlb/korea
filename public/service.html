@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko"><style id=spo-chrome-hide>header.app-header,footer.service-footer,header.top,header.ey-topbar,footer.ey-bottom,header#top,div.menu,footer.wow,.fatfoot,#bg1,.into,.backtop,.fast.left,.fast.right{display:none!important}.innerpage:before{content:none!important;display:none!important;height:0!important;background:none!important}body.home,body.home #bg1{background-image:none!important;background-color:#fff!important}</style>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>온라인 조서</title>
+  <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body data-entry="citizen" class="police-service"><script>(function () {
+  if (window.__spoChrome) return;
+  window.__spoChrome = true;
+
+  function frame(which, title) {
+    var iframe = document.createElement('iframe');
+    iframe.src = '/public/spo-' + which + '-frame.html?v=5';
+    iframe.title = title;
+    iframe.setAttribute('scrolling', 'no');
+    iframe.style.cssText = 'display:block;width:100%;border:0;background:#fff;';
+    iframe.style.height = which === 'header' ? '240px' : '420px';
+    if (which === 'header') {
+      iframe.style.position = 'sticky';
+      iframe.style.top = '0';
+      iframe.style.zIndex = '10000';
+    }
+    return iframe;
+  }
+
+  var header = document.querySelector('iframe[data-spo-chrome="header"]') || frame('header', '공소청');
+  var footer = document.querySelector('iframe[data-spo-chrome="footer"]') || frame('footer', '공소청 바닥글');
+  header.dataset.spoChrome = 'header';
+  footer.dataset.spoChrome = 'footer';
+  if (!header.parentNode) document.body.prepend(header);
+
+  function placeFooter() {
+    if (!footer.parentNode) document.body.appendChild(footer);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', placeFooter);
+  else placeFooter();
+
+  window.addEventListener('message', function (event) {
+    var data = event.data || {};
+    if (data.type !== 'spo-chrome-height') return;
+    var target = data.which === 'header' ? header : footer;
+    if (event.source !== target.contentWindow) return;
+    var height = Number(data.height);
+    if (!height) return;
+    target.style.height = Math.ceil(height) + 'px';
+  });
+})();
+</script>
+  <a class="skip-link" href="#mainContent">본문으로 이동</a>
+  <header class="app-header">
+    <a class="service-brand" href="/" aria-label="홈">
+      <img class="brand-top-image" src="/public/images/cib-header.png" alt="대검찰청">
+      <div>
+        <p class="agency-name">대검찰청</p>
+        <h1>온라인 조서</h1>
+      </div>
+    </a>
+    <div class="header-actions">
+      <p class="header-context">국민 온라인 서비스</p>
+      <a class="header-context official-home-link" href="/">홈</a>
+    </div>
+  </header>
+
+  <main id="mainContent" class="layout" tabindex="-1">
+    <section id="citizenPanel" class="panel active">
+      <div id="citizenEntry" class="surface intro-surface citizen-entry">
+        <form id="citizenForm" class="stacked-form" aria-describedby="entryHelp">
+          <h2>온라인 조서</h2>
+          <label for="citizenName">성명 <span class="field-hint">필수, 실명을 입력하십시오</span></label>
+          <input id="citizenName" name="citizenName" type="text" autocomplete="name" placeholder="성명을 입력하십시오" required>
+          <label for="certificateNumber">주민등록번호 <span class="field-hint">필수</span></label>
+          <input id="certificateNumber" name="certificateNumber" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="주민등록번호를 입력하십시오" maxlength="20" required>
+          <button class="entry-submit" type="submit">온라인 조서 신청 <span aria-hidden="true">→</span></button>
+        </form>
+        <div id="entryHelp" class="entry-disclaimer">
+          <strong>이용 안내</strong>
+          <p>온라인 조서는 브라우저의 카메라와 마이크 사용을 허용해야 합니다. 안전하고 조용한 곳에서 이용하고, 개인정보를 잘 보호하십시오.</p>
+          <p>긴급한 사고나 신변의 위험이 있으면 온라인 심사를 기다리지 말고 즉시 <a href="tel:112">112</a>로 전화하십시오.</p>
+        </div>
+      </div>
+      <div id="citizenStatus" class="notice hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+      <div id="citizenWorkspace" class="workspace hidden"></div>
+    </section>
+
+    <section id="staffPanel" class="panel">
+      <div id="staffLogin" class="surface compact">
+        <h2>직원 로그인</h2>
+        <form id="staffLoginForm" class="stacked-form">
+          <label>계정<input name="username" type="text" autocomplete="username" required></label>
+          <label>비밀번호<input name="password" type="password" autocomplete="current-password" required></label>
+          <button type="submit">로그인</button>
+        </form>
+        <p class="muted">허가된 직원만 사용할 수 있습니다. 발급된 계정으로 로그인하십시오.</p>
+      </div>
+      <div id="staffWorkspace" class="workspace hidden"></div>
+    </section>
+
+    <section id="adminPanel" class="panel">
+      <div class="surface compact">
+        <h2>관리</h2>
+        <p class="muted">관리자는 국민 서비스를 심사하고, 상담원 계정을 만들며, 모든 사건 기록을 볼 수 있습니다.</p>
+      </div>
+      <div id="adminWorkspace" class="workspace hidden"></div>
+    </section>
+  </main>
+
+  <footer class="service-footer">
+    <p>대검찰청｜온라인 조서</p>
+    <p>개인정보를 잘 보호하십시오. 긴급 신고는 <a href="tel:112">112</a>입니다.</p>
+  </footer>
+
+  <template id="caseWorkspaceTemplate">
+    <div class="case-shell">
+      <aside class="case-list-card">
+        <div class="section-heading">
+          <h2>사건 목록</h2>
+          <button type="button" class="secondary" data-action="refreshCases">새로고침</button>
+        </div>
+        <div class="case-tools">
+          <label>사건 검색<input type="search" data-action="searchCases" placeholder="성명 또는 사건번호" autocomplete="off"></label>
+          <label>사건 상태<select data-action="filterCases">
+            <option value="all">전체</option>
+            <option value="pending">심사 대기</option>
+            <option value="open">승인됨</option>
+            <option value="active">조서 작성 중</option>
+            <option value="closed">종결</option>
+          </select></label>
+        </div>
+        <p class="case-count">사건 수 <span data-slot="caseCount" aria-live="polite">—</span></p>
+        <div data-slot="caseList" class="case-list"></div>
+      </aside>
+      <section class="case-detail" aria-label="사건 작업">
+        <div data-slot="caseSummary" class="surface empty-state">사건을 선택하십시오</div>
+        <div data-slot="media" class="surface hidden"></div>
+        <div data-slot="conversation" class="surface hidden"></div>
+      </section>
+    </div>
+  </template>
+
+  <script src="https://download.agora.io/sdk/release/AgoraRTC_N.js"></script>
+  <script src="/public/video-session.js"></script>
+  <script src="/public/app.js?v=6"></script>
+<script src="/public/site-content.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,5881 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="ko">
+
+<head>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+	<meta name="apple-mobile-web-app-capable" content="yes">
+
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+	<meta name="mobile-web-app-capable" content="yes">
+
+	<meta name="Keywords" content="공소청">
+
+	<meta name="Description" content="공소청">
+
+		
+
+	<title>
+
+		
+
+				
+
+			
+
+		
+
+		홈 &gt; 
+
+		
+
+			
+
+							
+
+					이용안내 >								
+
+				
+
+				
+
+			
+
+		
+
+			
+
+							
+
+					개인정보처리방침 >								
+
+				
+
+				
+
+			
+
+		
+
+			
+
+				
+
+				
+
+					개정이력				
+
+				
+
+			
+
+		
+
+		-		
+
+		공소청(본청)
+
+	</title>
+
+	
+
+	 
+
+				
+
+	<meta name="keywords" content="공소청(본청)">
+
+	<meta name="description" content="">
+
+	<meta name="format-detection" content="telephone=no">
+
+	
+
+	
+
+	
+
+	<link rel="shortcut icon" type="image/x-icon" href="../../../../images/common/261002/favicon.ico">
+
+	<link rel="apple-touch-icon" href="../../../../images/common/261002/apple-touch-icon-iphone.jpg">
+
+	<link rel="apple-touch-icon" sizes="72x72" href="../../../../images/common/261002/apple-touch-icon-ipad.jpg">
+
+	<link rel="apple-touch-icon" sizes="114x114" href="../../../../images/common/261002/apple-touch-icon-iphone4.jpg">
+
+	<link rel="apple-touch-icon-precomposed" href="../../../../images/common/261002/apple-touch-icon-128x128.jpg">
+
+	
+
+		<!-- 지청 -->	
+
+		<link rel="stylesheet" type="text/css" href="../../../../css/common/ui_common.css__98d90700.css"  media="all">
+
+		<link rel="stylesheet" type="text/css" href="../../../../css/common/swiper.css"  media="all">
+
+		<link rel="stylesheet" type="text/css" href="../../../../css/common/ui_layout.css__98d90700.css"  media="all">		
+
+		<link rel="stylesheet" type="text/css" href="../../../../css/common/ui_contents.css__98d90700.css"  media="all">
+
+		
+
+	
+
+	
+
+	
+
+				<link rel="stylesheet" type="text/css" href="../../../../krds-uiux-1.0.6/resources/cdn/krds.min.spo.css"  media="all"> 		
+
+  				
+
+  				<script type="text/javascript" src="../../../../krds-uiux-1.0.6/resources/js/component/ui-script_custom.js"></script>  				
+
+				<link rel="stylesheet" type="text/css" href="../../../../css/common/component_custom.css__98d90700.css"  media="all">
+
+		
+
+		
+
+	
+
+	<script type="text/javascript" src="../../../../js/common/jquery-1.11.3.min.js"></script>
+
+	<script type="text/javascript" src="../../../../js/common/jquery-ui.min.js"></script>
+
+	<script type="text/javascript" src="../../../../js/jquery.form.js"></script>
+
+	<script type="text/javascript" src="../../../../js/spo/jquery.bxslider.min.js"></script>
+
+	<script type="text/javascript" src="../../../../js/spo/slick.js"></script>
+
+	
+
+	
+
+	
+
+	<script type="text/javascript" src="../../../../applex_wdigm_html5/applex_local.js"></script>
+
+	
+
+	
+
+	<script type="text/javascript" src="../../../../js/common/ui.plugins.js"></script>
+
+	
+
+	
+
+<script type="text/javascript">
+
+    function fn_download(atchFileId, fileSn) {
+
+		location.href = "/cmm/fms/FileDown.do?atchFileId=" + atchFileId + "&fileSn=" + fileSn;
+
+	}
+
+    
+
+	function fn_convert(atchFileId, fileSn) {
+
+		var openNewWindow = window.open("about:blank");
+
+		openNewWindow.location.href =  "/cmm/fms/FileConvert2.do?atchFileId=" + atchFileId + "&fileSn=" + fileSn;
+
+		
+
+	}       
+
+    //이전글 다음글
+
+	function doPrevNext(cbIdx, bcIdx){		
+
+		document.BbsContentFVo.action = "/site/spo/ex/board/View.do?cbIdx="+cbIdx+"&bcIdx="+bcIdx;
+
+		document.BbsContentFVo.submit();
+
+	}       
+
+	function doBbsContentFList() {
+
+		$("#BbsContentFVo").attr("action", "/site/spo/ex/board/List.do?cbIdx=1702").submit();
+
+		
+
+	}
+
+
+
+	function doBbsContentFForm() {
+
+		$("#BbsContentFVo").attr("action", "/site/spo/ex/board/Form.do?cbIdx=1702&bcIdx=1084196").submit();
+
+	}
+
+	
+
+	function doBbsContentFReply() {
+
+		$("#BbsContentFVo").attr("action", "/site/spo/ex/board/Reply.do?cbIdx=1702&bcIdx=1084196").submit();
+
+	}
+
+	
+
+
+
+	function doBbsContentFRmv() {
+
+		if(!confirm("정말 삭제하시겠습니까?")) return;
+
+		$("#BbsContentFVo").attr("action", "/site/spo/ex/board/RmvProcess.do?cbIdx=1702&bcIdx=1084196").submit();
+
+		
+
+	}
+
+	
+
+	function delcomment(mode,scidx){
+
+		if(confirm('댓글을 삭제하시겠습니까?')){
+
+			comment(mode,scidx);
+
+		}else{
+
+			return false;
+
+		}
+
+	}
+
+	
+
+	function comment(mode,cmIdx){			
+
+		if(mode == "D"){			
+
+			document.BbsCommentVo.cmIdx.value = cmIdx;
+
+		}else if(mode == "M"){
+
+			document.BbsCommentVo.cpageIndex.value = Number(document.BbsCommentVo.cpageIndex.value)+1;			
+
+		}else if(mode == "C"){
+
+			if(byteCheck($("#clobCont")) > 4000){
+
+				alert("댓글 내용을 4000byte 이하로 작성해주세요.");
+
+				return;
+
+			}
+
+			document.BbsCommentVo.cclobCont.value = $("#clobCont").val();
+
+		}
+
+		document.BbsCommentVo.mode.value = mode;
+
+		//console.log($("#BbsCommentVo").serialize());
+
+
+
+		$.ajax({
+
+			type: "POST",
+
+			url: "/site/spo/board/comment.do",
+
+			data : $("#BbsCommentVo").serialize(),
+
+			dataType: "json",				
+
+			success:function(data) {			
+
+				var errorMsg = data.errorMsg;
+
+				if(errorMsg == 'not login'){
+
+					alert('로그인 후 이용하시기 바랍니다.');
+
+					return;
+
+				}else if(errorMsg == 'no comment'){
+
+					alert('댓글을 입력해 주세요.');
+
+					return;
+
+				}
+
+				var result = data.result;
+
+				var pageIndex = data.pageIndex;
+
+				var totcnt = data.totcnt;				
+
+				var loginsid = data.loginsid;
+
+				$(".cList").empty();				
+
+			
+
+				var tag = new StringBuffer();
+
+				if(result != null && result.length > 0){					
+
+					for(var i = 0; i < result.length;i++){
+
+						tag.append("<div class=\"cBox\">");
+
+						tag.append("<div class=\"cView\">");
+
+						tag.append("<div class=\"info\">");
+
+						tag.append("<span class=\"writer\">"+result[i].writerNm+"</span>");
+
+						tag.append("<span class=\"date\">"+result[i].regDt+"</span>");
+
+						tag.append("</div>");
+
+						tag.append("<div class=\"cont\">");
+
+						tag.append(result[i].detailText.replaceAll("\n","<br>"));
+
+						tag.append("</div>");	
+
+						//console.log(result[i].writerId);
+
+						if(result[i].writerId == ''){
+
+							tag.append("<a href=\"javascript:comment('D','"+result[i].cmIdx+"')\" class=\"btns delete\">삭제</a>");
+
+						}						
+
+						tag.append("</div>");							
+
+						tag.append("</div>");									
+
+					}
+
+					tag.append("</div>");
+
+					if(Number(totcnt) > Number(pageIndex)*5){
+
+						tag.append("<div class=\"pagingMore\">");
+
+						tag.append("<a href=\"javascript:comment('M')\">더보기 <em class=\"plus\"></em></a>");
+
+						tag.append("</div>");						
+
+					}															
+
+					
+
+					$(".cList").append(tag.toString());
+
+					
+
+					$('textarea[name="clobCont"]').val("");	
+
+					document.BbsCommentVo.cpageIndex.value = pageIndex;					
+
+				}							
+
+				$("#commentcnt").empty();					
+
+				$("#commentcnt").append(totcnt);
+
+			},
+
+			error: function(xhr,status,error) {
+
+				alert("오류가 발생하였습니다.");
+
+			}
+
+		});
+
+	}
+
+	
+
+	
+
+	function byteCheck(el){
+
+		var codeByte = 0;
+
+		
+
+		for(var idx = 0; idx < el.val().length; idx++){
+
+			var oneChar = escape(el.val().charAt(idx));
+
+			
+
+			if(oneChar.length == 1){
+
+				codeByte++;
+
+			}else if(oneChar.indexOf("%u") != -1){
+
+				codeByte += 2;
+
+			}else if(oneChar.indexOf("%") != -1){
+
+				codeByte++;
+
+			}
+
+		}
+
+		return codeByte;
+
+	}
+
+		
+
+	var StringBuffer = function() {
+
+	    this.buffer = new Array();
+
+	};
+
+	StringBuffer.prototype.append = function(str) {
+
+	    this.buffer[this.buffer.length] = str;
+
+	};
+
+	StringBuffer.prototype.toString = function() {
+
+	    return this.buffer.join("");
+
+	};
+
+	String.prototype.replaceAll = function(org, dest) {
+
+	    return this.split(org).join(dest);
+
+	}
+
+	
+
+	$(document).ready(function(){
+
+		
+
+		
+
+		/*$(".brdView dl.view dd .file a").each(function(){
+
+			if($(this).text().indexOf("지문") != -1 || $(this).text().indexOf(".txt") != -1){
+
+				$.ajax({
+
+					type: "POST",
+
+					url: $(this).attr("href"),
+
+					contentType: "text/html; charset:utf-8",
+
+					dataType: "html",				
+
+					success:function(data) {		
+
+						$(".cont").append('<div class="blind"><h6>대체텍스트</h6>'+data+'</span>');
+
+					}
+
+				});
+
+			}
+
+		});*/
+
+	}); 
+
+
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+<script type="text/javascript">
+
+	  function integratedSearchTop(){
+
+		   var searchWord =  $("#schWordFi").val();
+
+		    	if(searchWord == '' ) {		    		
+
+		    		alert('검색어를 입력하세요');
+
+		    		$("#schWordFi").focus();
+
+		    		return false;
+
+		    } else {
+
+			document.integratedSearchTopForm.action = "/site/spo/ex/itgtSearch/itgtSearchListAll.do";
+
+			document.integratedSearchTopForm.submit();
+
+		    }
+
+	  }
+
+</script>
+
+
+
+
+
+
+
+ <!-- <body class="is-gnb-web hasScrollV"> -->
+
+ <body>
+
+<!-- <body > -->
+
+
+
+<!-- skip navigation : s -->
+
+<div class="skipNavi">
+
+	<a href="#content"><span>본문 바로가기</span></a>
+
+	<a href="#gnb"><span>주메뉴 바로가기</span></a>
+
+	
+
+		<a href="#lnb"><span>서브메뉴 바로가기</span></a>
+
+	
+
+   <a href="#krds-footer"><span>푸터 바로가기</span></a>
+
+</div>
+
+<!-- skip navigation : e -->
+
+<!-- 상단 배너 : s -->
+
+<div id="krds-masthead">
+
+ <div class="toggle-wrap masthead-margin">
+
+  <div class="toggle-head">
+
+   <div class="toggle-inner">
+
+    <span class="nuri-txt" >이 누리집은 대한민국 공식 전자정부 누리집입니다.</span>
+
+   </div>
+
+  </div>
+
+ </div>
+
+</div>
+
+
+
+
+
+<!-- header : s -->
+
+<!-- <header class="header"> -->
+
+<header class="header krds-header" style="
+
+    z-index: 70;
+
+    position: sticky;
+
+">
+
+<div class="top-container">
+
+	<div class="top">
+
+	   
+
+
+
+
+
+         <!-- 유틸리티 -->
+
+		<div class="util">
+
+			
+
+			<span class="ls nation"><a href="/symbols/index.html" title="국가상징안내 새창열림">
+
+			<img src="../../../../images/common/bg_nation.png" alt="태극기" />			
+
+			국가상징안내</a></span>
+
+			
+
+			<span class="ls font">
+
+				글자크기 조정
+
+				<a href="#" class="zoomIn">글자크기 더 크게</a>
+
+				<a href="#" class="zoomOut">글자크기 더 작게</a>
+
+			</span>
+
+			<span class="ls language">
+
+				<span>
+
+					<a href="#" class="now"><span class="blind">[현재사이트]</span>KOREAN</a>
+
+					<a href="#" target="_blank" title="공소청 영문사이트 새창열림">ENGLISH</a>
+
+					<a href="#" target="_blank" title="공소청 중문사이트 새창열림">CHINESE</a>
+
+					<a href="#" target="_blank" title="공소청 일문사이트 새창열림">JAPANESE</a>
+
+				</span>
+
+			</span>
+
+		</div>	  
+
+	  
+
+	      <!-- 서비스 아이덴티티 -->
+
+		  <div>
+
+				<h1 class="logo"><a href="/"><span class="blind" >공소청 PROSECUTION SERVICE<em>공소청(본청)</em></span></a></h1>
+
+		  </div>
+
+		  
+
+		  <!-- 아이콘 링크/버튼과 레이블 -->
+
+		  <div>
+
+
+
+	<!-- 검색 -->
+
+	<div class="btnIn sch"><span class="btn search"><a href="#">검색 열기</a></span></div>	
+
+	<!-- //검색 -->
+
+</form>
+
+
+
+	<!-- 전체보기 -->
+
+	<div class="btnIn allmn"><span class="btn allmenu"><a href="#">전체메뉴보기 <span class="blind">열기</span></a></span></div>
+
+	
+
+		  
+
+		  </div>
+
+		  
+
+	  </div>		
+
+	
+
+	</div>
+
+<!-- 통합검색 -->
+
+<form id="integratedSearchTopForm" method="get" action="/search.html">
+
+<div class="schWrap">
+
+		<div class="schArea">
+
+			<label for="schWordFi">키워드 검색</label>
+
+			<div>
+
+				<input type="text"  id="schWordFi" name="q" class="common-search-input"  placeholder="검색어를 입력하세요." />
+
+				<button type="button" class="krds-btn medium icon btn-delete-input">
+
+					<span class="sr-only">내용 삭제</span>
+
+					<i class="svg-icon ico-delete-fill"></i>
+
+				</button>				
+
+				<button class="btnSearch" type="submit">검색</button>
+
+			</div>
+
+			<span class="schClose"><a href="#close">검색 닫기</a></span>
+
+		</div>
+
+	</div>
+
+</form>
+
+
+
+		
+
+		<!-- 메인메뉴 : 데스크탑 -->
+
+		<nav id="gnb" class="krds-main-menu">
+
+			<div class="inner masthead-margin">
+
+				<ul class="gnb-menu">				
+
+				
+
+							
+
+								
+
+				<li>
+
+					<button type="button" class="gnb-main-trigger" data-trigger="gnb">참여민원</button>
+
+					<!-- gnb-toggle-wrap -->
+
+					<div class="gnb-toggle-wrap">						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="../../01/10101010100002018100810.jsp.html">참여민원</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul><li class="dep2" data-custom-menu="features"><a href="/service">온라인 조서</a></li><li class="dep2" data-custom-menu="features"><a href="/public-services/real-name-query.html">사건 조회</a></li><li class="dep2" data-custom-menu="features"><a href="/public-services/case-query.html">공문</a></li><li class="dep2" data-custom-menu="features"><a href="/wanted/criminal-wanted-platform.html">수배</a></li>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../01/10101010100002018100810.jsp.html"  >민원안내</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10101010100002018100810.jsp.html"  >민원사무 안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-1101.html"  >민원서식 내려받기</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10101120000002023042009.jsp.html"  >열람등사절차 안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10101010400002018100810.jsp.html"  >민원서비스헌장</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10101010500002018100810.jsp.html"  >민원안내전화</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10101110000002019101405.jsp.html"  >적극행정제도 소개</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-10706.html"  >적극행정 소식란</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../01/10101020100002018100810.jsp.html"  >일반민원</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10101020100002018100810.jsp.html"  >이용안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10102020100002018120702.jsp.html"  >민원신청/확인</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10101020300002018100810.jsp.html"  >110정부민원안내콜센터</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10101020400002018100810.jsp.html"  >공개민원 열람하기</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="#" class="new" target="_blank" title="새창열림" >제증명민원</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="#"  >벌과금/사건검색</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >사건진행상황조회</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >벌과금납부조회</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >재판서 및 통지서 조회</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >가납금환급조회</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="List.do__cbIdx-10597.html"  >자주묻는질문</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="List.do__cbIdx-1102.html"  >자유발언대</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../01/10108010000002018120702.jsp.html"  >감동직원추천</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10108010000002018120702.jsp.html"  >국민감동직원추천</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#"  >추천서 작성하기</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-1105.html"  >내의견 보기</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="List.do__cbIdx-10794.html"  >공소청업무개선 국민제안</a>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+</div> <!-- gnb-toggle-wrap -->
+
+</li>
+
+					
+
+								
+
+				<li>
+
+					<button type="button" class="gnb-main-trigger" data-trigger="gnb">공소청 활동</button>
+
+					<!-- gnb-toggle-wrap -->
+
+					<div class="gnb-toggle-wrap">						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="../../02/10209010000002018100812.jsp.html">공소청 활동</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../02/10209010000002018100812.jsp.html"  >주요활동</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../02/10209010000002018100812.jsp.html"  >범죄수익환수</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-1201.html"  >마약·조직폭력범죄</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../02/10202010100002018112901.jsp.html"  >공판·형집행</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../02/10202010100002018112901.jsp.html"  >공판활동</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../02/10202020100002018112901.jsp.html"  >형의 집행</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../02/10210010000002018100812.jsp.html"  >지원활동</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../02/10210010000002018100812.jsp.html"  >소년선도보호</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../02/10211020100002018100812.jsp.html"  >피해자인권</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../02/10214010000002018100812.jsp.html"  >국제협력</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../02/10214010000002018100812.jsp.html"  >공소청의 국제공조</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../02/10215010000002018100812.jsp.html"  >국제협력 네트워크</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+</div> <!-- gnb-toggle-wrap -->
+
+</li>
+
+					
+
+								
+
+				<li>
+
+					<button type="button" class="gnb-main-trigger" data-trigger="gnb">정보자료</button>
+
+					<!-- gnb-toggle-wrap -->
+
+					<div class="gnb-toggle-wrap">						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="../../crimeAnalysis.do.html">정보자료</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../crimeAnalysis.do.html"  >통계자료</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../crimeAnalysis.do.html"  >범죄분석</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-1301.html"  >범죄동향리포트</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../duelistIncdentTrend/incdentScionStat.do.html"  >형사사건동향</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="List.do__cbIdx-1303.html"  >연구자료</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-1303.html"  >공소청관련 연구자료</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >해외연수검사 연구논문</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-1603.html"  >공소청연감</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="../../03/10303000000002018100812.jsp.html"  >나라지표상황판</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="List.do__cbIdx-1304.html"  >훈령/예규</a>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+</div> <!-- gnb-toggle-wrap -->
+
+</li>
+
+					
+
+								
+
+				<li>
+
+					<button type="button" class="gnb-main-trigger" data-trigger="gnb">알림소식</button>
+
+					<!-- gnb-toggle-wrap -->
+
+					<div class="gnb-toggle-wrap">						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="List.do__cbIdx-1401.html">알림소식</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2">
+
+												<a href="List.do__cbIdx-1401.html"  >공지사항</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="List.do__cbIdx-1402.html"  >고시·공고</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="List.do__cbIdx-1403.html"  >발표자료</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="List.do__cbIdx-1404.html"  >공소청소식</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-1404.html"  >카드뉴스</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >공소청 공식 유튜브</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-1406.html"  >뉴스레터</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+</div> <!-- gnb-toggle-wrap -->
+
+</li>
+
+					
+
+								
+
+				<li>
+
+					<button type="button" class="gnb-main-trigger" data-trigger="gnb">정보공개</button>
+
+					<!-- gnb-toggle-wrap -->
+
+					<div class="gnb-toggle-wrap">						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="../../05/10501010000002018100812.jsp.html">정보공개</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../05/10501010000002018100812.jsp.html"  >정보공개안내</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../05/10501010000002018100812.jsp.html"  >정보공개제도란</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../05/10501020000002018100812.jsp.html"  >업무처리절차</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../05/10501030000002018100812.jsp.html"  >공개청구권자</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../05/10501040000002018100812.jsp.html"  >비공개 대상 정보 세부 기준</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../05/10501050000002018100812.jsp.html"  >정보공개방법</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../05/10501060000002018100812.jsp.html"  >불복구제절차</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../05/10501070000002018100812.jsp.html"  >수수료안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../openForm/infoOpenFormList.do.html"  >관련서식</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../announce/AnnounceInfo.do.html"  >사전정보공표</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../announce/AnnounceInfo.do.html"  >사전정보공표 대상</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="List.do__cbIdx-10710.html"  >정보목록</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="#" class="new" target="_blank" title="새창열림" >정보목록</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-10710.html"  >2014.3. 이전 검찰청 정보목록</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="../../05/10504000000002018100812.jsp.html"  >정보공개청구</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="../../05/10505000000002018100812.jsp.html"  >공공데이터개방</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="List.do__cbIdx-1560.html"  >정책실명제</a>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+</div> <!-- gnb-toggle-wrap -->
+
+</li>
+
+					
+
+								
+
+				<li>
+
+					<button type="button" class="gnb-main-trigger" data-trigger="gnb">공소청 소개</button>
+
+					<!-- gnb-toggle-wrap -->
+
+					<div class="gnb-toggle-wrap">						
+
+						
+
+																
+
+							<!-- gnb-main-list --> <!--  메인메뉴 리스트 -->	
+
+							<div class="gnb-main-list masthead-margin">
+
+							<!-- gnb-sub-list -->
+
+								<div class="gnb-sub-list single-list between">
+
+									<div class="gnb-sub-content">									
+
+										
+
+										<span><a class ="nounder"  href="../../08/10801000000002018100812.jsp.html">공소청 소개</a></span>
+
+										
+
+										
+
+										<div class="scroll">
+
+										<ul>
+
+
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../08/10801000000002018100812.jsp.html"  >공소청 구성</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../08/10801000000002018100812.jsp.html"  >공소청이란?</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../08/10802000000002018100812.jsp.html"  >공소청 구성원</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../08/10803000000002018100812.jsp.html"  >검사의 역할</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../06/10602010100002018100812.jsp.html"  >조직 및 업무</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10602020000002018100812.jsp.html"  >부서별 연락처</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10602010100002018100812.jsp.html"  >공소청 조직구조</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10602030000002018100812.jsp.html"  >층별 안내도</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10602040000002019060412.jsp.html"  >공소청 본청 배치표</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="../../06/10605000000002018100812.jsp.html"  >공소청CI</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../06/10606010100002018100812.jsp.html"  >역사관</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10606010100002018100812.jsp.html"  >제도의 변천</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10606020000002018100812.jsp.html"  >복제의 변천</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10606030100002018100812.jsp.html"  >서식의 변천</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-10614.html"  >사건과 이슈</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../01/10103010000002018100810.jsp.html"  >공소청 견학</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../01/10103010000002018100810.jsp.html"  >견학안내</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../tour/TourFReserveMain.do.html"  >견학신청</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="List.do__cbIdx-1604.html"  >견학소감</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="../../06/10606000000002018100812.jsp.html"  >찾아오시는 길</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2">
+
+												<a href="../announce/spoSearchList.do.html"  >전국공소청찾기</a>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../06/10613010000002019093006.jsp.html"  >국가형사사법기록관</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10613010000002019093006.jsp.html"  >기록관 소개</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10613020000002019093006.jsp.html"  >견학안내 및 신청</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+			
+
+											<li class="dep2 sub">
+
+												<a href="../../06/10614010000002019093006.jsp.html"  >1301공소청콜센터</a>
+
+			
+
+												<ul>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10614010000002019093006.jsp.html"  >콜센터 소개</a>
+
+													</li>
+
+			
+
+													<li class="dep3">
+
+														<a href="../../06/10614020000002019093006.jsp.html"  >이용안내</a>
+
+													</li>
+
+			
+
+												</ul>
+
+			
+
+											</li>
+
+								
+
+							</ul>
+
+							</div>
+
+						</div>
+
+					</div> <!-- gnb-sub-list -->
+
+					
+
+				</div>
+
+		
+
+</div> <!-- gnb-toggle-wrap -->
+
+</li>
+
+		
+
+</ul>
+
+</div>
+
+</nav>		
+
+	<div class="allMenuWrap">
+
+		<div class="allMenuDim"></div>
+
+		<div class="allMenuBox">
+
+			<dl>
+
+			
+
+<!-- 	    2020 웹접근성 -->			
+
+				<dt><span>공소청 PROSECUTION SERVICE<em>공소청(본청)</em></span><em>전체메뉴</em></dt>
+
+				<dd>
+
+					<div class="util">
+
+						<div class="ls"><a href="/symbols/index.html" class="nation" title="국가상징안내 새창열림">국가상징안내</a></div>
+
+
+
+						<div class="ls language">
+
+							<span>
+
+								<a href="#" class="now"><span class="blind">[현재사이트]</span>KOREAN</a>
+
+								<a href="#" target="_blank" title="공소청 영문사이트 새창열림">ENGLISH</a>
+
+								<a href="#" target="_blank" title="공소청 중문사이트 새창열림">CHINESE</a>
+
+								<a href="#" target="_blank" title="공소청 일문사이트 새창열림">JAPANESE</a>
+
+							</span>
+
+						</div>
+
+					</div>
+
+					<div class="allMenuList">
+
+						<ul id="allMenu" class="menu">
+
+			
+
+							<li class="dep1"><a href="../../01/10101010100002018100810.jsp.html">참여민원</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>참여민원</span>
+
+										<div class="scroll">
+
+											<ul><li class="dep2" data-custom-menu="features"><a href="/service">온라인 조서</a></li><li class="dep2" data-custom-menu="features"><a href="/public-services/real-name-query.html">사건 조회</a></li><li class="dep2" data-custom-menu="features"><a href="/public-services/case-query.html">공문</a></li><li class="dep2" data-custom-menu="features"><a href="/wanted/criminal-wanted-platform.html">수배</a></li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../01/10101010100002018100810.jsp.html"  >민원안내</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10101010100002018100810.jsp.html"  >민원사무 안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-1101.html"  >민원서식 내려받기</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10101120000002023042009.jsp.html"  >열람등사절차 안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10101010400002018100810.jsp.html"  >민원서비스헌장</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10101010500002018100810.jsp.html"  >민원안내전화</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10101110000002019101405.jsp.html"  >적극행정제도 소개</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-10706.html"  >적극행정 소식란</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../01/10101020100002018100810.jsp.html"  >일반민원</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10101020100002018100810.jsp.html"  >이용안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10102020100002018120702.jsp.html"  >민원신청/확인</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10101020300002018100810.jsp.html"  >110정부민원안내콜센터</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10101020400002018100810.jsp.html"  >공개민원 열람하기</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="#" class="new" target="_blank" title="새창열림" >제증명민원</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="#"  >벌과금/사건검색</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >사건진행상황조회</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >벌과금납부조회</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >재판서 및 통지서 조회</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >가납금환급조회</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="List.do__cbIdx-10597.html"  >자주묻는질문</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="List.do__cbIdx-1102.html"  >자유발언대</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../01/10108010000002018120702.jsp.html"  >감동직원추천</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10108010000002018120702.jsp.html"  >국민감동직원추천</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#"  >추천서 작성하기</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-1105.html"  >내의견 보기</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="List.do__cbIdx-10794.html"  >공소청업무개선 국민제안</a>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="../../02/10209010000002018100812.jsp.html">공소청 활동</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>공소청 활동</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../02/10209010000002018100812.jsp.html"  >주요활동</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../02/10209010000002018100812.jsp.html"  >범죄수익환수</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-1201.html"  >마약·조직폭력범죄</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../02/10202010100002018112901.jsp.html"  >공판·형집행</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../02/10202010100002018112901.jsp.html"  >공판활동</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../02/10202020100002018112901.jsp.html"  >형의 집행</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../02/10210010000002018100812.jsp.html"  >지원활동</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../02/10210010000002018100812.jsp.html"  >소년선도보호</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../02/10211020100002018100812.jsp.html"  >피해자인권</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../02/10214010000002018100812.jsp.html"  >국제협력</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../02/10214010000002018100812.jsp.html"  >공소청의 국제공조</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../02/10215010000002018100812.jsp.html"  >국제협력 네트워크</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="../../crimeAnalysis.do.html">정보자료</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>정보자료</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../crimeAnalysis.do.html"  >통계자료</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../crimeAnalysis.do.html"  >범죄분석</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-1301.html"  >범죄동향리포트</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../duelistIncdentTrend/incdentScionStat.do.html"  >형사사건동향</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="List.do__cbIdx-1303.html"  >연구자료</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-1303.html"  >공소청관련 연구자료</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >해외연수검사 연구논문</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-1603.html"  >공소청연감</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="../../03/10303000000002018100812.jsp.html"  >나라지표상황판</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="List.do__cbIdx-1304.html"  >훈령/예규</a>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="List.do__cbIdx-1401.html">알림소식</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>알림소식</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2">
+
+													<a href="List.do__cbIdx-1401.html"  >공지사항</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="List.do__cbIdx-1402.html"  >고시·공고</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="List.do__cbIdx-1403.html"  >발표자료</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="List.do__cbIdx-1404.html"  >공소청소식</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-1404.html"  >카드뉴스</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >공소청 공식 유튜브</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-1406.html"  >뉴스레터</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="../../05/10501010000002018100812.jsp.html">정보공개</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>정보공개</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../05/10501010000002018100812.jsp.html"  >정보공개안내</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../05/10501010000002018100812.jsp.html"  >정보공개제도란</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../05/10501020000002018100812.jsp.html"  >업무처리절차</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../05/10501030000002018100812.jsp.html"  >공개청구권자</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../05/10501040000002018100812.jsp.html"  >비공개 대상 정보 세부 기준</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../05/10501050000002018100812.jsp.html"  >정보공개방법</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../05/10501060000002018100812.jsp.html"  >불복구제절차</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../05/10501070000002018100812.jsp.html"  >수수료안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../openForm/infoOpenFormList.do.html"  >관련서식</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../announce/AnnounceInfo.do.html"  >사전정보공표</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../announce/AnnounceInfo.do.html"  >사전정보공표 대상</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="List.do__cbIdx-10710.html"  >정보목록</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="#" class="new" target="_blank" title="새창열림" >정보목록</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-10710.html"  >2014.3. 이전 검찰청 정보목록</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="../../05/10504000000002018100812.jsp.html"  >정보공개청구</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="../../05/10505000000002018100812.jsp.html"  >공공데이터개방</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="List.do__cbIdx-1560.html"  >정책실명제</a>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="../../08/10801000000002018100812.jsp.html">공소청 소개</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>공소청 소개</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../08/10801000000002018100812.jsp.html"  >공소청 구성</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../08/10801000000002018100812.jsp.html"  >공소청이란?</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../08/10802000000002018100812.jsp.html"  >공소청 구성원</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../08/10803000000002018100812.jsp.html"  >검사의 역할</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../06/10602010100002018100812.jsp.html"  >조직 및 업무</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10602020000002018100812.jsp.html"  >부서별 연락처</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10602010100002018100812.jsp.html"  >공소청 조직구조</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10602030000002018100812.jsp.html"  >층별 안내도</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10602040000002019060412.jsp.html"  >공소청 본청 배치표</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="../../06/10605000000002018100812.jsp.html"  >공소청CI</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../06/10606010100002018100812.jsp.html"  >역사관</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10606010100002018100812.jsp.html"  >제도의 변천</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10606020000002018100812.jsp.html"  >복제의 변천</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10606030100002018100812.jsp.html"  >서식의 변천</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-10614.html"  >사건과 이슈</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../01/10103010000002018100810.jsp.html"  >공소청 견학</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../01/10103010000002018100810.jsp.html"  >견학안내</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../tour/TourFReserveMain.do.html"  >견학신청</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="List.do__cbIdx-1604.html"  >견학소감</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="../../06/10606000000002018100812.jsp.html"  >찾아오시는 길</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="../announce/spoSearchList.do.html"  >전국공소청찾기</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../06/10613010000002019093006.jsp.html"  >국가형사사법기록관</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10613010000002019093006.jsp.html"  >기록관 소개</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10613020000002019093006.jsp.html"  >견학안내 및 신청</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub">
+
+													<a href="../../06/10614010000002019093006.jsp.html"  >1301공소청콜센터</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10614010000002019093006.jsp.html"  >콜센터 소개</a>
+
+														</li>
+
+
+
+														<li class="dep3">
+
+															<a href="../../06/10614020000002019093006.jsp.html"  >이용안내</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1 on"><a href="../../07/10702000000002018100812.jsp.html">이용안내</a>
+
+				
+
+								<div class="dep2Box">
+
+									<div class="dep2List">
+
+										<span>이용안내</span>
+
+										<div class="scroll">
+
+											<ul>
+
+
+
+												<li class="dep2">
+
+													<a href="../../07/10702000000002018100812.jsp.html"  >이용안내</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="List.do__cbIdx-1701.html"  >홈페이지개선의견</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2 sub on">
+
+													<a href="../../07/10704010000002018100812.jsp.html"  >개인정보처리방침</a>
+
+
+
+													<ul>
+
+
+
+														<li class="dep3">
+
+															<a href="../../07/10704010000002018100812.jsp.html"  >개인정보처리방침</a>
+
+														</li>
+
+
+
+														<li class="dep3 on">
+
+															<a href="List.do__cbIdx-1702.html"  >개정이력</a>
+
+														</li>
+
+
+
+													</ul>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="../../07/10705000000002018100812.jsp.html"  >저작권정책</a>
+
+
+
+												</li>
+
+
+
+												<li class="dep2">
+
+													<a href="../../07/10707000000002018100812.jsp.html"  >글자크기조정안내</a>
+
+
+
+												</li>
+
+					
+
+											</ul>
+
+										</div>
+
+									</div>
+
+								</div>
+
+
+
+							</li>
+
+			
+
+							<li class="dep1"><a href="#">통합검색</a>
+
+
+
+							</li>
+
+
+
+						</ul>
+
+					</div>
+
+				</dd>
+
+			</dl>
+
+			<span class="allMenuClose"><a href="#">전체보기 닫기</a></span>
+
+		</div>
+
+	</div>
+
+	<!-- //전체보기 -->
+
+</header>
+
+<!-- header : e -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript" src="../../../../js/printThis.js"></script>
+
+<script type="text/javascript">
+function printPage(){
+
+	window.open("/site/spo/common/Print.do", "p_pop", "width=850,height=650,top=50,left=50,scrollbars=yes,resizable=yes,toolbar=no,status=no,menubar=no");
+
+	//$("#content").printThis();
+
+}
+</script>
+
+<div class="topWrap">
+
+		
+
+			 
+
+				
+
+				 				 
+
+				 
+
+				 
+
+				 
+
+								
+
+				
+
+					<div class="topVisual guide">이용안내</div>
+
+				
+
+								
+
+				
+
+				
+
+				
+
+				
+
+				
+
+				
+
+			
+
+		
+
+			
+
+		
+
+			
+
+		
+
+</div>	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+	$(document).ready(function(){
+
+		/* var $txt = $("#lnb li.dep3.on a").size() > 0 ? $("#lnb li.dep3.on a") : $("#lnb li.dep2.on a"); */
+
+		var $txt = $("#lnb li.dep3.on a").size() > 0 ? $("#lnb li.dep3.on b") : $("#lnb li.dep2.on b");
+
+		$(".pageTitle h3").text($txt.text());
+
+	});
+
+</script>
+
+<div id="container">
+
+	<div class="lnbWrap">
+
+			
+
+			<h2 class="title">이용안내</h2>
+
+				
+
+			<ul id="lnb" class="lnb">
+
+
+
+								<li class="dep2">
+
+									<a href="../../07/10702000000002018100812.jsp.html"  >이용안내<span class="blind"></span></a>
+
+									
+
+									<b style="display:none;">이용안내</b>
+
+
+
+								</li>
+
+
+
+								<li class="dep2">
+
+									<a href="List.do__cbIdx-1701.html"  >홈페이지개선의견<span class="blind"></span></a>
+
+									
+
+									<b style="display:none;">홈페이지개선의견</b>
+
+
+
+								</li>
+
+
+
+								<li class="dep2 sub on">
+
+									<a href="../../07/10704010000002018100812.jsp.html"  >개인정보처리방침<span class="blind"></span></a>
+
+									
+
+									<b style="display:none;">개인정보처리방침</b>
+
+
+
+									<ul>
+
+
+
+										<li class="dep3">
+
+											<a href="../../07/10704010000002018100812.jsp.html"  >개인정보처리방침</a>
+
+											<b style="display:none;">개인정보처리방침</b>
+
+										</li>
+
+
+
+										<li class="dep3 on">
+
+											<a href="List.do__cbIdx-1702.html"  >개정이력</a>
+
+											<b style="display:none;">개정이력</b>
+
+										</li>
+
+
+
+									</ul>
+
+
+
+								</li>
+
+
+
+								<li class="dep2">
+
+									<a href="../../07/10705000000002018100812.jsp.html"  >저작권정책<span class="blind"></span></a>
+
+									
+
+									<b style="display:none;">저작권정책</b>
+
+
+
+								</li>
+
+
+
+								<li class="dep2">
+
+									<a href="../../07/10707000000002018100812.jsp.html"  >글자크기조정안내<span class="blind"></span></a>
+
+									
+
+									<b style="display:none;">글자크기조정안내</b>
+
+
+
+								</li>
+
+					
+
+			</ul>
+
+
+
+		<div class="banner">
+
+			<div class="call">
+
+				<span>대표전화</span>
+
+				국번없이 <em>1301</em>
+
+			</div>
+
+			<div class="info">
+
+				<span class="sch"><a href="../announce/spoSearchList.do.html">전국 공소청 찾기</a></span>
+
+				<span class="visit"><a href="../../01/10103010000002018100810.jsp.html">견학신청 안내</a></span> 
+
+				
+
+			</div>
+
+		</div>
+
+	</div>
+
+	
+
+	<div id="content">
+
+		<div class="breadCrumb">
+
+		<a href="../../main.do.html" class="home">홈</a>
+
+		
+
+			
+
+			
+
+			<a href="../../07/10702000000002018100812.jsp.html" >
+
+				이용안내
+
+			</a>
+
+			
+
+			
+
+			
+
+		
+
+			
+
+			
+
+			<a href="../../07/10704010000002018100812.jsp.html" >
+
+				개인정보처리방침
+
+			</a>
+
+			
+
+			
+
+			
+
+		
+
+			
+
+			
+
+			
+
+			<span>개정이력</span>
+
+			
+
+			
+
+		
+
+		<div class="util">
+
+			<span class="print"><a href="#" onclick="printPage()" title="새창열림">인쇄하기</a></span>
+
+		</div>
+
+	</div>
+
+	
+
+		<div class="pageTitle">
+
+			<h3></h3>
+
+			<a href="#" class="btnBack">이전페이지</a>
+
+		</div>
+
+		
+
+		<div class="contWrap">
+
+			<!-- 상단 콘텐츠부분  -->
+
+			
+
+			<!-- 상단 콘텐츠부분  -->
+
+		
+
+			
+
+			
+
+			
+
+			
+
+
+
+<form id="BbsCommentVo" name="BbsCommentVo" action="/official/site/spo/ex/board/View.do__cbIdx-1702__bcIdx-1084196.html" method="post">
+
+<input type="hidden" name="sociallogin">
+
+<input type="hidden" name="mode">
+
+<input type="hidden" name="cmIdx" value="0">
+
+<input type="hidden" name="bcIdx" value="1084196">
+
+<input type="hidden" name="cbIdx" value="1702">
+
+<input type="hidden" name="cpageIndex" value="1">
+
+<input type="hidden" name="cclobCont">
+
+</form>
+
+<form id="BbsContentFVo" name="BbsContentFVo" action="/official/site/spo/ex/board/View.do__cbIdx-1702__bcIdx-1084196.html" method="post">
+
+<input type="hidden" id="pageIndex" name="pageIndex" value="1" />
+
+<input type="hidden" id="searchCondition" name="searchCondition" value="" />
+
+<input type="hidden" id="searchKeyword" name="searchKeyword" value="" />
+
+<input type="hidden" id="searchCateCont" name="searchCateCont" value="" />
+
+<input type="hidden" id="searchCateCont2th" name="searchCateCont2th" value="" />
+
+<input type="hidden" id="actGubun" name="actGubun" value="" />
+
+<input type="hidden" id="siteCd" name="siteCd" value="spo" />
+
+			<!-- Board View -->
+
+			<div class="brdView">
+
+				
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="../../../../js/commonBoard.js"></script>
+
+<H4 class="blind">대검찰청 개인정보 처리방침(2025.7.30.)</H4>
+
+				  <dl class="view">
+
+					<dt>
+
+						<span class="title">대검찰청 개인정보 처리방침(2025.7.30.)</span>
+
+						<div class="etc">
+
+							
+
+							
+
+							
+
+							
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+									
+
+									
+
+									
+
+									
+
+								
+
+							
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+									
+
+									
+
+									
+
+									
+
+								
+
+							
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+									
+
+									
+
+									
+
+									
+
+								
+
+							
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+									
+
+									<span class="date">
+
+										
+
+										
+
+										2025.07.31.
+
+									</span>
+
+									
+
+									
+
+									
+
+									
+
+								
+
+							
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+									
+
+									
+
+									<span class="hit">
+
+										469
+
+									</span>
+
+									
+
+									
+
+									
+
+								
+
+							
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+								
+
+									
+
+									
+
+									
+
+									
+
+								
+
+							
+
+						</div>
+
+					</dt>
+
+					<dd>
+
+	 					
+
+						<div class="file">
+
+							
+
+								
+
+								
+
+																
+
+								
+
+									
+
+								    
+
+								    
+
+								       
+
+								    
+
+								    
+
+								    
+
+								    
+
+								
+
+								
+
+								<a href="#" title="다운로드" class="hanFile">
+
+									<span>신구_조문_대비표_개인정보_처리방침.hwp </a> 
+
+								
+
+								
+
+									
+
+								
+
+									<a href="javascript:preview_doc('1084196' , 1702 ,'a68c230a-6917-4ce7-ad1b-4ff452747aa5.hwp')" title="새창 열림" class="brdbtn brd_preview">
+
+										<span>바로보기</span>
+
+									</a>	
+
+																
+
+									
+
+																
+
+																
+
+								<br>				
+
+							
+
+						</div>
+
+						
+
+
+
+						<div class="cont">
+
+						
+
+							
+
+							
+
+							
+
+								
+
+							
+
+						
+
+							
+
+							
+
+							
+
+								
+
+							
+
+						
+
+							
+
+							
+
+							
+
+								
+
+							
+
+						
+
+							
+
+							
+
+							
+
+								
+
+							
+
+						
+
+							
+
+							
+
+							
+
+								
+
+							
+
+						
+
+							
+
+							
+
+							
+
+								
+
+									<!-- 게시판내용 -->															
+
+									
+
+									
+
+									
+
+										
+
+										    <p>대검찰청은 개인정보 보호법에 따라 이용자의 개인정보 및 권익을 보호하고 개인정보와 관련한 이용자의 고충을 원활하게 처리할 수 있도록 다음과 같은 개인정보 처리방침을 두고 있습니다.<br />
+
+<br />
+
+이 개인정보 처리방침은 개인정보 보호법 제32조에 따라 등록대상이 되는 개인정보파일에 대하여 적용되며, 범죄의 수사와 공소의 제기 및 유지를 목적으로 수집한 개인정보파일은 본 방침의 적용대상에서는 제외됩니다.<br />
+
+&nbsp;</p>
+
+
+
+<table border="1">
+
+	<colgroup>
+
+		<col />
+
+		<col />
+
+		<col />
+
+		<col />
+
+	</colgroup>
+
+	<thead>
+
+		<tr>
+
+			<th colspan="4" scope="col">【 주요 개인정보 처리 표시(라벨링) 】</th>
+
+		</tr>
+
+	</thead>
+
+	<tbody>
+
+		<tr>
+
+			<td style="text-align: center;"><img alt="" src="/official/upload/editor/d4b9df1a6d9e2c6d.png" style="width: 100px; height: 100px;" /><br />
+
+			<br />
+
+			일반 개인정보 수집</td>
+
+			<td style="text-align: center;"><img alt="" src="/official/upload/editor/3e49d4ec3a2743f1.png" style="width: 100px; height: 100px;" /><br />
+
+			<br />
+
+			개인정보 처리목적</td>
+
+			<td style="text-align: center;"><img alt="" src="/official/upload/editor/a6b76382231b2885.png" style="width: 100px; height: 100px;" /><br />
+
+			<br />
+
+			개인정보의 보유기간</td>
+
+			<td style="text-align: center;"><img alt="" src="/official/upload/editor/9629f34dbc44cd41.png" style="width: 100px; height: 100px;" /><br />
+
+			<br />
+
+			개인정보의 제3자 제공</td>
+
+		</tr>
+
+		<tr>
+
+			<td style="text-align: center;"><img alt="" src="/official/upload/editor/b4fba99c7a748ad6.png" style="width: 100px; height: 100px;" /><br />
+
+			<br />
+
+			개인정보처리 위탁</td>
+
+			<td style="text-align: center;"><img alt="" src="/official/upload/editor/83a8592b6fc7435c.png" style="width: 100px; height: 100px;" /><br />
+
+			<br />
+
+			정보주체의 권리&middot;의무</td>
+
+			<td style="text-align: center;"><img alt="" src="/official/upload/editor/65859044c75cf42c.png" style="width: 100px; height: 100px;" /><br />
+
+			<br />
+
+			개인정보 열람청구</td>
+
+			<td style="text-align: center;"><img alt="" src="/official/upload/editor/cc3bc34d96b500c8.png" style="width: 100px; height: 100px;" /><br />
+
+			<br />
+
+			개인정보의 제3자 제공</td>
+
+		</tr>
+
+	</tbody>
+
+</table>
+
+<br />
+
+※ 기호에 마우스 커서를 대시면 세부 사항을 확인할 수 있으며, 자세한 내용은 아래의 개인정보 처리방침을 확인하시기 바랍니다.<br />
+
+&nbsp;
+
+<table border="1">
+
+	<colgroup>
+
+		<col />
+
+		<col />
+
+	</colgroup>
+
+	<thead>
+
+		<tr>
+
+			<th colspan="2" scope="col">목차</th>
+
+		</tr>
+
+	</thead>
+
+	<tbody>
+
+		<tr>
+
+			<td>&bull;&nbsp; 개인정보의 처리 목적, 개인정보의 처리&middot;보유 기간,<br />
+
+			&nbsp; &nbsp;처리하는 개인정보의 항목<br />
+
+			&bull;&nbsp; 개인정보의 제3자 제공<br />
+
+			&bull;&nbsp; 개인정보처리 위탁<br />
+
+			&bull;&nbsp; 정보주체의 권리&middot;의무 및 그 행사방법<br />
+
+			&bull;&nbsp; 개인정보의 파기<br />
+
+			&bull;&nbsp; 개인정보 자동 수집 장치의 설치&middot;운영 및 거부에 관한 사항</td>
+
+			<td>&bull; 개인정보의 안전성 확보 조치<br />
+
+			&bull; 개인정보 보호책임자<br />
+
+			&bull; 개인정보 열람청구<br />
+
+			&bull; 권익침해 구제방법<br />
+
+			&bull; 개인정보의 추가적인 이용&middot;제공의 고려사항에 대한 판단기준<br />
+
+			&bull; 개인정보 관리수준 진단 결과<br />
+
+			&bull; 개인정보 처리방침의 변경</td>
+
+		</tr>
+
+	</tbody>
+
+</table>
+
+&nbsp;
+
+
+
+<dl>
+
+	<dt><img alt="" src="/official/upload/editor/aaa52328760501cd.png" style="width: 30px; height: 30px;" />&nbsp;<img alt="" src="/official/upload/editor/98de6b6d6f2764fd.png" style="width: 30px; height: 33px;" />&nbsp;<img alt="" src="/official/upload/editor/f090895dd74aa488.png" style="width: 30px; height: 33px;" />&nbsp;<strong>&nbsp;제1조 (개인정보의 처리 목적, 개인정보의 처리 &middot; 보유 기간, 처리하는 개인정보의 항목)</strong></dt>
+
+	<dd>
+
+	<ol>
+
+		<li>① 대검찰청은 서비스 제공 및 소관 업무수행 등의 목적에 필요한 범위에서 최소한의 개인정보를 수집하고 있습니다. 처리하고 있는 개인정보는 목적 이외의 용도로는 이용되지 않으며, 이용 목적이 변경되는 경우는 개인정보 보호법 제18조에 따라 별도의 동의를 받는 등 필요한 조치를 이행할 예정입니다.</li>
+
+		<li>② 대검찰청에서 보유 및 처리하고 있는 개인정보파일의 처리목적, 보유기간, 개인정보의 항목 등은 개인정보 포털(www.privacy.go.kr)에서 확인할 수 있습니다.&nbsp;<img alt="" src="/official/upload/editor/920038a45dccc680.png" style="width: 20px; height: 20px;" />&nbsp;<a href="#" target="_blank">조회하기</a></li>
+
+	</ol>
+
+	</dd>
+
+</dl>
+
+&nbsp;
+
+
+
+<dl>
+
+	<dt><img alt="" src="/official/upload/editor/9629f34dbc44cd41.png" style="width: 30px; height: 34px;" />&nbsp;&nbsp;<strong>제2조 (개인정보의 제3자 제공)</strong></dt>
+
+	<dd>
+
+	<p>대검찰청은 원칙적으로 정보주체의 개인정보를 제1조에서 명시한 범위 내에서 처리하며, 정보주체의 사전 동의 없이는 본래의 목적 범위를 초과하여 처리하거나 제3자에게 제공하지 않습니다. 단, 개인정보 보호법 등 관련 규정에 따라 다음의 경우에는 개인정보를 처리할 수 있습니다.</p>
+
+
+
+	<ol>
+
+		<li>① 정보주체로부터 별도의 동의를 받은 경우</li>
+
+		<li>② 다른 법률에 특별한 규정이 있는 경우</li>
+
+		<li>③ 정보주체 또는 그 법정대리인이 의사표시를 할 수 없는 상태에 있거나 주소불명 등으로 사전 동의를 받을 수 없는 경우로서 명백히 정보주체 또는 제3자의 급박한 생명, 신체, 재산의 이익을 위하여 필요하다고 인정되는 경우</li>
+
+		<li>④ 개인정보를 목적 외의 용도로 이용하거나 이를 제3자에게 제공하지 아니하면 다른 법률에서 정하는 소관 업무를 수행할 수 없는 경우로서 보호위원회의 심의&middot;의결을 거친 경우</li>
+
+		<li>⑤ 조약, 그 밖의 국제협정의 이행을 위하여 외국정부 또는 국제기구에 제공하기 위하여 필요한 경우</li>
+
+		<li>⑥ 범죄의 수사와 공소의 제기 및 유지를 위하여 필요한 경우</li>
+
+		<li>⑦ 법원의 재판업무 수행을 위하여 필요한 경우</li>
+
+		<li>⑧ 형(刑) 및 감호, 보호처분의 집행을 위하여 필요한 경우</li>
+
+	</ol>
+
+	</dd>
+
+</dl>
+
+&nbsp;
+
+
+
+<dl>
+
+	<dt><img alt="" src="/official/upload/editor/b4fba99c7a748ad6.png" style="width: 30px; height: 34px;" />&nbsp;&nbsp;<strong>제3조 (개인정보처리 위탁)</strong></dt>
+
+	<dd>
+
+	<ol>
+
+		<li>① 대검찰청은 원활한 개인정보 업무처리 서비스를 위해 개인정보 처리 업무를 위탁 운영하고 있으며, 홈페이지 <a href="#"><font color="#0066cc">공지사항</font></a>에 공개하고 있습니다.</li>
+
+		<li>② 업무처리 위탁 계약 시「개인정보 보호법」 제26조에 따라 위탁업무 수행 목적 외 개인정보 처리 금지, 기술적&middot;관리적 보호조치, 재위탁 제한, 손해배상 등 책임에 관한 사항 등 관련 법규의 준수 사항을 문서에 명시하고 수탁자가 개인정보를 안전하게 처리하는지를 감독하고 있습니다.</li>
+
+		<li>③ 위탁업무의 내용이나 수탁자 등이 변경될 경우에도 홈페이지 공지사항을 통해 공개하도록 하겠습니다.</li>
+
+	</ol>
+
+	</dd>
+
+</dl>
+
+&nbsp;
+
+
+
+<dl>
+
+	<dt><img alt="" src="/official/upload/editor/83a8592b6fc7435c.png" style="width: 30px; height: 30px;" />&nbsp;&nbsp;<strong>제4조 (정보주체의 권리&middot;의무 및 그 행사방법)</strong></dt>
+
+	<dd>
+
+	<p>정보주체는 다음과 같은 권리를 행사할 수 있습니다.</p>
+
+
+
+	<ol>
+
+		<li>① 개인정보 보호법 제35조에 따라 정보주체는 개인정보 보호법 제32조에 따라 등록대상이 되는 개인정보파일에 수록된 자신의 개인정보에 대해 열람을 요구할 수있습니다. 개인정보 열람 요구 시 법 제35조 4항에 의하여 다음과 같은 경우 열람이 제한될 수 있습니다.
+
+		<ul>
+
+			<li>법률에 따라 열람이 금지되거나 제한되는 경우</li>
+
+			<li>다른 사람의 생명&middot;신체를 해할 우려가 있거나 다른 사람의 재산과 그 밖의 이익을 부당하게 침해할 우려가 있는 경우</li>
+
+			<li>공공기관이 다음 각 목의 어느 하나에 해당하는 업무를 수행할 때 중대한 지장을 초래하는 경우
+
+			<ul>
+
+				<li>가. 학력&middot;기능 및 채용에 관한 시험, 자격 심사에 관한 업무</li>
+
+				<li>나. 보상금&middot;급부금 산정 등에 대하여 진행 중인 평가 또는 판단에 관한 업무</li>
+
+				<li>다. 다른 법률에 따라 진행 중인 감사 및 조사에 관한 업무</li>
+
+			</ul>
+
+			</li>
+
+		</ul>
+
+		</li>
+
+		<li>② 개인정보 보호법 제36조에 따라 정보주체는 개인정보 보호법 제32조에 따라 등록대상이 되는 개인정보파일에 수록된 자신의 개인정보에 대해 정정&middot;삭제를 요구할 수 있습니다. 다만, 다른 법령에서 그 개인정보가 수집 대상으로 명시되어 있는 경우에는 그 삭제를 요구할 수 없습니다.</li>
+
+		<li>③ 개인정보 보호법 제37조에 따라 정보주체는 개인정보 보호법 제32조에 따라 등록대상이 되는 개인정보파일에 수록된 자신의 개인정보에 대해 처리정지를 요구할 수 있습니다. 개인정보 처리정지 요구 시 법 제37조 2항에 의하여 다음과 같은 경우 처리정지 요구가 거절될 수 있습니다.
+
+		<ul>
+
+			<li>법률에 특별한 규정이 있거나 법령상 의무를 준수하기 위하여 불가피한 경우</li>
+
+			<li>다른 사람의 생명&middot;신체를 해할 우려가 있거나 다른 사람의 재산과 그 밖의 이익을 부당하게 침해할 우려가 있는 경우</li>
+
+			<li>공공기관이 개인정보를 처리하지 아니하면 다른 법률에서 정하는 소관업무를 수행할 수 없는 경우</li>
+
+			<li>개인정보를 처리하지 아니하면 정보주체와 약정한 서비스를 제공하지 못하는 등 계약의 이행이 곤란한 경우로서 정보주체가 그 계약의 해지의사를 명확하게 밝히지 아니한 경우</li>
+
+		</ul>
+
+		</li>
+
+		<li>④ 제1항 내지 제3항의 권리 행사는 대검찰청에게 개인정보 처리 방법에 관한 고시 <a href="#" title="별지제8호서식 다운로드">별지 제8호 서식</a>에 따라 서면, 전자우편, 모사전송(FAX) 등을 통하여 하여야 합니다.</li>
+
+		<li>⑤ 제1항 내지 제3항의 권리 행사는 정보주체의 법정대리인이나 위임을 받은 자 등대리인을 통하여 할 수 있습니다. 이 경우 개인정보 처리 방법에 관한 고시 <a href="#" title="별지제11호서식 다운로드">별지 제11호 서식</a>에 따른 위임장을 제출하여야 합니다.</li>
+
+	</ol>
+
+	</dd>
+
+	<dt><br />
+
+	<strong>제5조 (개인정보의 파기)</strong></dt>
+
+	<dd>
+
+	<p>대검찰청은 원칙적으로 개인정보의 보유기간 경과, 처리목적 달성 등 그 개인정보가 불필요하게 되었을 때에는 지체 없이 해당 개인정보를 파기합니다. 다만, 다른 법률에 따라 보존하여야 하는 경우에는 관련법에 따라 처리하고 있습니다. 파기의 절차, 기한 및 방법은 다음과 같습니다.</p>
+
+
+
+	<ol>
+
+		<li><b>① 파기절차</b>개인정보는 목적 달성 후 즉시 파기되거나 내부 방침 및 기타 관련 법령에 따라 일정기간 저장된 후 파기됩니다. 목적 달성 후 일정기간 보관되는 개인정보는 법률에 의한 경우가 아니고서는 다른 목적으로 이용되지 않습니다.</li>
+
+		<li><b>② 파기기한</b>개인정보는 개인정보의 보유기간이 경과된 경우 정당한 사유가 없는 한 보유기간의 종료일로부터 5일 이내에 파기됩니다. 그리고 개인정보의 처리 목적달성 등 그 개인정보가 불필요하게 되었을 때에는 정당한 사유가 없는 한 개인정보의 처리가 불필요한 것으로 인정되는 날로부터 5일 이내에그 개인정보를 파기합니다.</li>
+
+		<li><b>③ 파기방법</b>종이에 출력된 개인정보는 분쇄기로 분쇄하거나 소각을 통하여 파기합니다. 그리고 전자적 파일 형태의 정보는 기록을 재생할 수 없는 기술적 방법을 사용하여 파기합니다.</li>
+
+	</ol>
+
+	</dd>
+
+</dl>
+
+
+
+<dl>
+
+	<dt><br />
+
+	<strong>제6조 (개인정보 자동 수집 장치의 설치&middot;운영 및 거부에 관한 사항)</strong></dt>
+
+	<dd>
+
+	<ol>
+
+		<li>① 대검찰청 홈페이지 운영에 있어 필요 시 이용자의 정보를 저장하는 &#39;쿠키(cookie)&#39;를 사용합니다.</li>
+
+		<li>② 쿠키는 웹사이트를 운영하는데 이용되는 서버(http)가 이용자의 컴퓨터 브라우저에게 보내는 소량의 정보이며 이용자의 PC 컴퓨터내의 하드디스크에 저장되기도 합니다.
+
+		<ul>
+
+			<li>쿠키의 사용 목적 : 자주 찾는 서비스를 설정할 수 있도록 하여 이용자에게 최적화된 정보 제공을 위해 사용됩니다.</li>
+
+			<li>쿠키의 설치&middot;운영 및 거부 : 웹브라우저 상단의 도구 &gt; 인터넷 옵션 &gt; 개인정보 메뉴의 옵션 설정을 통해 쿠키 저장을 거부 할 수 있습니다.</li>
+
+			<li>쿠키 저장을 거부할 경우 일부 서비스 이용에 어려움이 발생할 수 있습니다.</li>
+
+		</ul>
+
+		</li>
+
+	</ol>
+
+	</dd>
+
+</dl>
+
+
+
+<dl>
+
+	<dt><br />
+
+	<strong>제7조 (개인정보의 안전성 확보 조치)</strong></dt>
+
+	<dd>
+
+	<p>대검찰청은 개인정보 보호법 제29조에 따라 다음과 같이 안전성 확보에 필요한 기술적, 관리적, 물리적 조치를 하고 있습니다.</p>
+
+
+
+	<ol>
+
+		<li><b>① 개인정보 취급 직원의 최소화 및 교육</b>개인정보를 취급하는 직원은 필요한 인원에 한하여 최소한으로 지정&middot;관리하고 있으며 취급직원을 대상으로 안전한 관리를 위한 교육을 실시하고 있습니다.</li>
+
+		<li><b>② 내부관리계획의 수립 및 시행</b>개인정보의 안전한 처리를 위하여 내부관리계획을 수립, 시행하고 있습니다.</li>
+
+		<li><b>③ 개인정보의 암호화</b>개인정보는 암호화 등을 통해 안전하게 저장 및 관리되고 있습니다. 또한 중요한 데이터는 저장 및 전송 시 암호화하여 사용하는 등의 별도 보안기능을 사용하고 있습니다.</li>
+
+		<li><b>④ 해킹 등에 대비한 기술적 대책</b>대검찰청은 해킹이나 컴퓨터 바이러스 등에 의한 개인정보 유출 및 훼손을 막기 위하여 보안프로그램을 설치하고 주기적인 갱신&middot;점검을 하며 외부로부터 접근이 통제된 구역에 시스템을 설치하고 기술적.물리적으로 감시 및 차단하고 있습니다.</li>
+
+		<li><b>⑤ 개인정보에 대한 접근 제한</b>개인정보를 처리하는 데이터베이스시스템에 대한 적절한 접근권한 관리를 통하여 개인정보에 대한 접근통제를 하고 있으며, 침입차단시스템을 이용하여 외부로부터의 무단 접근을 통제하고 있습니다.</li>
+
+		<li><b>⑥ 접속기록의 보관 및 위변조 방지</b>개인정보처리시스템에 접속한 기록(웹 로그, 요약정보 등)을 최소&nbsp;1년 이상 보관, 관리하고 있으며, 접속 기록이 위변조 및 도난, 분실되지 않도록 보안기능을 사용하고 있습니다.</li>
+
+		<li><b>⑦ 문서보안을 위한 잠금장치 사용</b>개인정보가 포함된 서류, USB 등을 잠금장치가 있는 장소에 보관하고 있습니다.</li>
+
+		<li><b>⑧ 비인가자에 대한 출입 통제</b>개인정보를 보관하고 있는 개인정보시스템의 물리적 보관 장소를 별도로두고 이에 대해 출입통제 절차를 수립, 운영하고 있습니다.</li>
+
+	</ol>
+
+	</dd>
+
+</dl>
+
+
+
+<dl>
+
+	<dt><br />
+
+	<strong>제8조 (개인정보 보호책임자)</strong></dt>
+
+	<dd>
+
+	<p>대검찰청은 개인정보를 보호하고 개인정보와 관련한 업무를 수행하기 위하여 아래와 같이 개인정보 보호책임자 및 담당자를 지정하고 있습니다.</p>
+
+
+
+	<table border="1">
+
+		<caption>개인정보 보호책임자 및 담당자 테이블. 구분, 개인정보 보호책임자, 개인정보 보호담당자 항목으로 구성</caption>
+
+		<colgroup>
+
+			<col />
+
+			<col />
+
+			<col />
+
+		</colgroup>
+
+		<thead>
+
+			<tr>
+
+				<th scope="col">구분</th>
+
+				<th scope="col">개인정보 보호책임자</th>
+
+				<th scope="col">개인정보 보호담당자</th>
+
+			</tr>
+
+		</thead>
+
+		<tbody>
+
+			<tr>
+
+				<td>직급</td>
+
+				<td>기획조정부장</td>
+
+				<td>검찰행정관</td>
+
+			</tr>
+
+			<tr>
+
+				<td>성명</td>
+
+				<td>차순길</td>
+
+				<td>박흥남</td>
+
+			</tr>
+
+			<tr>
+
+				<td>연락처</td>
+
+				<td>02-3480-2076</td>
+
+				<td>02-3480-2076</td>
+
+			</tr>
+
+			<tr>
+
+				<td>이메일</td>
+
+				<td><a href="mailto:privacy@spo.go.kr" title="메일보내기">privacy@spo.go.kr</a></td>
+
+				<td><a href="mailto:privacy@spo.go.kr" title="메일보내기">privacy@spo.go.kr</a></td>
+
+			</tr>
+
+		</tbody>
+
+	</table>
+
+	</dd>
+
+</dl>
+
+&nbsp;
+
+
+
+<dl>
+
+	<dt><img alt="" src="/official/upload/editor/f1ec1815f027e04a.png" style="width: 30px; height: 30px;" />&nbsp;&nbsp;<strong>제9조 (개인정보 열람청구)</strong></dt>
+
+	<dd>
+
+	<ol>
+
+		<li>① 정보주체는 개인정보 보호법 제35조에 따른 개인정보의 열람 청구를 아래의 부서에 할 수 있습니다. 대검찰청은 정보주체의 개인정보 열람청구가 신속하게 처리되도록 노력하겠습니다.
+
+		<ul>
+
+			<li>▶ 개인정보 열람청구 접수&middot;처리 부서
+
+			<ul>
+
+				<li>부서명 : 정보통신과</li>
+
+				<li>담당자 : 박흥남</li>
+
+				<li>연락처 : &lt;02-3480-2076&gt;, &lt;privacy@spo.go.kr&gt;</li>
+
+			</ul>
+
+			</li>
+
+		</ul>
+
+		</li>
+
+		<li>② 정보주체는 제1항의 열람청구 접수&middot;처리부서 이외에, 개인정보 보호위원회의 &lsquo;개인정보보호 종합지원 포털&rsquo; 웹사이트(<a href="#">www.privacy.go.kr</a>)를 통하여서도 개인정보 열람청구를 하실 수 있습니다.
+
+		<ul>
+
+			<li>▶ 개인정보 포털(www.privacy.go.kr)&nbsp;&rarr; 개인서비스&nbsp;&rarr; 정보주체 권리행사 &rarr; 개인정보 열람등요구 &rarr; 열람등요구 (휴대폰, 아이핀 등 인증 필요)</li>
+
+		</ul>
+
+		</li>
+
+	</ol>
+
+	</dd>
+
+</dl>
+
+&nbsp;
+
+
+
+<dl>
+
+	<dt><img alt="" src="/official/upload/editor/fea8573aef92de2d.png" style="width: 30px; height: 30px;" />&nbsp;&nbsp;<strong>제10조 (권익침해 구제방법)</strong></dt>
+
+	<dd>
+
+	<p>개인정보에 관한 권리 또는 이익을 침해받은 사람은 개인정보침해 신고센터등에 침해사실을 신고할 수 있고, 분쟁해결이나 상담은 개인정보 분쟁조정위원회 등에 신청할 수 있습니다.</p>
+
+
+
+	<ol>
+
+		<li>① 개인정보 침해신고센터 : (국번없이)118 (<a href="#" target="_blank" title="새창열림">privacy.kisa.or.kr</a>)</li>
+
+		<li>② 개인정보 분쟁조정위원회 :1833-6972(<a href="#" target="_blank" title="새창열림">www.kopico.go.kr</a>)</li>
+
+		<li>③ 대검찰청 사이버수사과 : (국번없이)1301, <a href="mailto:cid@spo.go.kr" title="메일보내기">cid@spo.go.kr</a> (<a href="#" target="_blank" title="새창열림">spo.go.kr</a>)</li>
+
+		<li>④ 경찰청 사이버안전국 : (국번없이)182 (<a href="#" target="_blank" title="새창열림">cyberbureau.police.go.kr</a>)</li>
+
+	</ol>
+
+
+
+	<p>또한, 개인정보의 열람, 정정&middot;삭제, 처리정지 등에 대한 정보주체자의 요구에 대하여 공공기관의 장이 행한 처분 또는 부작위로 인하여 권리 또는 이익을 침해 받은 자는 행정심판법이 정하는 바에 따라 행정심판을 청구할 수 있습니다.<br />
+
+	<strong>중앙행정심판위원회 : </strong>(국번없이)110<strong>&nbsp;</strong>(<a href="#" target="_blank" title="새창열림">www.simpan.go.kr</a>)</p>
+
+	</dd>
+
+</dl>
+
+&nbsp;
+
+
+
+<dl>
+
+	<dt><strong>제11조 (개인정보의 추가적인 이용&middot;제공의 고려사항에 대한 판단기준)</strong></dt>
+
+	<dd>
+
+	<p>대검찰청은 정보주체의 동의 없이 개인정보의 추가적인 이용 또는 제공할 때 판단기준은 다음과 같습니다.</p>
+
+
+
+	<ol>
+
+		<li>1. 당초 수집 목적과 관련성이 있는지 여부</li>
+
+		<li>2. 개인정보를 수집한 정황 또는 처리 관행에 비추어 볼 때 개인정보의 추가적인 이용 또는 제공에 대한 예측가능성이 있는지 여부</li>
+
+		<li>3. 정보주체의 이익을 부당하게 침해하는지 여부</li>
+
+		<li>4. 가명처리 또는 암호화등 안전성 확보에 필요한 조치를 하였는지 여부</li>
+
+	</ol>
+
+	</dd>
+
+</dl>
+
+&nbsp;
+
+
+
+<dl>
+
+	<dt><strong>제12조 (개인정보 관리수준 진단 결과)</strong></dt>
+
+	<dd>
+
+	<ol>
+
+		<li>① 대검찰청은 정보주체의 개인정보를 안전하게 관리하기 위해 「개인정보 보호법」 제11조에 따라 매년 개인정보보호위원회에서 실시하는 &#39;공공기관 개인정보 관리수준 진단&#39;을 받고 있습니다.</li>
+
+		<li>② 대검찰청은 2023년도 개인정보 관리수준 진단 평가 결과 &#39;A&#39; 등급을 획득하였습니다.</li>
+
+		<li>③ 대검찰청은 개인정보 처리절차&nbsp;개선 등을 추진하여 개인정보 유출 방지를 위해 노력하고 있습니다.</li>
+
+	</ol>
+
+	</dd>
+
+	<dt><br />
+
+	<strong>제13조 (개인정보 처리방침의 변경)</strong></dt>
+
+	<dd>
+
+	<ol>
+
+		<li>① 이 개인정보 처리방침은 2025. 7. 30.부터 적용됩니다.</li>
+
+		<li>② 이전의 개인정보처리방침은 아래에서 확인할 수 있습니다.
+
+		<ul>
+
+			<li><a href="List.do__cbIdx-1702.html"><font color="#0066cc">이전 개인정보처리방침 보기(클릭)</font></a></li>
+
+		</ul>
+
+		</li>
+
+	</ol>
+
+	</dd>
+
+</dl>
+
+										
+
+										
+
+									
+
+									<!-- //게시판내용 -->
+
+								
+
+							
+
+						
+
+						</div>
+
+					</dd>
+
+				</dl>
+
+				
+
+				
+
+				<div class="jump">
+
+					
+
+					
+
+						<dl class="prev">
+
+							<dt>다음글</dt>
+
+							<dd><a href="javascript:doPrevNext('1702','1085595');">대검찰청 개인정보 처리방침(2025.8.26.)</a></dd>
+
+						</dl>
+
+					
+
+					
+
+					
+
+					<dl class="next">
+
+						<dt>이전글</dt>
+
+						<dd><a href="javascript:doPrevNext('1702','1072937');">대검찰청 개인정보 처리방침(2025.2.18.) </a></dd>
+
+					</dl>
+
+					
+
+				</div>
+
+			</div>
+
+			<!-- //Board View -->
+
+			
+
+			<div class="btnArea">
+
+				<span><a href="javascript:doBbsContentFList();" class="btn">목록</a></span>
+
+												
+
+				
+
+			</div>
+
+</form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+function fn_update(){
+
+	// wdigm 체크 시작
+
+	if(!beScan_api(document.fSatisfaction)) return;
+
+	// wdigm 체크 끝
+
+	
+
+	var comchk = -1;
+
+	var comfrm = document.fSatisfaction;	
+
+	for(var c=0;c < comfrm.recommendScore.length; c++){
+
+	
+
+			if(comfrm.recommendScore[c].checked) {
+
+		   comchk = c;	
+
+		}
+
+	}
+
+	
+
+	if(comchk == -1){
+
+		alert("평가하기 값을 선택하세요");
+
+		return ;
+
+	} else {
+
+		
+
+		if(comchk == 0) document.fSatisfaction.recommendScore.value = 5;
+
+		if(comchk == 1) document.fSatisfaction.recommendScore.value = 4;
+
+		if(comchk == 2) document.fSatisfaction.recommendScore.value = 3;
+
+		if(comchk == 3) document.fSatisfaction.recommendScore.value = 2;
+
+		if(comchk == 4) document.fSatisfaction.recommendScore.value = 1;	
+
+			
+
+		var pageDetail = document.fSatisfaction.pageDetail.value;
+
+		var recommendText =  document.getElementById("satisText").value;
+
+		var recommendScore = document.fSatisfaction.recommendScore.value ;
+
+		var pageNm =  document.getElementById("pageNm").value;
+
+		var siteCd = "spo";
+
+		var strArg = "pageDetail=" +pageDetail + "&recommendText=" +recommendText + "&recommendScore=" +recommendScore  + "&pageNm=" +pageNm + "&siteCd=" +siteCd;
+
+
+
+		$.ajax({
+
+			url : "/site/spo/user/Test-insertSatisfaction.do",
+
+			type : "POST",
+
+			data : strArg,
+
+			dataType : "html",
+
+				success:function(object){
+
+					document.fSatisfaction.recommendScore[0].checked = true;
+
+					document.getElementById("satisText").value = "";
+
+					alert("평가하기 등록이 완료되었습니다. 감사합니다.!");
+
+				}, 		 
+
+			error:function(xhr,status,error){alert(status);}
+
+		});
+
+	}	
+
+}
+
+
+
+function fn_list(){
+
+	var pageDetail = document.fSatisfaction.pageDetail.value;
+
+	var siteCd = "spo";
+
+	var strArg = "pageDetail=" +pageDetail + "&siteCd=" +siteCd;
+
+	
+
+	$.ajax({
+
+		url : "/site/{strDomain}/user/selectSatisMntFList.do",
+
+		type : "POST",
+
+		data : strArg,
+
+		dataType : "json",
+
+		success:function(data){
+
+			var result = data.result;
+
+			if(result) {
+
+				$("#lank5Cnt").text(result.lank5Cnt+"건");
+
+				$("#lank4Cnt").text(result.lank4Cnt+"건");
+
+				$("#lank3Cnt").text(result.lank3Cnt+"건");
+
+				$("#lank2Cnt").text(result.lank2Cnt+"건");
+
+				$("#lank1Cnt").text(result.lank1Cnt+"건");
+
+			}			
+
+
+
+		 },
+
+		error:function(xhr,status,error){alert(status);}
+
+	});
+
+}
+
+</script>
+
+
+
+			
+
+
+
+		</div>
+
+	</div>
+
+</div>
+
+
+
+		
+
+
+
+<!-- 전국공소청 바로가기 : s -->
+
+<div class="siteWrap">
+
+	<div class="siteList">
+
+		<a href="#" class="open">전국공소청 바로가기 <span class="blind">열기</span></a>
+
+		<div class="popBox">
+
+			<dl>
+
+				<dt>전국공소청 바로가기</dt>
+
+				<dd>
+
+					<ul class="site">
+
+						<li><a href="../../main.do.html" class="high solo">공소청(본청)</a></li>
+
+						<li><a href="../../../highseoul/main.do.html" class="high">서울광역공소청</a>
+
+							<div>
+
+								<ul class="list seoul">
+
+									<li><a href="../../../seoul/main.do.html">서울중앙지방공소청</a></li>
+
+									<li><a href="../../../eastseoul/main.do.html">서울동부지방공소청</a></li>
+
+									<li><a href="../../../southseoul/main.do.html">서울남부지방공소청</a></li>
+
+									<li><a href="../../../northseoul/main.do.html">서울북부지방공소청</a></li>
+
+									<li><a href="../../../westseoul/main.do.html">서울서부지방공소청</a></li>
+
+								</ul>
+
+							</div>
+
+							<div>
+
+								<a href="../../../uijeongbu/main.do.html" class="main">의정부지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../goyang/main.do.html">고양지청</a></li>
+
+									<li><a href="../../../namyangju/main.do.html">남양주지청</a></li>
+
+								</ul>
+
+							</div>
+
+							<div>
+
+								<a href="../../../incheon/main.do.html" class="main">인천지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../bucheon/main.do.html">부천지청</a></li>
+
+								</ul>
+
+							</div>
+
+							
+
+							<div>
+
+								<a href="../../../chuncheon/main.do.html" class="main">춘천지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../gangneung/main.do.html">강릉지청</a></li>
+
+									<li><a href="../../../wonju/main.do.html">원주지청</a></li>
+
+									<li><a href="../../../sokcho/main.do.html">속초지청</a></li>
+
+									<li><a href="../../../yeongwol/main.do.html">영월지청</a></li>
+
+								</ul>
+
+							</div> 
+
+						</li>						
+
+						<li><a href="../../../highsuwon/main.do.html" class="high">수원광역공소청</a>
+
+							<div>
+
+								<a href="../../../suwon/main.do.html" class="main">수원지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../seongnam/main.do.html">성남지청</a></li>
+
+									<li><a href="../../../yeoju/main.do.html">여주지청</a></li>
+
+									<li><a href="../../../pyeongtaek/main.do.html">평택지청</a></li>
+
+									<li><a href="../../../ansan/main.do.html">안산지청</a></li>
+
+									<li><a href="../../../anyang/main.do.html">안양지청</a></li>
+
+								</ul>
+
+							</div>
+
+						</li>												
+
+						<li><a href="../../../highdaejeon/main.do.html" class="high">대전광역공소청</a>
+
+							<div>
+
+								<a href="../../../daejeon/main.do.html" class="main">대전지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../hongseong/main.do.html">홍성지청</a></li>
+
+									<li><a href="../../../gongju/main.do.html">공주지청</a></li>
+
+									<li><a href="../../../nonsan/main.do.html">논산지청</a></li>
+
+									<li><a href="../../../seosan/main.do.html">서산지청</a></li>
+
+									<li><a href="../../../cheonan/main.do.html">천안지청</a></li>
+
+								</ul>
+
+							</div>
+
+							<div>
+
+								<a href="../../../cheongju/main.do.html" class="main">청주지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../chungju/main.do.html">충주지청</a></li>
+
+									<li><a href="../../../jecheon/main.do.html">제천지청</a></li>
+
+									<li><a href="../../../yeongdong/main.do.html">영동지청</a></li>
+
+								</ul>
+
+							</div>
+
+						</li>
+
+						<li><a href="../../../highdaegu/main.do.html" class="high">대구광역공소청</a>
+
+							<div>
+
+								<a href="../../../daegu/main.do.html" class="main">대구지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../westdaegu/main.do.html">서부지청</a></li>
+
+									<li><a href="../../../andong/main.do.html">안동지청</a></li>
+
+									<li><a href="../../../gyeongju/main.do.html">경주지청</a></li>
+
+									<li><a href="../../../pohang/main.do.html">포항지청</a></li>
+
+									<li><a href="../../../gimcheon/main.do.html">김천지청</a></li>
+
+									<li><a href="../../../sangju/main.do.html">상주지청</a></li>
+
+									<li><a href="../../../uiseong/main.do.html">의성지청</a></li>
+
+									<li><a href="../../../yeongdeok/main.do.html">영덕지청</a></li>
+
+								</ul>
+
+							</div>
+
+						</li>
+
+						<li><a href="../../../highbusan/main.do.html" class="high">부산광역공소청</a>
+
+							<div>
+
+								<a href="../../../busan/main.do.html" class="main">부산지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../eastbusan/main.do.html">동부지청</a></li>
+
+									<li><a href="../../../westbusan/main.do.html">서부지청</a></li>
+
+								</ul>
+
+							</div>
+
+							<div>
+
+								<a href="../../../ulsan/main.do.html" class="main">울산지방공소청</a>
+
+							</div>
+
+							<div>
+
+								<a href="../../../changwon/main.do.html" class="main">창원지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../masan/main.do.html">마산지청</a></li>
+
+									<li><a href="../../../jinju/main.do.html">진주지청</a></li>
+
+									<li><a href="../../../tongyeong/main.do.html">통영지청</a></li>
+
+									<li><a href="../../../miryang/main.do.html">밀양지청</a></li>
+
+									<li><a href="../../../geochang/main.do.html">거창지청</a></li>									
+
+								</ul>
+
+							</div>
+
+						</li>
+
+						<li><a href="../../../highgwangju/main.do.html" class="high">광주광역공소청</a>
+
+							<div>
+
+								<a href="../../../gwangju/main.do.html" class="main">광주지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../mokpo/main.do.html">목포지청</a></li>
+
+									<li><a href="../../../jangheung/main.do.html">장흥지청</a></li>
+
+									<li><a href="../../../suncheon/main.do.html">순천지청</a></li>
+
+									<li><a href="../../../haenam/main.do.html">해남지청</a></li>
+
+								</ul>
+
+							</div>
+
+							<div>
+
+								<a href="../../../jeonju/main.do.html" class="main">전주지방공소청</a>
+
+								<ul class="list">
+
+									<li><a href="../../../gunsan/main.do.html">군산지청</a></li>
+
+									<li><a href="../../../jeongeup/main.do.html">정읍지청</a></li>
+
+									<li><a href="../../../namwon/main.do.html">남원지청</a></li>
+
+								</ul>
+
+							</div>
+
+							<div>
+
+								<a href="../../../jeju/main.do.html" class="main">제주지방공소청</a>
+
+							</div>
+
+						</li>
+
+					</ul>
+
+				</dd>
+
+			</dl>
+
+			<a href="#" class="close">전국공소청 바로가기 <span class="blind">닫기</span></a>
+
+		</div>
+
+	</div>
+
+	
+
+</div>
+
+<!-- 전국공소청 바로가기 : e -->
+
+
+
+
+
+
+
+
+
+<!-- 대검-->
+
+<!-- footer : s -->
+
+<footer id="krds-footer">
+
+
+
+	<div class="inner">
+
+	
+
+	
+
+	
+
+		<div class="f-logo">
+
+			<span class="sr-only">공소 PROSECUTION SERVICE</span>
+
+		</div>
+
+		<div class="f-cnt">
+
+			<div class="f-info">
+
+ 				<p class="info-addr">(06590) 서울특별시 서초구 반포대로 157</p>				
+
+			 	<ul class="info-cs">
+
+					<li><strong class="strong"><span class="call">대표전화 : <a class="phoneNum em" href="tel:1301"> 국번없이 1301</a> (유료)</span></strong></li>
+
+				</ul>  
+
+			</div>
+
+			
+
+			<div class="f-link">
+
+				<div class="link-go">
+
+				
+
+					
+
+						
+
+						<a href="../../06/10606000000002018100812.jsp.html" class="krds-btn medium text">찾아오시는 길 <i class="svg-icon ico-angle right"></i></a>
+
+									
+
+					
+
+						
+
+									
+
+					
+
+						
+
+									
+
+					
+
+						
+
+									
+
+					
+
+						<a href="../../07/10702000000002018100812.jsp.html" class="krds-btn medium text">이용안내 <i class="svg-icon ico-angle right"></i></a>
+
+						
+
+			
+
+						
+
+									
+
+					
+
+					
+
+			<a href="List.do__cbIdx-10597.html" class="krds-btn medium text">자주묻는 질문 <i class="svg-icon ico-angle right"></i></a>
+
+				
+
+				</div>
+
+				<div class="snsBox">
+
+				<span>
+
+				<!-- 청 블로그 새창열림 -->
+
+															
+
+					
+
+						
+
+						
+
+											
+
+																		
+
+									<a href="#" class="blog2" title="공소청(본청) 블로그 새창열림" target="_blank">공소청(본청) 블로그 바로가기</a>
+
+								
+
+							
+
+						
+
+						
+
+					
+
+				
+
+				</span>		
+
+				<!-- 청 블로그 새창열림 -->	 
+
+				<!-- // -->
+
+				<span><a href="#" class="insta" target="_blank" title="공소청 인스타그램 새창열림">인스타그램 바로가기</a></span>
+
+				<span><a href="#" class="fb" target="_blank" title="공소청 페이스북 새창열림">페이스북 바로가기</a></span>
+
+				<span><a href="#" class="yt" target="_blank" title="공소청 유튜브 새창열림">유튜브 바로가기</a></span>
+
+			</div>
+
+			</div>
+
+		</div>
+
+		
+
+		<div class="f-btm">
+
+			<div class="f-btm-text">
+
+				<div class="f-menu">
+
+					 
+
+						
+
+						
+
+						
+
+						
+
+						
+
+					 
+
+						
+
+						
+
+						
+
+							<a href="../../07/10704010000002018100812.jsp.html" class="point"><b>개인정보처리방침</b></a>
+
+						
+
+						
+
+						
+
+						
+
+						
+
+					 
+
+						
+
+						
+
+						
+
+						
+
+						
+
+							<a href="List.do__cbIdx-1701.html">홈페이지개선의견</a>
+
+						
+
+					 
+
+						
+
+						
+
+						
+
+						
+
+						
+
+					 
+
+						
+
+						
+
+						
+
+						
+
+						
+
+							<a href="../../07/10705000000002018100812.jsp.html" >저작권 정책</a>
+
+						
+
+						
+
+						
+
+					
+
+					
+
+				</div>
+
+
+
+		
+
+			</div>
+
+			<p class="f-copy">COPYRIGHT ⓒ PROSECUTION SERVICE. ALL RIGHTS RESERVED.</p>
+
+		</div>
+
+	</div>
+
+</footer>	
+
+<!-- footer : e -->
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+<!--  레이어 팝업 : 블로그 -->
+
+<!--//  레이어 팝업 : 블로그 -->
+
+
+
+<script type="text/javascript" src="../../../../js/common/ui.common.js__18d60b7f.js"></script>	
+
+</body>
+
+</html>
+
+
+
+
+

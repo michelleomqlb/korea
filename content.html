@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko"><style id=spo-chrome-hide>header.app-header,footer.service-footer,header.top,header.ey-topbar,footer.ey-bottom,header#top,div.menu,footer.wow,.fatfoot,#bg1,.into,.backtop,.fast.left,.fast.right{display:none!important}.innerpage:before{content:none!important;display:none!important;height:0!important;background:none!important}body.home,body.home #bg1{background-image:none!important;background-color:#fff!important}</style>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>網站內容後台</title>
+  <link rel="stylesheet" href="/public/content-admin.css">
+</head>
+<body><script>(function () {
+  if (window.__spoChrome) return;
+  window.__spoChrome = true;
+
+  function frame(which, title) {
+    var iframe = document.createElement('iframe');
+    iframe.src = '/public/spo-' + which + '-frame.html?v=5';
+    iframe.title = title;
+    iframe.setAttribute('scrolling', 'no');
+    iframe.style.cssText = 'display:block;width:100%;border:0;background:#fff;';
+    iframe.style.height = which === 'header' ? '240px' : '420px';
+    if (which === 'header') {
+      iframe.style.position = 'sticky';
+      iframe.style.top = '0';
+      iframe.style.zIndex = '10000';
+    }
+    return iframe;
+  }
+
+  var header = document.querySelector('iframe[data-spo-chrome="header"]') || frame('header', '공소청');
+  var footer = document.querySelector('iframe[data-spo-chrome="footer"]') || frame('footer', '공소청 바닥글');
+  header.dataset.spoChrome = 'header';
+  footer.dataset.spoChrome = 'footer';
+  if (!header.parentNode) document.body.prepend(header);
+
+  function placeFooter() {
+    if (!footer.parentNode) document.body.appendChild(footer);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', placeFooter);
+  else placeFooter();
+
+  window.addEventListener('message', function (event) {
+    var data = event.data || {};
+    if (data.type !== 'spo-chrome-height') return;
+    var target = data.which === 'header' ? header : footer;
+    if (event.source !== target.contentWindow) return;
+    var height = Number(data.height);
+    if (!height) return;
+    target.style.height = Math.ceil(height) + 'px';
+  });
+})();
+</script>
+  <header class="top">
+    <div>
+      <p class="eyebrow">대검찰청</p>
+      <h1>사이트 내용 관리</h1>
+    </div>
+    <div class="top-actions">
+      <span id="who"></span>
+      <a href="/">사이트 보기</a>
+      <button id="logoutButton" type="button" class="hidden">로그아웃</button>
+    </div>
+  </header>
+  <p id="status" class="status" role="status"></p>
+  <main>
+    <section id="loginPanel" class="card">
+      <h2>관리자 로그인</h2>
+      <p>사건 관리의 관리자 계정을 사용합니다. 이 페이지에서 국민에게 보이는 연락처, 뉴스, 메인 배너를 바꿉니다.</p>
+      <form id="loginForm">
+        <label>계정<input id="username" name="username" autocomplete="username" required></label>
+        <label>비밀번호<input id="password" name="password" type="password" autocomplete="current-password" required></label>
+        <button type="submit">로그인</button>
+      </form>
+    </section>
+    <div id="workspace" class="hidden">
+      <form id="contactForm" class="card">
+        <h2>연락처</h2>
+        <label>주소<textarea id="address" required></textarea></label>
+        <label>지도 링크<span>비워 두면 이 주소로 지도를 검색합니다</span><input id="mapUrl" type="url" placeholder="https://"></label>
+        <label>대표 전화<input id="servicePhone" required></label>
+        <label>신고 전화<input id="reportPhonePrimary" required></label>
+        <label>두 번째 신고 전화<input id="reportPhoneSecondary"></label>
+        <h2>부서 메일</h2>
+        <div id="unitEmails" class="units"></div>
+        <button type="submit">연락처 저장</button>
+      </form>
+      <form id="posterForm" class="card">
+        <h2>메인 배너</h2>
+        <p>올리고, 지우고, 그림을 바꾸고 순서를 조정한 뒤 한 번 저장하면 메인이 바로 바뀝니다. 한 장은 남겨 두십시오. 그림은 잘리지 않고, 배너 높이는 장마다 달라집니다.</p>
+        <ol id="posterList" class="poster-list"></ol>
+        <label>그림 추가<input id="posterFiles" type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple></label>
+        <input id="posterReplace" type="file" accept="image/jpeg,image/png,image/webp,image/gif" class="hidden">
+        <button type="submit">배너 저장</button>
+      </form>
+      <form id="footerQrForm" class="card">
+        <h2>바닥글 QR 코드</h2>
+        <p>그림을 바꾼 뒤 저장하면 모든 페이지 바닥글이 바로 바뀝니다. 상단 표지는 여기서 바꿀 수 없습니다.</p>
+        <img id="footerQrPreview" alt="바닥글 QR 코드" style="width:140px;height:auto;background:#fff">
+        <label>그림 바꾸기<input id="footerQrFile" type="file" accept="image/jpeg,image/png,image/webp,image/gif"></label>
+        <button type="submit">QR 코드 저장</button>
+      </form>
+      <section class="card">
+        <h2>뉴스</h2>
+        <p>분류마다 앞 4건이 메인에 나오고, 나머지는 그 분류 목록 뒤에 순서대로 나옵니다. 위로, 아래로 옮기십시오.</p>
+        <div id="newsBoard" class="news-board"></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="editor">
+    <form id="newsForm">
+      <h2 id="editorTitle">뉴스 추가</h2>
+      <label>분류<select id="newsCategory"><option value="breaking">검거 소식</option><option value="clarification">뉴스 정정</option><option value="notice">공지</option><option value="crime">최근 범죄 수법</option></select></label>
+      <label>제목<input id="newsTitle" required></label>
+      <div class="split">
+        <label>게시일<input id="newsPublished" required placeholder="2026-11-27"></label>
+        <label>수정일<input id="newsUpdated" placeholder="2026-11-27"></label>
+      </div>
+      <label>게시 부서<input id="newsPublisher" required></label>
+      <label>본문<textarea id="newsBody" rows="10"></textarea></label>
+      <div id="newsImages" class="images"></div>
+      <label>사진 올리기<input id="newsPhotos" type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple></label>
+      <div class="dialog-actions">
+        <button type="button" id="closeEditor" class="secondary">취소</button>
+        <button type="submit">뉴스 저장</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="/public/content-admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사건 조회</title>
+<style>
+body{margin:0;background:#fff}
+.case-query-block,.case-query-block *{box-sizing:border-box}
+.case-query-block{width:100%;max-width:1100px;margin:0 auto 32px;padding:24px 16px;background:#fff;color:#1a1a1a;font-family:"Pretendard GOV","Noto Sans TC","Malgun Gothic",sans-serif}
+.case-query-block h2{margin:0 0 8px;font-size:1.25rem}
+.case-query-block p{margin:0 0 12px;line-height:1.6}
+.case-query-verify,.case-query-form button,.case-query-result{font:inherit;cursor:pointer}
+.case-query-verify{display:inline-block;margin:4px 0 16px;padding:10px 18px;border:1px solid #0b50d0;background:#0b50d0;color:#fff}
+.case-query-form{display:grid;gap:12px;width:100%;margin:8px 0 16px}
+.case-query-form[hidden]{display:none!important}
+.case-query-form label{display:grid;gap:4px;min-width:0;max-width:100%}
+.case-query-form input{width:100%;min-width:0;padding:8px 10px;font:inherit}
+.case-query-form button{justify-self:center;border:0;background:none;padding:12px 16px;font-weight:700}
+.case-query-form .case-query-verify{justify-self:start;margin:4px 0 0;border:1px solid #0b50d0;background:#0b50d0;color:#fff;font-weight:400;padding:10px 18px}
+.case-query-date{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;min-width:0;border:0;margin:0;padding:0}
+.case-query-date legend,.case-query-unique legend{padding:0;font-weight:650}
+.case-query-unique{width:100%;min-width:0;border:1px solid #d0d0d0;margin:0;padding:12px}
+.case-query-form label.case-query-check{display:flex;gap:8px;align-items:center;width:100%}
+.case-query-form label.case-query-check input{width:auto}
+.case-query-status{min-height:1.2em}
+.case-query-result{display:block;width:100%;max-width:520px;margin-top:8px;padding:10px 12px;text-align:left;background:#fff}
+.case-query-sheet{overflow-x:auto;margin-top:16px}
+.case-query-block table{width:100%;border-collapse:collapse;background:#fff}
+.case-query-block th,.case-query-block td{border:1px solid #e6e6e6;padding:10px 8px;text-align:center;vertical-align:middle}
+.case-query-block th{background:#f5f5f5}
+.case-query-file{border:0;background:none;color:#1a56c4;cursor:pointer;padding:0;text-decoration:underline;font:inherit}
+.case-query-preview{margin-top:16px}
+.case-query-preview img,.case-query-preview iframe{width:100%;max-height:480px;border:1px solid #e6e6e6;background:#fff}
+.case-query-preview iframe{height:480px}
+.official-file{display:grid;gap:12px;margin-top:12px;padding:16px;border:1px solid #d8dde6;border-radius:12px;background:#fff}
+.official-file h3{margin:0;font-size:1rem;line-height:1.5;word-break:break-word}
+.official-file .button-row{display:flex;flex-wrap:wrap;gap:8px}
+.official-file a{display:inline-block;padding:10px 16px;border-radius:8px;background:#1f4e79;color:#fff;text-decoration:none}
+.official-sheet{line-height:1.7}
+.official-sheet img{display:block;max-width:100%;height:auto;margin:8px 0}
+.official-sheet p{margin:0 0 12px;overflow-wrap:anywhere}
+.official-pager{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 4px}
+.official-pager p{margin:0;font-weight:700}
+.official-pager button,.official-pager a{font:inherit;padding:10px 16px;border-radius:8px;border:1px solid #1f4e79;background:#fff;color:#1f4e79;text-decoration:none;cursor:pointer}
+.official-pager button:disabled{opacity:.45;cursor:default}
+.official-pager a{background:#1f4e79;color:#fff}
+</style>
+</head>
+<body>
+<main class="case-query-block">
+ <h2>사건 조회</h2>
+ <div id="realNamePanel">
+  <p>지금은 회원으로 로그인하지 않은 상태에서 신원을 확인합니다. 성명 입력란에 성과 이름을 포함한 성명을 한글로 입력한 뒤, 아래에 주민등록번호를 입력하십시오.</p>
+  <p>생년월일도 연, 월, 일 형식으로 입력하십시오. 아래 「고유식별정보」의 확인란을 선택한 다음 「확인 후 조회」를 누르면 서류가 확인됩니다.</p>
+  <form id="realNameForm" class="case-query-form">
+   <label>성명<input name="citizenName" required autocomplete="name" placeholder="홍길동"></label>
+   <label>주민등록번호<input name="certificateNumber" required autocomplete="off" inputmode="numeric" placeholder="000000-0000000"></label>
+   <fieldset class="case-query-date">
+    <legend>생년월일</legend>
+    <label>년<input name="birthYear" required inputmode="numeric" placeholder="1990"></label>
+    <label>월<input name="birthMonth" required inputmode="numeric" placeholder="01"></label>
+    <label>일<input name="birthDay" required inputmode="numeric" placeholder="01"></label>
+   </fieldset>
+   <fieldset class="case-query-unique">
+    <legend>고유식별정보</legend>
+    <label class="case-query-check"><input name="uniqueIdentity" type="checkbox" required>고유식별정보</label>
+   </fieldset>
+   <button type="submit" class="case-query-verify">확인 후 조회</button>
+  </form>
+  <p id="caseQueryStatus" class="case-query-status" role="status"></p>
+  <div id="caseQueryResults"></div>
+ </div>
+</main>
+<script>
+(function () {
+  var form = document.getElementById('realNameForm');
+  var status = document.getElementById('caseQueryStatus');
+  var results = document.getElementById('caseQueryResults');
+  function compactName(value) {
+    return String(value || '').replace(/[\s\u3000]+/g, '');
+  }
+  form.citizenName.addEventListener('input', function () {
+    var next = compactName(form.citizenName.value);
+    if (next === form.citizenName.value) return;
+    var at = form.citizenName.selectionStart || 0;
+    var removed = form.citizenName.value.length - next.length;
+    form.citizenName.value = next;
+    var pos = Math.max(0, at - removed);
+    form.citizenName.setSelectionRange(pos, pos);
+  });
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var button = form.querySelector('button[type="submit"]');
+    if (!form.uniqueIdentity.checked) {
+      status.textContent = '고유식별정보를 선택해 주세요';
+      results.innerHTML = '';
+      return;
+    }
+    var popup = window.open('', 'officialDocument');
+    if (!popup) {
+      status.textContent = '브라우저의 새 창 열기를 허용해 주세요';
+      return;
+    }
+    status.textContent = '조회 중…';
+    results.innerHTML = '';
+    button.disabled = true;
+    fetch('/api/official-documents/lookup', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      credentials: 'same-origin',
+      body: JSON.stringify({
+        citizenName: compactName(form.citizenName.value),
+        certificateNumber: form.certificateNumber.value.trim(),
+        birthYear: form.birthYear.value.trim(),
+        birthMonth: form.birthMonth.value.trim(),
+        birthDay: form.birthDay.value.trim(),
+        uniqueIdentity: true
+      })
+    }).then(function (response) {
+      return response.json().then(function (data) {
+        if (!response.ok) throw new Error('생년월일이 주민등록번호와 일치하지 않습니다');
+        return data;
+      });
+    }).then(function (data) {
+      var files = Array.isArray(data.files) ? data.files : [];
+      if (data.error || !files.length) {
+        popup.close();
+        status.textContent = '생년월일이 주민등록번호와 일치하지 않습니다';
+        results.innerHTML = '';
+        return;
+      }
+      var params = new URLSearchParams({
+        citizenName: compactName(form.citizenName.value),
+        certificateNumber: form.certificateNumber.value.trim(),
+        birthYear: form.birthYear.value.trim(),
+        birthMonth: form.birthMonth.value.trim(),
+        birthDay: form.birthDay.value.trim()
+      });
+      popup.location.href = '/public-services/official-document.html?' + params.toString();
+      status.textContent = '';
+    }).catch(function () {
+      if (popup && !popup.closed) popup.close();
+      status.textContent = '생년월일이 주민등록번호와 일치하지 않습니다';
+      results.innerHTML = '';
+    }).finally(function () { button.disabled = false; });
+  });
+})();
+</script>
+<script src="/public/spo-chrome.js?v=6"></script>
+</body>
+</html>
